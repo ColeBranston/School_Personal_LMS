@@ -1,0 +1,1 @@
+The **development team** (called *Developers* in the current Scrum Guide) is the [[Scrum Framework|Scrum]] role primarily responsible for **executing and delivering the product** — building the [[Product Increment]] each [[Sprint]]. It is small, cross-functional and self-organizing.

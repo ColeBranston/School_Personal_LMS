@@ -8,3 +8,10 @@ It is what a [[Router]] forwards on. Contrast [[MAC Address]], which is local to
 - IPv6: 128 bits, eight hex groups (`2606:4700:4700::1111`).
 
 People remember names; routers forward on numbers. Bridging the two is [[DNS]].
+
+**Chapter 4 additions.** An IP address identifies an **interface** — the boundary between a device and one of its links — **not a device**. A host usually has one; a [[Router]] has several, one address each. *Seven hosts with one interface and one router with three use ten addresses for eight devices.*
+
+- 32 bits written in **dotted-decimal**: each byte as a decimal, e.g. `223.1.1.1` = `11011111 00000001 00000001 00000001` (223 = 128+64+16+8+4+2+1). 2³² ≈ 4.3 billion addresses.
+- Every address has a **network part** and a **host part** ([[Subnet]], [[Subnet Mask]]).
+- **Hierarchical**: it says *where* an interface is attached, like a postal address, so it changes when you move (contrast the flat [[MAC Address]], Ch. 5).
+- A host gets one from [[DHCP]]; an organization gets a block from its ISP ([[Route Aggregation]]).

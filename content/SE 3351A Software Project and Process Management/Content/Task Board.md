@@ -1,0 +1,1 @@
+A **task board** is a [[Scrum Framework|Scrum]] progress-monitoring tool: a board with columns such as **Backlog → Stories → Task To Do → Work In Progress → Task Done**, where tasks move left to right as work progresses. It can be physical (sticky notes on a wall) or digital — e.g. the *active sprint* view in **Jira**. Compare the [[Kanban Board]], which adds WIP limits.

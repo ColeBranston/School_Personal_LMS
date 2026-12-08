@@ -3,28 +3,53 @@
     "01-course-introduction": [
       {
         "q": "Which notation does this course use for ER diagrams, including on exams?",
-        "options": ["Chen", "Crow's Foot", "UML database notation", "IDEF1X"],
+        "options": [
+          "Chen",
+          "Crow's Foot",
+          "UML database notation",
+          "IDEF1X"
+        ],
         "answer": 2
       },
       {
         "q": "In relational terminology, a row of a table is also called a…",
-        "options": ["Attribute", "Tuple", "Domain", "Relation"],
+        "options": [
+          "Attribute",
+          "Tuple",
+          "Domain",
+          "Relation"
+        ],
         "answer": 1
       },
       {
         "q": "JSON and XML are examples of which kind of data?",
-        "options": ["Structured", "Semi-structured", "Unstructured", "Relational"],
+        "options": [
+          "Structured",
+          "Semi-structured",
+          "Unstructured",
+          "Relational"
+        ],
         "answer": 1,
         "explain": "Structured = tables/rows. Semi-structured = some structure but flexible (XML, JSON). Unstructured = images, audio, video."
       },
       {
         "q": "Where is the description of a database's data stored?",
-        "options": ["In each application program", "In the system catalog", "In the operating system", "In the backup files"],
+        "options": [
+          "In each application program",
+          "In the system catalog",
+          "In the operating system",
+          "In the backup files"
+        ],
         "answer": 1
       },
       {
         "q": "Two withdrawals hit the same bank account at the same instant and both must debit correctly. Which database challenge is this?",
-        "options": ["Normalization", "Concurrency control", "Data abstraction", "Referential integrity"],
+        "options": [
+          "Normalization",
+          "Concurrency control",
+          "Data abstraction",
+          "Referential integrity"
+        ],
         "answer": 1
       },
       {
@@ -39,13 +64,23 @@
       },
       {
         "q": "How many relations must the course project have at minimum?",
-        "options": ["3", "5", "7", "10"],
+        "options": [
+          "3",
+          "5",
+          "7",
+          "10"
+        ],
         "answer": 1,
         "explain": "At least 5 (7+ recommended), with 2 holding a few thousand tuples and 1 holding hundreds."
       },
       {
         "q": "What is the weight of the final exam in SE 3309?",
-        "options": ["20%", "35%", "45%", "50%"],
+        "options": [
+          "20%",
+          "35%",
+          "45%",
+          "50%"
+        ],
         "answer": 2,
         "explain": "Project & assignments 35%, midterm 20%, final 45%."
       }
@@ -73,28 +108,53 @@
       },
       {
         "q": "In the DreamHome case study, Sales and Contracts each keep their own PropertyForRent and Client files. What problem does this show?",
-        "options": ["Concurrency", "Data redundancy / duplication", "Data abstraction", "Referential integrity"],
+        "options": [
+          "Concurrency",
+          "Data redundancy / duplication",
+          "Data abstraction",
+          "Referential integrity"
+        ],
         "answer": 1
       },
       {
         "q": "The system catalog makes a database system…",
-        "options": ["Self-describing", "Distributed", "Unstructured", "File-based"],
+        "options": [
+          "Self-describing",
+          "Distributed",
+          "Unstructured",
+          "File-based"
+        ],
         "answer": 0,
         "explain": "Because the structure lives in the catalog, the same DBMS can work with many different databases."
       },
       {
         "q": "Adding a new field to a record doesn't require rewriting the DBMS access programs. This is…",
-        "options": ["Data abstraction", "Program–data independence", "Concurrency control", "A view"],
+        "options": [
+          "Data abstraction",
+          "Program–data independence",
+          "Concurrency control",
+          "A view"
+        ],
         "answer": 1
       },
       {
         "q": "Hiding physical storage details and presenting a conceptual view via a data model is called…",
-        "options": ["Data abstraction", "Normalization", "Redundancy", "Program–data independence"],
+        "options": [
+          "Data abstraction",
+          "Normalization",
+          "Redundancy",
+          "Program–data independence"
+        ],
         "answer": 0
       },
       {
         "q": "Which DBMS language specifies data types, structures and constraints?",
-        "options": ["DML", "DDL", "SQL views", "The system catalog"],
+        "options": [
+          "DML",
+          "DDL",
+          "SQL views",
+          "The system catalog"
+        ],
         "answer": 1,
         "explain": "DDL = Data Definition Language. DML = Data Manipulation Language (select, insert, delete, update)."
       },
@@ -110,40 +170,75 @@
       },
       {
         "q": "In the five components of the DBMS environment, which acts as the bridge between the machine side and the human side?",
-        "options": ["Hardware", "Software", "Data", "Procedures"],
+        "options": [
+          "Hardware",
+          "Software",
+          "Data",
+          "Procedures"
+        ],
         "answer": 2,
         "explain": "Machine side: hardware, software. Bridge: data. Human side: procedures, people."
       },
       {
         "q": "Who manages the physical DBMS and database?",
-        "options": ["Data Administrator (DA)", "Database Administrator (DBA)", "Application programmer", "Naive end user"],
+        "options": [
+          "Data Administrator (DA)",
+          "Database Administrator (DBA)",
+          "Application programmer",
+          "Naive end user"
+        ],
         "answer": 1,
         "explain": "The DA manages the organization's data resource; the DBA manages the physical DBMS and database."
       },
       {
         "q": "An end user who writes their own queries is a ____ end user.",
-        "options": ["Naive", "Sophisticated", "Logical", "Physical"],
+        "options": [
+          "Naive",
+          "Sophisticated",
+          "Logical",
+          "Physical"
+        ],
         "answer": 1
       },
       {
         "q": "Which generation of database systems introduced relational databases?",
-        "options": ["First", "Second", "Third", "Fourth"],
+        "options": [
+          "First",
+          "Second",
+          "Third",
+          "Fourth"
+        ],
         "answer": 1,
         "explain": "First = hierarchical and network. Second = relational. Third (debated) = object-relational, OO, NoSQL/NewSQL."
       },
       {
         "q": "Which is a disadvantage of DBMSs?",
-        "options": ["Control of data redundancy", "Higher impact of a failure", "Improved security", "Increased concurrency"],
+        "options": [
+          "Control of data redundancy",
+          "Higher impact of a failure",
+          "Improved security",
+          "Increased concurrency"
+        ],
         "answer": 1
       },
       {
         "q": "In a three-tier architecture, where does business/data-processing logic live?",
-        "options": ["Client", "Application server", "Database server", "Web server"],
+        "options": [
+          "Client",
+          "Application server",
+          "Database server",
+          "Web server"
+        ],
         "answer": 1
       },
       {
         "q": "A four-tier architecture adds which component compared to three-tier?",
-        "options": ["A second database", "A web server between the client and application server", "A file server", "A cache"],
+        "options": [
+          "A second database",
+          "A web server between the client and application server",
+          "A file server",
+          "A cache"
+        ],
         "answer": 1
       },
       {
@@ -160,7 +255,12 @@
     "03-entity-relationship-modeling": [
       {
         "q": "Staff, Branch and Client are examples of…",
-        "options": ["Entity occurrences", "Entity types", "Attributes", "Relationship types"],
+        "options": [
+          "Entity occurrences",
+          "Entity types",
+          "Attributes",
+          "Relationship types"
+        ],
         "answer": 1,
         "explain": "An entity type is a group of objects with the same properties. One specific staff member is an entity occurrence."
       },
@@ -176,28 +276,53 @@
       },
       {
         "q": "Staff registers a client at a branch. What degree is the Registers relationship?",
-        "options": ["Binary", "Ternary", "Quaternary", "Recursive"],
+        "options": [
+          "Binary",
+          "Ternary",
+          "Quaternary",
+          "Recursive"
+        ],
         "answer": 1
       },
       {
         "q": "Staff (supervisor) supervises Staff (supervisee). This is a…",
-        "options": ["Ternary relationship", "Recursive relationship", "Weak entity", "Fan trap"],
+        "options": [
+          "Ternary relationship",
+          "Recursive relationship",
+          "Weak entity",
+          "Fan trap"
+        ],
         "answer": 1,
         "explain": "Same entity type participating more than once in different roles; role names clarify the purpose."
       },
       {
         "q": "address = street + city + postcode is what kind of attribute?",
-        "options": ["Simple", "Composite", "Multi-valued", "Derived"],
+        "options": [
+          "Simple",
+          "Composite",
+          "Multi-valued",
+          "Derived"
+        ],
         "answer": 1
       },
       {
         "q": "telNo [1..3] on Branch is what kind of attribute?",
-        "options": ["Composite", "Derived", "Multi-valued", "Simple"],
+        "options": [
+          "Composite",
+          "Derived",
+          "Multi-valued",
+          "Simple"
+        ],
         "answer": 2
       },
       {
         "q": "/totalStaff, shown with a leading slash, is…",
-        "options": ["A primary key", "A derived attribute", "A composite key", "A weak entity"],
+        "options": [
+          "A primary key",
+          "A derived attribute",
+          "A composite key",
+          "A weak entity"
+        ],
         "answer": 1
       },
       {
@@ -212,7 +337,12 @@
       },
       {
         "q": "A candidate key made of two or more attributes is a…",
-        "options": ["Composite key", "Primary key", "Alternate key", "Foreign key"],
+        "options": [
+          "Composite key",
+          "Primary key",
+          "Alternate key",
+          "Foreign key"
+        ],
         "answer": 0
       },
       {
@@ -237,13 +367,23 @@
       },
       {
         "q": "\"All branches are managed, but not all staff manage a branch\" describes…",
-        "options": ["Cardinality", "Participation", "Degree", "A chasm trap"],
+        "options": [
+          "Cardinality",
+          "Participation",
+          "Degree",
+          "A chasm trap"
+        ],
         "answer": 1,
         "explain": "Participation = whether all (mandatory) or some (optional) occurrences participate. Cardinality = the maximum number."
       },
       {
         "q": "Each newspaper advertises many properties and each property may be in many newspapers. This is…",
-        "options": ["1:1", "1:*", "*:*", "Recursive"],
+        "options": [
+          "1:1",
+          "1:*",
+          "*:*",
+          "Recursive"
+        ],
         "answer": 2
       },
       {
@@ -258,13 +398,23 @@
       },
       {
         "q": "Staff –Has– Division –Operates– Branch, both 1:*. You can't tell which branch SG37 works at. This is a…",
-        "options": ["Chasm trap", "Fan trap", "Weak entity", "Recursive relationship"],
+        "options": [
+          "Chasm trap",
+          "Fan trap",
+          "Weak entity",
+          "Recursive relationship"
+        ],
         "answer": 1,
         "explain": "Fan trap: the pathway is ambiguous. Fix by restructuring to Division → Branch → Staff."
       },
       {
         "q": "Branch –Has– Staff –Oversees (optional)– Property. Property PA14 has no overseeing staff, so you can't find its branch. This is a…",
-        "options": ["Fan trap", "Chasm trap", "Composite key", "Derived attribute"],
+        "options": [
+          "Fan trap",
+          "Chasm trap",
+          "Composite key",
+          "Derived attribute"
+        ],
         "answer": 1,
         "explain": "Chasm trap: the pathway doesn't exist for some occurrences. Fix by adding Branch –Offers– Property directly."
       }
@@ -282,7 +432,12 @@
       },
       {
         "q": "The superclass/subclass relationship is…",
-        "options": ["One-to-many", "One-to-one", "Many-to-many", "Recursive"],
+        "options": [
+          "One-to-many",
+          "One-to-one",
+          "Many-to-many",
+          "Recursive"
+        ],
         "answer": 1,
         "explain": "A subclass occurrence and its superclass occurrence are the same real-world object."
       },
@@ -308,13 +463,23 @@
       },
       {
         "q": "Starting with Staff and splitting out Manager, SalesPersonnel and Secretary by their distinguishing characteristics is…",
-        "options": ["Generalization", "Specialization", "Aggregation", "Composition"],
+        "options": [
+          "Generalization",
+          "Specialization",
+          "Aggregation",
+          "Composition"
+        ],
         "answer": 1,
         "explain": "Specialization is top-down (maximize differences). Generalization is bottom-up (minimize differences)."
       },
       {
         "q": "Noticing Staff, PrivateOwner and Client all have a number and a name, and pulling those into Person, is…",
-        "options": ["Specialization", "Generalization", "Composition", "Normalization"],
+        "options": [
+          "Specialization",
+          "Generalization",
+          "Composition",
+          "Normalization"
+        ],
         "answer": 1
       },
       {
@@ -329,12 +494,22 @@
       },
       {
         "q": "Every Owner must be a PrivateOwner or a BusinessOwner, but never both. Which constraint?",
-        "options": ["{Mandatory, Or}", "{Optional, Or}", "{Mandatory, And}", "{Optional, And}"],
+        "options": [
+          "{Mandatory, Or}",
+          "{Optional, Or}",
+          "{Mandatory, And}",
+          "{Optional, And}"
+        ],
         "answer": 0
       },
       {
         "q": "Staff may be a Supervisor or a Manager or neither, but not both. Which constraint?",
-        "options": ["{Mandatory, Or}", "{Optional, Or}", "{Mandatory, And}", "{Optional, And}"],
+        "options": [
+          "{Mandatory, Or}",
+          "{Optional, Or}",
+          "{Mandatory, And}",
+          "{Optional, And}"
+        ],
         "answer": 1
       },
       {
@@ -379,14 +554,24 @@
       },
       {
         "q": "Newspaper displays Adverts, and an advert can't exist without its newspaper. This is…",
-        "options": ["Aggregation", "Composition", "Generalization", "A fan trap"],
+        "options": [
+          "Aggregation",
+          "Composition",
+          "Generalization",
+          "A fan trap"
+        ],
         "answer": 1
       }
     ],
     "04-enhanced-entity-relationship-modeling": [
       {
         "q": "A Manager has staffNo, name, position, salary from Staff plus mgrStartDate and bonus. This is…",
-        "options": ["Attribute inheritance", "Composition", "A derived attribute", "Normalization"],
+        "options": [
+          "Attribute inheritance",
+          "Composition",
+          "A derived attribute",
+          "Normalization"
+        ],
         "answer": 0
       },
       {
@@ -401,12 +586,22 @@
       },
       {
         "q": "{Mandatory, And} means every superclass member is in…",
-        "options": ["Exactly one subclass", "Zero or one subclass", "One or more subclasses", "Zero or more subclasses"],
+        "options": [
+          "Exactly one subclass",
+          "Zero or one subclass",
+          "One or more subclasses",
+          "Zero or more subclasses"
+        ],
         "answer": 2
       },
       {
         "q": "{Optional, And} means every superclass member is in…",
-        "options": ["Exactly one subclass", "Zero or one subclass", "One or more subclasses", "Zero or more subclasses"],
+        "options": [
+          "Exactly one subclass",
+          "Zero or one subclass",
+          "One or more subclasses",
+          "Zero or more subclasses"
+        ],
         "answer": 3
       },
       {
@@ -441,12 +636,22 @@
       },
       {
         "q": "Branch Has Staff and Branch Offers PropertyForRent are drawn as aggregations. Which is the whole?",
-        "options": ["Staff", "PropertyForRent", "Branch", "Oversees"],
+        "options": [
+          "Staff",
+          "PropertyForRent",
+          "Branch",
+          "Oversees"
+        ],
         "answer": 2
       },
       {
         "q": "With aggregation, can the part be shared by many wholes?",
-        "options": ["Yes", "No", "Only with composition", "Only if it's a weak entity"],
+        "options": [
+          "Yes",
+          "No",
+          "Only with composition",
+          "Only if it's a weak entity"
+        ],
         "answer": 0
       },
       {
@@ -624,7 +829,12 @@
       },
       {
         "q": "In the Registers ternary mapping, only Client is on a \"many\" end. What's the PK of Registration?",
-        "options": ["clientNo", "branchNo, staffNo", "clientNo, branchNo, staffNo", "dateJoined"],
+        "options": [
+          "clientNo",
+          "branchNo, staffNo",
+          "clientNo, branchNo, staffNo",
+          "dateJoined"
+        ],
         "answer": 0
       },
       {
@@ -637,17 +847,290 @@
         ],
         "answer": 1
       }
+    ],
+    "06-normalization": [
+      {
+        "q": "What is normalization?",
+        "options": [
+          "A way to speed up queries",
+          "A technique for producing relations with desirable properties, using the primary key and functional dependencies",
+          "Drawing an ER diagram",
+          "Adding indexes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is NOT a property of relations produced by normalization?",
+        "options": [
+          "Minimal number of attributes",
+          "Attributes with a close logical relationship together",
+          "Minimal redundancy",
+          "Every attribute duplicated in every relation"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "To avoid update anomalies, how far should you normalize at minimum?",
+        "options": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "BCNF"
+        ],
+        "answer": 2,
+        "explain": "Only 1NF is critical to create relations at all; 3NF is the minimum to avoid update anomalies."
+      },
+      {
+        "q": "In StaffBranch, deleting SA9 (the only staff at B007) also loses B007's address. Which anomaly?",
+        "options": [
+          "Insertion",
+          "Deletion",
+          "Modification",
+          "Transitive"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Adding a new branch with no staff in StaffBranch would need a null staffNo. Which anomaly?",
+        "options": [
+          "Insertion",
+          "Deletion",
+          "Modification",
+          "Partial"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Changing B003's address means updating three rows, and missing one causes inconsistency. Which anomaly?",
+        "options": [
+          "Insertion",
+          "Deletion",
+          "Modification",
+          "Lossless"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "The lossless-join property means…",
+        "options": [
+          "No data is ever deleted",
+          "Joining the smaller relations recovers the original relation exactly, with no lost or spurious rows",
+          "All FDs are preserved",
+          "Joins are fast"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Dependency preservation means…",
+        "options": [
+          "FDs can be enforced on each smaller relation without needing a join",
+          "Every relation has one FD",
+          "Foreign keys are kept",
+          "Nulls are not allowed"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "staffNo → position holds but position → staffNo doesn't. Why?",
+        "options": [
+          "position is a key",
+          "Each staff number has one position, but one position (e.g. Manager) maps to several staff",
+          "staffNo is null",
+          "It's a transitive dependency"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "An FD is a property of…",
+        "options": [
+          "Whatever data is currently in the table",
+          "The meaning (semantics) of the attributes — it must hold for all time",
+          "The DBMS",
+          "The index"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "staffNo, sName → branchNo still holds if you drop sName. What kind of dependency is it?",
+        "options": [
+          "Full",
+          "Partial",
+          "Transitive",
+          "Multivalued"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "staffNo → branchNo and branchNo → bAddress. bAddress is ____ dependent on staffNo.",
+        "options": [
+          "fully",
+          "partially",
+          "transitively",
+          "not"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A repeating group makes a table…",
+        "options": [
+          "1NF",
+          "Unnormalized (UNF)",
+          "3NF",
+          "BCNF"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "First Normal Form requires that…",
+        "options": [
+          "There are no partial dependencies",
+          "Each row/column intersection holds one and only one value",
+          "There are no transitive dependencies",
+          "Every determinant is a candidate key"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the two ways to remove a repeating group (UNF → 1NF)?",
+        "options": [
+          "Indexing and hashing",
+          "Flattening (fill in the empty cells) or splitting (move the group with a copy of the key into a new relation)",
+          "Deleting rows or columns",
+          "Joining and projecting"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Second Normal Form removes…",
+        "options": [
+          "Repeating groups",
+          "Partial dependencies on the primary key",
+          "Transitive dependencies",
+          "Overlapping candidate keys"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A 1NF relation has a single-attribute primary key. Is it automatically in 2NF?",
+        "options": [
+          "Yes — it can't have a partial dependency",
+          "No",
+          "Only if it has no nulls",
+          "Only for BCNF"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Third Normal Form removes…",
+        "options": [
+          "Repeating groups",
+          "Partial dependencies",
+          "Transitive dependencies on the primary key",
+          "All foreign keys"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In ClientRental, fd3 propertyNo → pAddress, rent, ownerNo, oName is removed at which step?",
+        "options": [
+          "UNF → 1NF",
+          "1NF → 2NF (partial dependency)",
+          "2NF → 3NF",
+          "3NF → BCNF"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In PropertyOwner, propertyNo → ownerNo → oName is removed at which step, creating Owner?",
+        "options": [
+          "1NF → 2NF",
+          "2NF → 3NF (transitive dependency)",
+          "UNF → 1NF",
+          "3NF → BCNF"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the final 3NF relations for the DreamHome lease?",
+        "options": [
+          "ClientRental only",
+          "Client, Rental, PropertyForRent, Owner",
+          "Client and Property",
+          "Staff and Branch"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "BCNF requires that…",
+        "options": [
+          "Every determinant is a candidate key",
+          "There are no repeating groups",
+          "The primary key is a single attribute",
+          "There are no nulls"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does BCNF differ from 2NF/3NF?",
+        "options": [
+          "BCNF only considers the primary key",
+          "2NF and 3NF only consider the primary key; BCNF considers all candidate keys",
+          "They are identical",
+          "BCNF allows partial dependencies"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In ClientInterview, staffNo, interviewDate → roomNo breaks BCNF. Why is it still allowed in 3NF?",
+        "options": [
+          "staffNo is the primary key",
+          "roomNo is part of a candidate key",
+          "It's a partial dependency",
+          "It isn't allowed in 3NF"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Decomposing ClientInterview into Interview and StaffRoom loses what?",
+        "options": [
+          "The lossless-join property",
+          "Dependency preservation — roomNo, interviewDate, interviewTime → staffNo, clientNo now spans both relations",
+          "All data",
+          "The primary key"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When can a BCNF violation happen?",
+        "options": [
+          "In any relation",
+          "Only with two or more composite candidate keys that overlap",
+          "Only with a single-attribute key",
+          "Only in UNF"
+        ],
+        "answer": 1
+      }
     ]
   },
   "final": [
     {
       "q": "A database is formally a ____ collection of logically related data plus a description of that data.",
-      "options": ["Private", "Shared", "Temporary", "Unstructured"],
+      "options": [
+        "Private",
+        "Shared",
+        "Temporary",
+        "Unstructured"
+      ],
       "answer": 1
     },
     {
       "q": "A company's billing and shipping apps each define their own customer files, which drift out of sync. Which approach caused this?",
-      "options": ["The database approach", "A file-based system", "A distributed DBMS", "A view"],
+      "options": [
+        "The database approach",
+        "A file-based system",
+        "A distributed DBMS",
+        "A view"
+      ],
       "answer": 1
     },
     {
@@ -662,22 +1145,42 @@
     },
     {
       "q": "A registrar should see student grades but HR should see only names and departments. Which DBMS feature fits?",
-      "options": ["Views", "DDL", "Composite keys", "Aggregation"],
+      "options": [
+        "Views",
+        "DDL",
+        "Composite keys",
+        "Aggregation"
+      ],
       "answer": 0
     },
     {
       "q": "Instructions for starting/stopping the DBMS and doing backups belong to which DBMS-environment component?",
-      "options": ["Hardware", "Data", "Procedures", "People"],
+      "options": [
+        "Hardware",
+        "Data",
+        "Procedures",
+        "People"
+      ],
       "answer": 2
     },
     {
       "q": "Hosting your database on Amazon RDS with a shared database but separate schemas per tenant is an example of…",
-      "options": ["A cloud database", "A file-based system", "Client-server only", "A hierarchical database"],
+      "options": [
+        "A cloud database",
+        "A file-based system",
+        "Client-server only",
+        "A hierarchical database"
+      ],
       "answer": 0
     },
     {
       "q": "A solicitor arranges a bid for a buyer, supported by a financial institution. Degree of Arranges?",
-      "options": ["2", "3", "4", "1"],
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
       "answer": 2
     },
     {
@@ -692,17 +1195,32 @@
     },
     {
       "q": "Each staff member oversees zero or more properties; each property is overseen by zero or one staff. This is…",
-      "options": ["1:1", "1:*", "*:*", "Ternary"],
+      "options": [
+        "1:1",
+        "1:*",
+        "*:*",
+        "Ternary"
+      ],
       "answer": 1
     },
     {
       "q": "Which multiplicity means \"one or many\"?",
-      "options": ["0..1", "1..1", "0..*", "1..*"],
+      "options": [
+        "0..1",
+        "1..1",
+        "0..*",
+        "1..*"
+      ],
       "answer": 3
     },
     {
       "q": "A model suggests a relationship between two entities, but for some occurrences the pathway doesn't exist. This is a…",
-      "options": ["Fan trap", "Chasm trap", "Composite attribute", "Generalization"],
+      "options": [
+        "Fan trap",
+        "Chasm trap",
+        "Composite attribute",
+        "Generalization"
+      ],
       "answer": 1
     },
     {
@@ -737,12 +1255,22 @@
     },
     {
       "q": "A university Person can be both a Student and an Employee, and every Person is at least one. Which constraint?",
-      "options": ["{Mandatory, Or}", "{Optional, Or}", "{Mandatory, And}", "{Optional, And}"],
+      "options": [
+        "{Mandatory, Or}",
+        "{Optional, Or}",
+        "{Mandatory, And}",
+        "{Optional, And}"
+      ],
       "answer": 2
     },
     {
       "q": "A Car has Wheels; a wheel can be moved to another car and exists on its own. Which relationship best fits?",
-      "options": ["Composition", "Aggregation", "Generalization", "Recursive"],
+      "options": [
+        "Composition",
+        "Aggregation",
+        "Generalization",
+        "Recursive"
+      ],
       "answer": 1
     },
     {
@@ -757,7 +1285,12 @@
     },
     {
       "q": "In the Branch instance with 4 columns and 5 rows, what are the degree and cardinality?",
-      "options": ["Degree 5, cardinality 4", "Degree 4, cardinality 5", "Degree 4, cardinality 4", "Degree 9, cardinality 1"],
+      "options": [
+        "Degree 5, cardinality 4",
+        "Degree 4, cardinality 5",
+        "Degree 4, cardinality 4",
+        "Degree 9, cardinality 1"
+      ],
       "answer": 1
     },
     {
@@ -793,7 +1326,12 @@
     },
     {
       "q": "In the PK/FK mechanism, the relation whose key gets copied is the ____, and the one receiving it is the ____.",
-      "options": ["child; parent", "parent; child", "owner; weak entity", "superclass; subclass"],
+      "options": [
+        "child; parent",
+        "parent; child",
+        "owner; weak entity",
+        "superclass; subclass"
+      ],
       "answer": 1
     },
     {
@@ -808,7 +1346,12 @@
     },
     {
       "q": "When mapping a strong entity with composite attribute name (fName, lName), the relation includes…",
-      "options": ["name as one column", "Only the simple parts fName and lName", "No name", "A separate Name relation"],
+      "options": [
+        "name as one column",
+        "Only the simple parts fName and lName",
+        "No name",
+        "A separate Name relation"
+      ],
       "answer": 1
     },
     {
@@ -823,7 +1366,12 @@
     },
     {
       "q": "Every client must be registered by a staff member (1..1 on the Staff side). What does this mean for staffNo in Client?",
-      "options": ["It can be null", "It should be NOT NULL", "It should be the PK", "It should be removed"],
+      "options": [
+        "It can be null",
+        "It should be NOT NULL",
+        "It should be the PK",
+        "It should be removed"
+      ],
       "answer": 1
     },
     {
@@ -878,7 +1426,12 @@
     },
     {
       "q": "Each phone number belongs to exactly one branch. In Telephone (telNo, branchNo), what is the PK?",
-      "options": ["telNo alone", "branchNo alone", "telNo, branchNo", "A surrogate ID"],
+      "options": [
+        "telNo alone",
+        "branchNo alone",
+        "telNo, branchNo",
+        "A surrogate ID"
+      ],
       "answer": 0,
       "explain": "Because telNo is an alternate key of Branch, it can be the PK alone. If numbers could be shared, the key would be telNo, branchNo."
     },
@@ -894,12 +1447,62 @@
     },
     {
       "q": "In Lease, deposit and duration are…",
-      "options": ["Stored columns", "Derived attributes computed from rent and lease dates", "Foreign keys", "Alternate keys"],
+      "options": [
+        "Stored columns",
+        "Derived attributes computed from rent and lease dates",
+        "Foreign keys",
+        "Alternate keys"
+      ],
       "answer": 1
     },
     {
       "q": "After deriving relations, what is the next step to validate them?",
-      "options": ["Normalization", "Specialization", "Building views", "Writing the web interface"],
+      "options": [
+        "Normalization",
+        "Specialization",
+        "Building views",
+        "Writing the web interface"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "A relation repeats branch addresses for every staff member. What problem does this cause?",
+      "options": [
+        "Concurrency",
+        "Update anomalies from data redundancy",
+        "Lossless join",
+        "Referential integrity"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Normalization approach 1 vs approach 2:",
+      "options": [
+        "1 builds relations bottom-up from data sources; 2 validates relations produced by mapping the ER model",
+        "1 validates; 2 builds",
+        "Both draw ER diagrams",
+        "Both skip FDs"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Every BCNF relation is in 3NF. Is every 3NF relation in BCNF?",
+      "options": [
+        "Yes",
+        "No",
+        "Only with surrogate keys",
+        "Only in 2NF"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which normal form is the only one critical for creating relations at all?",
+      "options": [
+        "1NF",
+        "2NF",
+        "3NF",
+        "BCNF"
+      ],
       "answer": 0
     }
   ]

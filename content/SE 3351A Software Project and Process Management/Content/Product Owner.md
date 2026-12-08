@@ -1,0 +1,1 @@
+The **product owner** is the [[Scrum Framework|Scrum]] role that **focuses on the product**. They own the overall vision and direction of the product, mainly from the **customer's perspective**, and are in charge of which features go into the [[Product Backlog]], each feature's priority, and planning their delivery across [[Sprint|sprints]].

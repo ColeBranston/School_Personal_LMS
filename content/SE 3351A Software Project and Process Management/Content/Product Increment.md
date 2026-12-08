@@ -1,0 +1,1 @@
+The **product increment** (*shippable product increment*) is the [[Scrum Framework|Scrum]] artifact produced by every [[Sprint]]: something of real **functional value** that could be shipped/deployed. Its commitment is the [[Definition of Done]].

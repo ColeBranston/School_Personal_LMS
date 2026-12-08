@@ -1,0 +1,1 @@
+The **product backlog** is a [[Scrum Framework|Scrum]] artifact: the **prioritized collection of all requirements known so far**. The [[Product Owner]] decides what goes in it and in what priority. Items are typically [[User Story|user stories]] grouped into [[Epic|epics]]; its commitment is the **Product Goal**.

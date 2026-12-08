@@ -55,19 +55,34 @@
       },
       {
         "q": "Project management balances desired results against constraints. Which are the constraints in this framing?",
-        "options": ["Scope and quality", "Time and cost", "Performance and scope", "Stakeholders and vendors"],
+        "options": [
+          "Scope and quality",
+          "Time and cost",
+          "Performance and scope",
+          "Stakeholders and vendors"
+        ],
         "answer": 1,
         "explain": "Desired results = scope, performance, quality. Constraints = time, cost."
       },
       {
         "q": "Which is NOT one of the five competing factors every project must deliver on?",
-        "options": ["Scope", "Expectations", "Quality", "Headcount"],
+        "options": [
+          "Scope",
+          "Expectations",
+          "Quality",
+          "Headcount"
+        ],
         "answer": 3,
         "explain": "The five: scope, time, cost, quality, expectations (stakeholder approval)."
       },
       {
         "q": "In the five competing factors, \"Expectations\" refers to…",
-        "options": ["The deadline", "Stakeholder approval", "The approved budget", "The deliverables"],
+        "options": [
+          "The deadline",
+          "Stakeholder approval",
+          "The approved budget",
+          "The deliverables"
+        ],
         "answer": 1
       },
       {
@@ -95,12 +110,22 @@
       },
       {
         "q": "How many project management processes does PMI define?",
-        "options": ["10", "24", "49", "5"],
+        "options": [
+          "10",
+          "24",
+          "49",
+          "5"
+        ],
         "answer": 2
       },
       {
         "q": "Process groups describe the ____, while knowledge areas describe the ____.",
-        "options": ["what; when", "when (and how); what", "cost; scope", "team; stakeholders"],
+        "options": [
+          "what; when",
+          "when (and how); what",
+          "cost; scope",
+          "team; stakeholders"
+        ],
         "answer": 1
       },
       {
@@ -115,18 +140,33 @@
       },
       {
         "q": "Which process group hands off deliverables and archives lessons learned?",
-        "options": ["Executing", "Monitoring and Controlling", "Closing", "Initiating"],
+        "options": [
+          "Executing",
+          "Monitoring and Controlling",
+          "Closing",
+          "Initiating"
+        ],
         "answer": 2
       },
       {
         "q": "Which is NOT one of the ten knowledge areas?",
-        "options": ["Procurement", "Stakeholder", "Marketing", "Risk"],
+        "options": [
+          "Procurement",
+          "Stakeholder",
+          "Marketing",
+          "Risk"
+        ],
         "answer": 2,
         "explain": "The ten: Integration, Scope, Schedule, Cost, Quality, Resource, Communications, Risk, Procurement, Stakeholder."
       },
       {
         "q": "Which knowledge area \"does the most work\" and stitches the other nine together?",
-        "options": ["Scope", "Integration", "Stakeholder", "Risk"],
+        "options": [
+          "Scope",
+          "Integration",
+          "Stakeholder",
+          "Risk"
+        ],
         "answer": 1,
         "explain": "Develop Project Charter, Develop PM Plan, Direct & Manage Work, Integrated Change Control and Close Project are all Integration."
       },
@@ -142,13 +182,23 @@
       },
       {
         "q": "\"Embed quality into processes and deliverables\" belongs to which mindset group?",
-        "options": ["Ownership", "Proactive", "Value-Driven", "Power skills"],
+        "options": [
+          "Ownership",
+          "Proactive",
+          "Value-Driven",
+          "Power skills"
+        ],
         "answer": 1,
         "explain": "Proactive: holistic view + embed quality. Ownership: accountable leader + empowered culture. Value-Driven: focus on value + sustainability."
       },
       {
         "q": "In the sustainability pyramid, what is the preferred first option for a negative outcome?",
-        "options": ["Compensate / offset", "Restore", "Minimize", "Avoid"],
+        "options": [
+          "Compensate / offset",
+          "Restore",
+          "Minimize",
+          "Avoid"
+        ],
         "answer": 3,
         "explain": "Avoid → Minimize → Restore → Compensate/Offset (last resort)."
       },
@@ -164,17 +214,32 @@
       },
       {
         "q": "Performing ROI and NPV cost-benefit analyses falls under which Talent Triangle leg?",
-        "options": ["Ways of Working", "Business Acumen", "Power Skills", "None — that's the sponsor's job"],
+        "options": [
+          "Ways of Working",
+          "Business Acumen",
+          "Power Skills",
+          "None — that's the sponsor's job"
+        ],
         "answer": 1
       },
       {
         "q": "Selecting and tailoring a predictive, adaptive or hybrid delivery approach is part of…",
-        "options": ["Ways of Working", "Business Acumen", "Power Skills", "Procurement"],
+        "options": [
+          "Ways of Working",
+          "Business Acumen",
+          "Power Skills",
+          "Procurement"
+        ],
         "answer": 0
       },
       {
         "q": "According to the notes, communication can take up to what share of a project manager's job?",
-        "options": ["10%", "50%", "90%", "25%"],
+        "options": [
+          "10%",
+          "50%",
+          "90%",
+          "25%"
+        ],
         "answer": 2
       }
     ],
@@ -201,7 +266,12 @@
       },
       {
         "q": "Where are the findings of Identify Stakeholders recorded?",
-        "options": ["Risk register", "Stakeholder register", "Project charter", "WBS dictionary"],
+        "options": [
+          "Risk register",
+          "Stakeholder register",
+          "Project charter",
+          "WBS dictionary"
+        ],
         "answer": 1
       },
       {
@@ -217,7 +287,12 @@
       },
       {
         "q": "Which stakeholder grid is the most common?",
-        "options": ["Impact and influence", "Power and influence", "Power and interest", "Salience model"],
+        "options": [
+          "Impact and influence",
+          "Power and influence",
+          "Power and interest",
+          "Salience model"
+        ],
         "answer": 2
       },
       {
@@ -252,12 +327,22 @@
       },
       {
         "q": "Influencing a vendor or supplier outside your organization is which direction of influence?",
-        "options": ["Upward", "Downward", "Sideward", "Outward"],
+        "options": [
+          "Upward",
+          "Downward",
+          "Sideward",
+          "Outward"
+        ],
         "answer": 3
       },
       {
         "q": "Influencing a peer in another department who is neither above nor below you is…",
-        "options": ["Upward", "Sideward", "Outward", "Downward"],
+        "options": [
+          "Upward",
+          "Sideward",
+          "Outward",
+          "Downward"
+        ],
         "answer": 1
       },
       {
@@ -283,20 +368,35 @@
       },
       {
         "q": "In the major project constraints table, which constraint was added beyond the earlier five factors to capture uncertainty?",
-        "options": ["Risk", "Scope", "Quality", "Budget"],
+        "options": [
+          "Risk",
+          "Scope",
+          "Quality",
+          "Budget"
+        ],
         "answer": 0
       }
     ],
     "06-project-planning-part-1": [
       {
         "q": "How many of the 49 processes are in the Planning process group?",
-        "options": ["2", "10", "24", "12"],
+        "options": [
+          "2",
+          "10",
+          "24",
+          "12"
+        ],
         "answer": 2,
         "explain": "Initiating 2, Planning 24, Executing 10, Monitoring & Controlling 12, Closing 1."
       },
       {
         "q": "Which knowledge area is the only one that reaches all five process groups?",
-        "options": ["Scope", "Integration", "Risk", "Stakeholder"],
+        "options": [
+          "Scope",
+          "Integration",
+          "Risk",
+          "Stakeholder"
+        ],
         "answer": 1
       },
       {
@@ -321,28 +421,53 @@
       },
       {
         "q": "Which process produces the requirements traceability matrix?",
-        "options": ["Define Scope", "Collect Requirements", "Plan Scope Management", "Create WBS"],
+        "options": [
+          "Define Scope",
+          "Collect Requirements",
+          "Plan Scope Management",
+          "Create WBS"
+        ],
         "answer": 1
       },
       {
         "q": "\"Include course creation and assessment features; explicitly record the excluded capabilities\" is an example of which process?",
-        "options": ["Collect Requirements", "Define Scope", "Create WBS", "Plan Quality Management"],
+        "options": [
+          "Collect Requirements",
+          "Define Scope",
+          "Create WBS",
+          "Plan Quality Management"
+        ],
         "answer": 1
       },
       {
         "q": "\"Gradebook integration has to be done before end-to-end acceptance testing can begin\" is an output of thinking from which process?",
-        "options": ["Define Activities", "Sequence Activities", "Estimate Activity Durations", "Develop Schedule"],
+        "options": [
+          "Define Activities",
+          "Sequence Activities",
+          "Estimate Activity Durations",
+          "Develop Schedule"
+        ],
         "answer": 1,
         "explain": "Sequence Activities identifies dependencies; output is the project schedule network diagram."
       },
       {
         "q": "Which process rolls up cost estimates and sets the authorized cost baseline?",
-        "options": ["Estimate Costs", "Plan Cost Management", "Determine Budget", "Develop Schedule"],
+        "options": [
+          "Estimate Costs",
+          "Plan Cost Management",
+          "Determine Budget",
+          "Develop Schedule"
+        ],
         "answer": 2
       },
       {
         "q": "Which process produces the team charter?",
-        "options": ["Plan Resource Management", "Develop Project Charter", "Plan Communications Management", "Estimate Activity Resources"],
+        "options": [
+          "Plan Resource Management",
+          "Develop Project Charter",
+          "Plan Communications Management",
+          "Estimate Activity Resources"
+        ],
         "answer": 0
       },
       {
@@ -367,17 +492,32 @@
       },
       {
         "q": "Deciding whether to buy a video integration service and setting selection criteria is…",
-        "options": ["Plan Procurement Management", "Plan Resource Management", "Estimate Costs", "Plan Scope Management"],
+        "options": [
+          "Plan Procurement Management",
+          "Plan Resource Management",
+          "Estimate Costs",
+          "Plan Scope Management"
+        ],
         "answer": 0
       },
       {
         "q": "A previous portal cost $80,000 and the new one needs 25% more effort. Analogous estimation gives…",
-        "options": ["$60,000", "$100,000", "$105,000", "$80,025"],
+        "options": [
+          "$60,000",
+          "$100,000",
+          "$105,000",
+          "$80,025"
+        ],
         "answer": 1
       },
       {
         "q": "Using PERT, a task has O = 10, M = 15, P = 26 hours. What is E?",
-        "options": ["15 hours", "16 hours", "17 hours", "17.5 hours"],
+        "options": [
+          "15 hours",
+          "16 hours",
+          "17 hours",
+          "17.5 hours"
+        ],
         "answer": 1,
         "explain": "E = (O + 4M + P) / 6 = (10 + 60 + 26) / 6 = 96 / 6 = 16."
       },
@@ -393,13 +533,23 @@
       },
       {
         "q": "An aircraft control system with strict timing constraints is a typical ____ COCOMO project.",
-        "options": ["Organic", "Semi-detached", "Embedded", "Parametric"],
+        "options": [
+          "Organic",
+          "Semi-detached",
+          "Embedded",
+          "Parametric"
+        ],
         "answer": 2,
         "explain": "Coefficients a/b: organic 2.4/1.05, semi-detached 3.0/1.12, embedded 3.6/1.20."
       },
       {
         "q": "135 function points at 12 hours per FP gives an effort of…",
-        "options": ["147 hours", "1,350 hours", "1,620 hours", "11.25 hours"],
+        "options": [
+          "147 hours",
+          "1,350 hours",
+          "1,620 hours",
+          "11.25 hours"
+        ],
         "answer": 2
       },
       {
@@ -414,8 +564,996 @@
       },
       {
         "q": "Which estimation method is described as detailed and transparent but time-consuming?",
-        "options": ["Expert judgment", "Analogous", "Bottom-up", "Three-point"],
+        "options": [
+          "Expert judgment",
+          "Analogous",
+          "Bottom-up",
+          "Three-point"
+        ],
         "answer": 2
+      }
+    ],
+    "07-executing-part-1": [
+      {
+        "q": "What does the Executing process group do?",
+        "options": [
+          "Authorizes the project",
+          "Performs the planned work and coordinates people, resources and stakeholders to carry out the approved plan",
+          "Compares actual results with the plan",
+          "Hands off deliverables and archives lessons"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many of the 49 processes are in Executing, and across how many knowledge areas?",
+        "options": [
+          "24 across 10",
+          "10 across 7",
+          "12 across 10",
+          "2 across 2"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which knowledge areas have NO Executing process?",
+        "options": [
+          "Scope, Schedule and Cost",
+          "Quality, Risk and Procurement",
+          "Integration and Stakeholder",
+          "Resource and Communications"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Executing asks ____; Monitoring & Controlling asks ____.",
+        "options": [
+          "Are results matching the plan? / Are we doing the work?",
+          "Are we doing the work? / Are results matching the plan?",
+          "Who has a stake? / What is the scope?",
+          "What will it cost? / How long will it take?"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Do the Executing processes run one after another?",
+        "options": [
+          "Yes, in the order listed",
+          "No — they interact continuously",
+          "Only in Agile projects",
+          "Only Integration runs first"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The team builds the course module and folds in an approved accessibility change. Which process?",
+        "options": [
+          "Manage Quality",
+          "Direct and Manage Project Work",
+          "Perform Integrated Change Control",
+          "Develop Team"
+        ],
+        "answer": 1,
+        "explain": "Direct and Manage Project Work performs the planned work and implements approved changes."
+      },
+      {
+        "q": "Which output of Direct and Manage Project Work feeds Monitoring & Controlling?",
+        "options": [
+          "The project charter",
+          "Work performance data",
+          "The WBS",
+          "The stakeholder register"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A PM instinctively resolves an issue based on past projects but can't easily write the method down. What kind of knowledge is this?",
+        "options": [
+          "Explicit",
+          "Tacit",
+          "Codified",
+          "Procedural"
+        ],
+        "answer": 1,
+        "explain": "Tacit knowledge is personal and hard to express; explicit knowledge is easy to codify into words, charts and reports."
+      },
+      {
+        "q": "Documenting a reusable SSO integration pattern after a hard integration is part of…",
+        "options": [
+          "Manage Project Knowledge",
+          "Manage Communications",
+          "Control Quality",
+          "Acquire Resources"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the difference between Manage Quality and Control Quality?",
+        "options": [
+          "They are the same process",
+          "Manage Quality improves the process used to create the work; Control Quality assesses the results",
+          "Manage Quality tests deliverables; Control Quality audits processes",
+          "Control Quality happens in Executing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Adding an automated accessibility check to the CI pipeline after recurring defects is…",
+        "options": [
+          "Control Quality",
+          "Manage Quality",
+          "Validate Scope",
+          "Implement Risk Responses"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Securing a UX designer for four weeks and reserving test devices is…",
+        "options": [
+          "Acquire Resources",
+          "Develop Team",
+          "Control Resources",
+          "Plan Resource Management"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Running a Git/CI workshop and pairing new developers with experienced ones is…",
+        "options": [
+          "Manage Team",
+          "Develop Team",
+          "Acquire Resources",
+          "Manage Project Knowledge"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Two developers disagree on an architecture decision and the PM facilitates a fact-based discussion. Which process?",
+        "options": [
+          "Develop Team",
+          "Manage Team",
+          "Manage Stakeholder Engagement",
+          "Manage Communications"
+        ],
+        "answer": 1,
+        "explain": "Manage Team tracks performance, resolves conflict and gives feedback."
+      },
+      {
+        "q": "The identity-provider integration is delayed, so the risk owner activates the planned mock-service response. Which process?",
+        "options": [
+          "Plan Risk Responses",
+          "Implement Risk Responses",
+          "Monitor Risks",
+          "Identify Risks"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Evaluating penetration-testing vendors and awarding the contract is…",
+        "options": [
+          "Plan Procurement Management",
+          "Conduct Procurements",
+          "Control Procurements",
+          "Acquire Resources"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Faculty resist a new gradebook while students want mobile usability; the PM demos prototypes and facilitates trade-offs. Which process?",
+        "options": [
+          "Plan Stakeholder Engagement",
+          "Manage Stakeholder Engagement",
+          "Monitor Stakeholder Engagement",
+          "Identify Stakeholders"
+        ],
+        "answer": 1
+      }
+    ],
+    "08-monitoring-and-controlling-part-1": [
+      {
+        "q": "What does Monitoring and Controlling mean?",
+        "options": [
+          "Doing the planned work",
+          "Comparing actual results with the plan to decide whether action is needed",
+          "Approving the charter",
+          "Writing the project plan"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many processes are in Monitoring & Controlling?",
+        "options": [
+          "10",
+          "12",
+          "24",
+          "7"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Are process groups sequential phases?",
+        "options": [
+          "Yes, strictly",
+          "No — they're logical groupings; monitoring can start before execution and continue through closing",
+          "Only Monitoring is a phase",
+          "Only in waterfall projects"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "\"We are $5,000 over budget so far\" is…",
+        "options": [
+          "Work performance data",
+          "A variance",
+          "Work performance information",
+          "A change request"
+        ],
+        "answer": 2,
+        "explain": "Data = raw actuals ($30,000 spent). Variance = the difference from plan (−$5,000). Information = the interpretation."
+      },
+      {
+        "q": "\"We have spent $30,000 so far on this activity\" is…",
+        "options": [
+          "Work performance data",
+          "Work performance information",
+          "A forecast",
+          "A baseline"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Completed work is worth $40,000 and actual cost is $50,000. What is the CPI?",
+        "options": [
+          "1.25",
+          "0.8",
+          "0.2",
+          "10,000"
+        ],
+        "answer": 1,
+        "explain": "CPI = value of completed work ÷ actual cost = 40,000 ÷ 50,000 = 0.8 — 80¢ of value per dollar spent."
+      },
+      {
+        "q": "A component is wearing down, so it's replaced before the machine fails. What type of action?",
+        "options": [
+          "Corrective",
+          "Preventive",
+          "Defect repair",
+          "Scope change"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Modifying a nonconforming product so it meets requirements is…",
+        "options": [
+          "Corrective action",
+          "Preventive action",
+          "Defect repair (rework)",
+          "Validate Scope"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the goal of integrated change control?",
+        "options": [
+          "Eliminate all change",
+          "Control changes and prevent unnecessary ones",
+          "Approve every request",
+          "Delay changes until closing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is NOT something the change management plan identifies?",
+        "options": [
+          "Who has authority to approve or reject changes",
+          "What constitutes a change",
+          "Who can submit a change request",
+          "The source code branching strategy"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Configuration management vs version control:",
+        "options": [
+          "Configuration management gives the latest version; version control gives access to previous versions",
+          "They're identical",
+          "Configuration management gives previous versions",
+          "Version control is only for code"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the change control process, what comes right after a stakeholder identifies the need for a change?",
+        "options": [
+          "Implement the change",
+          "Perform an impact analysis",
+          "Verify the change",
+          "Close the project"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A change request is rejected. Is the change log still updated?",
+        "options": [
+          "No, only approved changes are logged",
+          "Yes — rejected and deferred requests are recorded too",
+          "Only if the sponsor asks",
+          "Only for scope changes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which process integrates performance information from all the other control processes into an overall assessment?",
+        "options": [
+          "Monitor and Control Project Work",
+          "Perform Integrated Change Control",
+          "Control Scope",
+          "Monitor Risks"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Control Quality vs Validate Scope:",
+        "options": [
+          "Control Quality produces accepted deliverables; Validate Scope produces verified ones",
+          "Control Quality verifies correctness (verified deliverable); Validate Scope obtains formal acceptance (accepted deliverable)",
+          "They are the same",
+          "Validate Scope happens before Control Quality"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The team starts adding a chatbot that isn't in the WBS. The manager routes it through change control. Which process spotted this?",
+        "options": [
+          "Validate Scope",
+          "Control Scope",
+          "Control Quality",
+          "Define Scope"
+        ],
+        "answer": 1,
+        "explain": "That's scope creep — Control Scope protects the scope baseline."
+      },
+      {
+        "q": "Adding resources to recover the schedule is ____; overlapping activities is ____.",
+        "options": [
+          "fast tracking; crashing",
+          "crashing; fast tracking",
+          "rework; crashing",
+          "leveling; smoothing"
+        ],
+        "answer": 1,
+        "explain": "Crashing can add cost; fast tracking adds coordination and rework risk."
+      },
+      {
+        "q": "The project has spent less than planned. Does this prove it's cost-efficient?",
+        "options": [
+          "Yes",
+          "No — compare actual cost with the value of the work actually completed",
+          "Only if the schedule is on track",
+          "Only if CPI is below 1"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Control Resources covers which resources?",
+        "options": [
+          "Team members",
+          "Physical resources like equipment and facilities",
+          "Money",
+          "Stakeholders"
+        ],
+        "answer": 1,
+        "explain": "People and team performance are handled by Manage Team in Executing."
+      },
+      {
+        "q": "Implement Risk Responses vs Monitor Risks:",
+        "options": [
+          "Implement carries out responses; Monitor evaluates whether they're working and finds new risks",
+          "They're the same",
+          "Monitor carries them out",
+          "Implement is a Planning process"
+        ],
+        "answer": 0
+      }
+    ],
+    "09-intro-to-agile-and-scrum": [
+      {
+        "q": "Which focus area differs most between disciplines like software and construction?",
+        "options": [
+          "Initiating",
+          "Planning",
+          "Executing",
+          "Closing"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is a disadvantage of the waterfall model?",
+        "options": [
+          "Clear milestones",
+          "No working software until late, so expectations can be misaligned",
+          "Thorough documentation",
+          "Simple to understand"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Waterfall is ideal for…",
+        "options": [
+          "Projects with changing requirements",
+          "Stable projects with well-defined, predictable requirements",
+          "High-risk research",
+          "Startups"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does the iterative model handle risk compared with waterfall?",
+        "options": [
+          "Higher risk — defects found late",
+          "Lower risk — flaws found and fixed early in each cycle",
+          "Same risk",
+          "It ignores risk"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does Agile add on top of the iterative model?",
+        "options": [
+          "More documentation",
+          "Extreme adaptability and a people-first mindset, with ultra-short cycles",
+          "Longer iterations",
+          "Siloed teams"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Agile is a ____; a framework like Scrum is the ____.",
+        "options": [
+          "process; mindset",
+          "philosophical mindset (the why/what); operational engine (the how)",
+          "tool; method",
+          "plan; schedule"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who created the Agile Manifesto?",
+        "options": [
+          "PMI",
+          "17 experienced developers in 2001, including Scrum's founders",
+          "Kent Beck alone",
+          "The Scrum Alliance"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Scrum is…",
+        "options": [
+          "A technique for building products",
+          "An agile framework within which various processes and techniques are used",
+          "A programming language",
+          "A type of waterfall"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which are the three Scrum artifacts?",
+        "options": [
+          "Product Backlog, Sprint Backlog, Product Increment",
+          "Charter, WBS, Schedule",
+          "Sprint, Daily Scrum, Retrospective",
+          "Epic, Feature, Story"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many Scrum events are there?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective."
+      },
+      {
+        "q": "What are Scrum's three pillars?",
+        "options": [
+          "Commitment, focus, respect",
+          "Transparency, inspection, adaptation",
+          "Plan, do, check",
+          "Roles, events, artifacts"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is NOT one of Scrum's five values?",
+        "options": [
+          "Courage",
+          "Openness",
+          "Velocity",
+          "Respect"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Who decides what goes in the product backlog and its priority?",
+        "options": [
+          "Scrum Master",
+          "Product Owner",
+          "Development team",
+          "Sponsor"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The Scrum Master focuses on ____ and removes ____.",
+        "options": [
+          "the product; features",
+          "the process; impediments",
+          "the code; bugs",
+          "the budget; costs"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How long is a sprint?",
+        "options": [
+          "Variable, as long as needed",
+          "A fixed duration of at most 30 days, typically 1–4 weeks",
+          "Always 6 months",
+          "One day"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which three things does each member share at the daily scrum?",
+        "options": [
+          "Budget, schedule, scope",
+          "What they did yesterday, what they'll do today, any impediments",
+          "Risks, issues, changes",
+          "Stories, tasks, points"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The sprint backlog is…",
+        "options": [
+          "All known requirements",
+          "The subset of the product backlog chosen for the current sprint, broken down into tasks",
+          "The finished product",
+          "The list of impediments"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the current Scrum Guide, which commitment goes with the Increment?",
+        "options": [
+          "Product Goal",
+          "Sprint Goal",
+          "Definition of Done",
+          "Velocity"
+        ],
+        "answer": 2
+      }
+    ],
+    "10-more-about-scrum": [
+      {
+        "q": "What should each release have?",
+        "options": [
+          "A start date, a release date, a goal and the related stories",
+          "Only a release date",
+          "A charter",
+          "A Gantt chart"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "The first release is usually the…",
+        "options": [
+          "Beta",
+          "MVP",
+          "Final product",
+          "Prototype"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Eric Ries defines the MVP as the version that…",
+        "options": [
+          "Has every planned feature",
+          "Allows the maximum validated learning about customers with the least effort",
+          "Is cheapest to build",
+          "Is ready for sale to everyone"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the candle → lantern → light bulb picture of an MVP, what's the key idea?",
+        "options": [
+          "Build the light bulb first",
+          "Every stage is already usable on its own",
+          "Only the last stage matters",
+          "Each stage is thrown away"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the Eisenhower matrix applied to MVP scoping, an important but not urgent feature should be…",
+        "options": [
+          "Included in the MVP",
+          "Planned for the beta launch",
+          "Delegated to a third party",
+          "Eliminated"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which MoSCoW category goes into the MVP for sure?",
+        "options": [
+          "Must have",
+          "Should have",
+          "Could have",
+          "Won't have"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why do story points use a non-linear, roughly Fibonacci scale?",
+        "options": [
+          "To count hours precisely",
+          "To avoid counting and compare tasks relative to each other",
+          "Because Jira requires it",
+          "To calculate cost"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A task is estimated at 40 story points. What should happen?",
+        "options": [
+          "Include it in the sprint",
+          "Break it down — 20–40 is too big for one sprint",
+          "Give it to one developer",
+          "Delete it"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In planning poker, why do people hide their card until everyone reveals?",
+        "options": [
+          "It's a game rule",
+          "To avoid biasing others (anchoring)",
+          "To save time",
+          "So the PO can decide"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In planning poker, estimates vary a lot. What happens next?",
+        "options": [
+          "Take the average immediately",
+          "The people with the min and max values explain their reasoning, then re-vote",
+          "The Scrum Master decides",
+          "Skip the task"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In sprint planning for the first sprint, how is capacity set?",
+        "options": [
+          "Using velocity",
+          "By estimating how much effort the team can spend as a total of story points",
+          "By the sponsor",
+          "By the number of stories"
+        ],
+        "answer": 1,
+        "explain": "Later sprints can use velocity."
+      },
+      {
+        "q": "On a sprint burndown, the remaining-work line is BELOW the guideline. What does that mean?",
+        "options": [
+          "The team is behind",
+          "The team is on track to finish all its work by the end of the sprint",
+          "The sprint failed",
+          "Scope was added"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which chart tracks progress on one epic across multiple sprints?",
+        "options": [
+          "Sprint burndown",
+          "Epic burndown",
+          "Velocity chart",
+          "Task board"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many sprints of data does the epic burndown's completion forecast need?",
+        "options": [
+          "1",
+          "2",
+          "At least 3",
+          "10"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Completed points over the last four sprints: 20, 24, 30, 26. What's the velocity?",
+        "options": [
+          "24",
+          "25",
+          "26",
+          "100"
+        ],
+        "answer": 1,
+        "explain": "(20 + 24 + 30 + 26) ÷ 4 = 100 ÷ 4 = 25."
+      },
+      {
+        "q": "In sprint execution, what's enough for design models?",
+        "options": [
+          "Full UML documentation",
+          "Nothing fancy — a photo of a whiteboard or a paper doodle",
+          "No design at all",
+          "A formal SRS"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who attends the sprint review?",
+        "options": [
+          "Only developers",
+          "All stakeholders, including customers or their representative",
+          "Only the Scrum Master",
+          "Only the PO"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the sprint retrospective for?",
+        "options": [
+          "Demonstrating the product",
+          "Continuous improvement: what went well, what went wrong, and how to change for the next sprint",
+          "Estimating stories",
+          "Releasing the product"
+        ],
+        "answer": 1
+      }
+    ],
+    "11-other-agile-approaches": [
+      {
+        "q": "Lean is a ____, Kanban is a ____, XP is ____, and Scrumban is a ____.",
+        "options": [
+          "method; mindset; a hybrid; set of practices",
+          "mindset; method; a set of practices; hybrid",
+          "framework; tool; a role; ceremony",
+          "practice; hybrid; a mindset; method"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Lean's core idea is…",
+        "options": [
+          "Plan everything up front",
+          "The customer defines value; everything that doesn't add it is waste",
+          "Work in fixed sprints",
+          "Pair on all code"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Code written but not yet released is which of the seven wastes?",
+        "options": [
+          "Extra features",
+          "Partially done work",
+          "Handoffs",
+          "Delays"
+        ],
+        "answer": 1,
+        "explain": "It's software's version of factory inventory: it has cost money but delivers nothing until released."
+      },
+      {
+        "q": "Functionality nobody actually uses is which waste?",
+        "options": [
+          "Defects",
+          "Extra features",
+          "Relearning",
+          "Task switching"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Knowledge lost when work passes between people is…",
+        "options": [
+          "Handoffs",
+          "Delays",
+          "Relearning",
+          "Motion"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Fixing a broken build immediately, like Toyota's andon cord, is which Lean tool?",
+        "options": [
+          "Kaizen",
+          "Stop the line",
+          "Five whys",
+          "Pull systems"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Retrospectives are a ____ practice.",
+        "options": [
+          "Kaizen",
+          "Value stream mapping",
+          "Build-measure-learn",
+          "Stop the line"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is Kanban's defining feature?",
+        "options": [
+          "Fixed-length sprints",
+          "It's non-disruptive — start with your current process, make it visible, improve in small steps",
+          "New roles",
+          "Mandatory pair programming"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Limiting work in progress turns the workflow into a…",
+        "options": [
+          "Push system",
+          "Pull system",
+          "Sprint",
+          "Waterfall"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The Develop column has a WIP limit of 3 and holds 3 cards. A developer finishes their task. What should they do?",
+        "options": [
+          "Pull a new card into Develop",
+          "Help unblock or test existing work instead of starting a new card",
+          "Raise the WIP limit",
+          "Start a card in a private column"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "On a Kanban board, when does cycle time start?",
+        "options": [
+          "When the idea is logged",
+          "At the commitment point (Backlog → Ready)",
+          "When testing starts",
+          "At release"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which flow metric is the early-warning signal for an item at risk?",
+        "options": [
+          "Throughput",
+          "Work item age",
+          "WIP",
+          "Velocity"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Average WIP is 12 items and throughput is 4 items per week. Average cycle time?",
+        "options": [
+          "48 weeks",
+          "3 weeks",
+          "0.33 weeks",
+          "16 weeks"
+        ],
+        "answer": 1,
+        "explain": "Little's Law: cycle time = WIP ÷ throughput = 12 ÷ 4 = 3 weeks."
+      },
+      {
+        "q": "Little's Law is valid for…",
+        "options": [
+          "Forecasting a single item exactly",
+          "Averages over a stable system",
+          "Story points",
+          "Only Scrum teams"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which two Kanban cadences do most single teams need?",
+        "options": [
+          "Strategy and operations reviews",
+          "The daily Kanban meeting and replenishment",
+          "Risk review and delivery planning",
+          "All seven"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In Scrumban, when does planning happen?",
+        "options": [
+          "Every two weeks, always",
+          "On demand — when the Ready queue drops below a set level",
+          "Once a year",
+          "Never"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does Scrumban add from Kanban?",
+        "options": [
+          "A prioritized backlog",
+          "A board with WIP limits, pulling work, flow metrics, and planning on demand",
+          "Retrospectives",
+          "A cross-functional team"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who developed XP?",
+        "options": [
+          "Kent Beck (with Ron Jeffries and Ward Cunningham)",
+          "Eric Ries",
+          "Corey Ladas",
+          "David Anderson"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which XP value was added in the 2nd edition (2004)?",
+        "options": [
+          "Courage",
+          "Respect",
+          "Simplicity",
+          "Feedback"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the TDD cycle?",
+        "options": [
+          "Green → red → refactor",
+          "Red → green → refactor",
+          "Refactor → red → green",
+          "Code → test → ship"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In TDD, why watch the new test fail first?",
+        "options": [
+          "To waste time",
+          "It proves the test actually tests something",
+          "It's required by Jira",
+          "To find the bug"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In pair programming, the navigator…",
+        "options": [
+          "Types the code",
+          "Reviews each line and thinks ahead about design, naming and edge cases",
+          "Writes documentation",
+          "Manages the backlog"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In XP's nested feedback loops, which is the fastest (seconds)?",
+        "options": [
+          "Continuous integration",
+          "Pair programming",
+          "Stand-up",
+          "Release plan"
+        ],
+        "answer": 1
       }
     ]
   },
@@ -432,7 +1570,12 @@
     },
     {
       "q": "A sponsor demands the same scope two months earlier with no extra budget. Which factor is most likely to suffer?",
-      "options": ["Quality", "The charter", "Process groups", "Stakeholder register"],
+      "options": [
+        "Quality",
+        "The charter",
+        "Process groups",
+        "Stakeholder register"
+      ],
       "answer": 0,
       "explain": "With scope, time and cost fixed, quality (or expectations) absorbs the pressure."
     },
@@ -448,7 +1591,12 @@
     },
     {
       "q": "\"Measure progress and evaluate changes against the plan\" describes which process group?",
-      "options": ["Executing", "Planning", "Monitoring and Controlling", "Closing"],
+      "options": [
+        "Executing",
+        "Planning",
+        "Monitoring and Controlling",
+        "Closing"
+      ],
       "answer": 2
     },
     {
@@ -463,38 +1611,73 @@
     },
     {
       "q": "A PM who owns the project outcome, not just the assigned tasks, is following which principle?",
-      "options": ["Focus on value", "Be an accountable leader", "Adopt a holistic view", "Build an empowered culture"],
+      "options": [
+        "Focus on value",
+        "Be an accountable leader",
+        "Adopt a holistic view",
+        "Build an empowered culture"
+      ],
       "answer": 1
     },
     {
       "q": "A team judges its work by tickets closed rather than benefit delivered. Which principle are they missing?",
-      "options": ["Focus on value", "Embed quality", "Empowered culture", "Holistic view"],
+      "options": [
+        "Focus on value",
+        "Embed quality",
+        "Empowered culture",
+        "Holistic view"
+      ],
       "answer": 0
     },
     {
       "q": "A project can't avoid some e-waste, so it reduces it as much as possible. Which sustainability pyramid level is this?",
-      "options": ["Avoid", "Minimize", "Restore", "Offset"],
+      "options": [
+        "Avoid",
+        "Minimize",
+        "Restore",
+        "Offset"
+      ],
       "answer": 1
     },
     {
       "q": "The 49-process / 5-group structure comes from which PMBOK edition?",
-      "options": ["Sixth", "Seventh", "Eighth", "Fifth"],
+      "options": [
+        "Sixth",
+        "Seventh",
+        "Eighth",
+        "Fifth"
+      ],
       "answer": 0,
       "explain": "The project management mindset comes from the Eighth Edition."
     },
     {
       "q": "Resolving a conflict between two developers with empathy and emotional intelligence is a ____ skill.",
-      "options": ["Ways of Working", "Business Acumen", "Power", "Procurement"],
+      "options": [
+        "Ways of Working",
+        "Business Acumen",
+        "Power",
+        "Procurement"
+      ],
       "answer": 2
     },
     {
       "q": "Keeping project objectives aligned with the organization's broader strategy is part of…",
-      "options": ["Power skills", "Business acumen", "Ways of working", "Quality management"],
+      "options": [
+        "Power skills",
+        "Business acumen",
+        "Ways of working",
+        "Quality management"
+      ],
       "answer": 1
     },
     {
       "q": "Which input is used to develop the project charter?",
-      "options": ["Business documents", "Risk register", "WBS", "Schedule baseline"],
+      "options": [
+        "Business documents",
+        "Risk register",
+        "WBS",
+        "Schedule baseline"
+      ],
       "answer": 0
     },
     {
@@ -509,7 +1692,12 @@
     },
     {
       "q": "The CFO can cancel your project but rarely asks for updates. On a power/interest grid they are…",
-      "options": ["High power, high interest", "High power, low interest", "Low power, high interest", "Low power, low interest"],
+      "options": [
+        "High power, high interest",
+        "High power, low interest",
+        "Low power, high interest",
+        "Low power, low interest"
+      ],
       "answer": 1
     },
     {
@@ -524,7 +1712,12 @@
     },
     {
       "q": "Persuading senior management to approve extra testing time is which direction of influence?",
-      "options": ["Upward", "Downward", "Sideward", "Outward"],
+      "options": [
+        "Upward",
+        "Downward",
+        "Sideward",
+        "Outward"
+      ],
       "answer": 0
     },
     {
@@ -539,7 +1732,12 @@
     },
     {
       "q": "Plan Stakeholder Engagement is the follow-on to which Initiating process?",
-      "options": ["Develop Project Charter", "Identify Stakeholders", "Collect Requirements", "Define Scope"],
+      "options": [
+        "Develop Project Charter",
+        "Identify Stakeholders",
+        "Collect Requirements",
+        "Define Scope"
+      ],
       "answer": 1
     },
     {
@@ -564,12 +1762,22 @@
     },
     {
       "q": "\"Decompose the assessment module into work packages for quizzes and rubrics\" is…",
-      "options": ["Define Activities", "Create WBS", "Define Scope", "Estimate Costs"],
+      "options": [
+        "Define Activities",
+        "Create WBS",
+        "Define Scope",
+        "Estimate Costs"
+      ],
       "answer": 1
     },
     {
       "q": "Which process works out which activities are needed for each WBS work package?",
-      "options": ["Define Activities", "Sequence Activities", "Develop Schedule", "Plan Schedule Management"],
+      "options": [
+        "Define Activities",
+        "Sequence Activities",
+        "Develop Schedule",
+        "Plan Schedule Management"
+      ],
       "answer": 0
     },
     {
@@ -584,27 +1792,52 @@
     },
     {
       "q": "\"Define accessibility checks, response-time targets and acceptance tests\" is…",
-      "options": ["Plan Quality Management", "Collect Requirements", "Plan Risk Management", "Estimate Activity Resources"],
+      "options": [
+        "Plan Quality Management",
+        "Collect Requirements",
+        "Plan Risk Management",
+        "Estimate Activity Resources"
+      ],
       "answer": 0
     },
     {
       "q": "\"Schedule regular sponsor updates and summaries of pilot feedback\" is…",
-      "options": ["Plan Stakeholder Engagement", "Plan Communications Management", "Manage Communications", "Identify Stakeholders"],
+      "options": [
+        "Plan Stakeholder Engagement",
+        "Plan Communications Management",
+        "Manage Communications",
+        "Identify Stakeholders"
+      ],
       "answer": 1
     },
     {
       "q": "\"Rank privacy approval delays higher than minor interface polish concerns\" is…",
-      "options": ["Identify Risks", "Perform Qualitative Risk Analysis", "Perform Quantitative Risk Analysis", "Plan Risk Responses"],
+      "options": [
+        "Identify Risks",
+        "Perform Qualitative Risk Analysis",
+        "Perform Quantitative Risk Analysis",
+        "Plan Risk Responses"
+      ],
       "answer": 1
     },
     {
       "q": "\"Model the probability of missing the semester launch date\" is…",
-      "options": ["Plan Risk Management", "Perform Quantitative Risk Analysis", "Develop Schedule", "Monitor Risks"],
+      "options": [
+        "Plan Risk Management",
+        "Perform Quantitative Risk Analysis",
+        "Develop Schedule",
+        "Monitor Risks"
+      ],
       "answer": 1
     },
     {
       "q": "\"Assign a mitigation owner to the privacy approval risk\" is…",
-      "options": ["Identify Risks", "Plan Risk Responses", "Implement Risk Responses", "Plan Risk Management"],
+      "options": [
+        "Identify Risks",
+        "Plan Risk Responses",
+        "Implement Risk Responses",
+        "Plan Risk Management"
+      ],
       "answer": 1
     },
     {
@@ -629,13 +1862,23 @@
     },
     {
       "q": "A task could take 4, 6 or 14 days. What is the PERT estimate?",
-      "options": ["6 days", "7 days", "8 days", "6.5 days"],
+      "options": [
+        "6 days",
+        "7 days",
+        "8 days",
+        "6.5 days"
+      ],
       "answer": 1,
       "explain": "(4 + 4×6 + 14) / 6 = 42 / 6 = 7."
     },
     {
       "q": "You have reliable KLOC estimates and calibrated coefficients. Which method fits?",
-      "options": ["Parametric (COCOMO)", "Expert judgment", "Analogous", "Function points"],
+      "options": [
+        "Parametric (COCOMO)",
+        "Expert judgment",
+        "Analogous",
+        "Function points"
+      ],
       "answer": 0
     },
     {
@@ -660,17 +1903,143 @@
     },
     {
       "q": "Which is NOT one of the five function types in function point estimation?",
-      "options": ["External inputs", "Internal logical files", "Lines of code", "External interface files"],
+      "options": [
+        "External inputs",
+        "Internal logical files",
+        "Lines of code",
+        "External interface files"
+      ],
       "answer": 2
     },
     {
       "q": "Which method's main limitation is that it's subjective?",
-      "options": ["Expert judgment", "Bottom-up", "COCOMO", "Function points"],
+      "options": [
+        "Expert judgment",
+        "Bottom-up",
+        "COCOMO",
+        "Function points"
+      ],
       "answer": 0
     },
     {
       "q": "Which method's main advantage is that it explicitly addresses uncertainty?",
-      "options": ["Analogous", "Three-point / PERT", "Bottom-up", "Expert judgment"],
+      "options": [
+        "Analogous",
+        "Three-point / PERT",
+        "Bottom-up",
+        "Expert judgment"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Implementing an approved change request happens in which process group?",
+      "options": [
+        "Planning",
+        "Executing",
+        "Monitoring & Controlling",
+        "Closing"
+      ],
+      "answer": 1,
+      "explain": "Direct and Manage Project Work implements approved changes; Perform Integrated Change Control (M&C) approves them."
+    },
+    {
+      "q": "Auditing the process against standards to prevent future defects is ____; testing the finished deliverable is ____.",
+      "options": [
+        "Control Quality; Manage Quality",
+        "Manage Quality; Control Quality",
+        "Validate Scope; Control Scope",
+        "Plan Quality; Validate Scope"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "The instructor signs an acceptance record for the gradebook after tests pass. Which process?",
+      "options": [
+        "Control Quality",
+        "Validate Scope",
+        "Control Scope",
+        "Close Project"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "CPI = 36,000 ÷ 48,000 = 0.75 means…",
+      "options": [
+        "The project is under budget",
+        "Only 75¢ of value is being earned per dollar spent",
+        "75% of the work is done",
+        "The schedule is 25% late"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "In which change-control step is the change request sent to the CCB?",
+      "options": [
+        "After the impact analysis",
+        "Before identifying the need",
+        "After implementing it",
+        "After verifying it"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Scrum's three roles are…",
+      "options": [
+        "Sponsor, PM, team",
+        "Product Owner, Scrum Master, Development Team",
+        "Driver, navigator, tester",
+        "Customer, analyst, developer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "A team's last 6 sprints completed 17.5, 13.5, 38.5, 18, 33 and 28 points. What's the velocity?",
+      "options": [
+        "24.75",
+        "28",
+        "148.5",
+        "21"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "A board with no WIP limits and columns To Do → In Progress → Done is a Scrum ____; adding WIP limits makes it a ____.",
+      "options": [
+        "burndown; velocity chart",
+        "task board; Kanban board",
+        "backlog; sprint",
+        "epic; feature"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which approach is described as \"a mindset\" with no ceremonies of its own?",
+      "options": [
+        "Scrum",
+        "Kanban",
+        "Lean",
+        "XP"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "A team mixes planned product work with unplanned maintenance requests and wants Scrum's retros plus continuous flow. Best fit?",
+      "options": [
+        "Waterfall",
+        "Scrumban",
+        "Pure Scrum",
+        "Build-and-fix"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Halving WIP at the same throughput does what to average cycle time?",
+      "options": [
+        "Doubles it",
+        "Halves it",
+        "No change",
+        "Makes it zero"
+      ],
       "answer": 1
     }
   ]

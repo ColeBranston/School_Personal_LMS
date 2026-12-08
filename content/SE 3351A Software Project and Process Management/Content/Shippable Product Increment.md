@@ -1,0 +1,1 @@
+A **shippable product increment** is the outcome of every [[Sprint]]: something of real **functional value** that could be deployed. In [[Scrum]] the increment is the artifact tied to the [[Definition of Done]].

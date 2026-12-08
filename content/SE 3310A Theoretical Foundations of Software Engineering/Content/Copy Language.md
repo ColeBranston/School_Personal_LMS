@@ -8,3 +8,5 @@ xy²z = 0ᵖ⁺ᵏ1 0ᵖ1
 - **k even:** the first half of xy²z has length p + 1 + k/2 ≤ p + k, so it lies inside the leading zeros and is all zeros. Then ww would be all zeros — but the string contains two 1s
 
 Contradiction either way.
+
+**How far up it sits.** Not regular — and not even context-free: no DFA, regular expression, CFG or PDA handles it ([[Non-context-freeness of ww]], Lecture 10). A [[Turing Machine]] recognizes it comfortably, with a # delimiter marking the middle ([[TM for the Copy Language]], Lecture 11) — the first concrete proof that the outermost ring of the [[Chomsky Hierarchy]] is strictly larger than context-free.

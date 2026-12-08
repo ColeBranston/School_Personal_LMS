@@ -1,0 +1,7 @@
+services:
+  lms:
+    build: .
+    image: y3t1-lms
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
