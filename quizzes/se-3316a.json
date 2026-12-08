@@ -13,7 +13,12 @@
       },
       {
         "q": "Which lab carries the most weight of the lab mark?",
-        "options": ["Lab 1 — HTML & CSS", "Lab 2 — JavaScript", "Lab 3 — ReST", "Lab 4 — Web app"],
+        "options": [
+          "Lab 1 — HTML & CSS",
+          "Lab 2 — JavaScript",
+          "Lab 3 — ReST",
+          "Lab 4 — Web app"
+        ],
         "answer": 3,
         "explain": "Lab 1 15%, Lab 2 10%, Lab 3 24%, Lab 4 51%."
       },
@@ -49,7 +54,12 @@
       },
       {
         "q": "In the lab environment, what is the single source of truth between machines?",
-        "options": ["Your laptop", "The lab workstation", "GitHub", "AWS"],
+        "options": [
+          "Your laptop",
+          "The lab workstation",
+          "GitHub",
+          "AWS"
+        ],
         "answer": 2
       },
       {
@@ -96,14 +106,24 @@
       },
       {
         "q": "Which server-side runtime and framework does the course use?",
-        "options": ["Python + Django", "Node.js + Express", "Java + Spring", "PHP + Laravel"],
+        "options": [
+          "Python + Django",
+          "Node.js + Express",
+          "Java + Spring",
+          "PHP + Laravel"
+        ],
         "answer": 1
       }
     ],
     "02-html-and-css": [
       {
         "q": "Who coined the term \"hypertext\" and when?",
-        "options": ["Tim Berners-Lee, 1989", "Ted Nelson, 1968", "Vannevar Bush, 1945", "Paul Otlet, 1934"],
+        "options": [
+          "Tim Berners-Lee, 1989",
+          "Ted Nelson, 1968",
+          "Vannevar Bush, 1945",
+          "Paul Otlet, 1934"
+        ],
         "answer": 1
       },
       {
@@ -118,7 +138,12 @@
       },
       {
         "q": "What are the three constituents of the World Wide Web?",
-        "options": ["HTML, URL, HTTP", "HTML, CSS, JavaScript", "TCP, IP, DNS", "SGML, XML, HTML"],
+        "options": [
+          "HTML, URL, HTTP",
+          "HTML, CSS, JavaScript",
+          "TCP, IP, DNS",
+          "SGML, XML, HTML"
+        ],
         "answer": 0
       },
       {
@@ -133,12 +158,22 @@
       },
       {
         "q": "HTML describes a document's ____, and browsers are free to interpret tags differently when rendering.",
-        "options": ["Visual appearance", "Logical structure", "Network address", "Behaviour"],
+        "options": [
+          "Visual appearance",
+          "Logical structure",
+          "Network address",
+          "Behaviour"
+        ],
         "answer": 1
       },
       {
         "q": "In http://example.com/ex/one/, what is example.com?",
-        "options": ["Scheme", "Server", "Path", "Fragment"],
+        "options": [
+          "Scheme",
+          "Server",
+          "Path",
+          "Fragment"
+        ],
         "answer": 1
       },
       {
@@ -153,7 +188,12 @@
       },
       {
         "q": "A user sees www.apple.com with a valid padlock, but the real URL is https://www.xn--80ak6aa92e.com/. What attack is this?",
-        "options": ["CSRF", "IDN homograph attack", "Session hijacking", "SQL injection"],
+        "options": [
+          "CSRF",
+          "IDN homograph attack",
+          "Session hijacking",
+          "SQL injection"
+        ],
         "answer": 1,
         "explain": "A Cyrillic 'а' looks identical to Latin 'a'. A valid TLS cert proves you reached that domain, not the one you think you read."
       },
@@ -179,7 +219,12 @@
       },
       {
         "q": "How do you write the < character in HTML content?",
-        "options": ["\\<", "&lt;", "<<", "%3C"],
+        "options": [
+          "\\<",
+          "&lt;",
+          "<<",
+          "%3C"
+        ],
         "answer": 1
       },
       {
@@ -215,7 +260,12 @@
       },
       {
         "q": "Rules: b {red} · b b {blue} · b.foo {green} · b b.foo {yellow}. What colour is <b class=\"foo\"> nested inside another <b>?",
-        "options": ["Red", "Blue", "Green", "Yellow"],
+        "options": [
+          "Red",
+          "Blue",
+          "Green",
+          "Yellow"
+        ],
         "answer": 3,
         "explain": "The most specific selector wins, not the last one written. b b.foo beats b.foo."
       },
@@ -241,13 +291,23 @@
       },
       {
         "q": "HIRAGANA LETTER SA is U+3055. What does U+3055 represent?",
-        "options": ["A glyph", "A code point", "A byte sequence", "A font"],
+        "options": [
+          "A glyph",
+          "A code point",
+          "A byte sequence",
+          "A font"
+        ],
         "answer": 1,
         "explain": "Character → number is the code point. Number → picture is the glyph. Number → bytes is the encoding."
       },
       {
         "q": "In UTF-8, a first byte starting with 1110 means…",
-        "options": ["1 code unit", "2 code units", "3 code units", "4 code units"],
+        "options": [
+          "1 code unit",
+          "2 code units",
+          "3 code units",
+          "4 code units"
+        ],
         "answer": 2
       },
       {
@@ -292,14 +352,24 @@
       },
       {
         "q": "Which organization has maintained the HTML spec as a living standard since 2019?",
-        "options": ["W3C", "WHATWG", "IETF", "IANA"],
+        "options": [
+          "W3C",
+          "WHATWG",
+          "IETF",
+          "IANA"
+        ],
         "answer": 1
       }
     ],
     "03-javascript": [
       {
         "q": "JavaScript's object model is…",
-        "options": ["Class-based like Java", "Prototype-based", "Not object-oriented", "Struct-based"],
+        "options": [
+          "Class-based like Java",
+          "Prototype-based",
+          "Not object-oriented",
+          "Struct-based"
+        ],
         "answer": 1
       },
       {
@@ -345,22 +415,42 @@
       },
       {
         "q": "What does === test?",
-        "options": ["Equality with type coercion", "Equality of value and type", "Assignment", "Reference identity only"],
+        "options": [
+          "Equality with type coercion",
+          "Equality of value and type",
+          "Assignment",
+          "Reference identity only"
+        ],
         "answer": 1
       },
       {
         "q": "Which keyword is recommended for declaring variables because it obeys block scope?",
-        "options": ["var", "let", "No keyword", "global"],
+        "options": [
+          "var",
+          "let",
+          "No keyword",
+          "global"
+        ],
         "answer": 1
       },
       {
         "q": "A variable assigned with no keyword (x = 42;) is…",
-        "options": ["Block-scoped", "Function-scoped", "Always global", "A constant"],
+        "options": [
+          "Block-scoped",
+          "Function-scoped",
+          "Always global",
+          "A constant"
+        ],
         "answer": 2
       },
       {
         "q": "Which value is truthy?",
-        "options": ["0", "\"\"", "NaN", "\"false\""],
+        "options": [
+          "0",
+          "\"\"",
+          "NaN",
+          "\"false\""
+        ],
         "answer": 3,
         "explain": "The falsy values are exactly false, null, \"\", '', 0, NaN and undefined. The string \"false\" is non-empty, so truthy."
       },
@@ -386,18 +476,33 @@
       },
       {
         "q": "Which way of declaring a function should be avoided because it causes many problems?",
-        "options": ["Declaration", "Expression", "IIFE", "new Function(…) constructor with the body as a string"],
+        "options": [
+          "Declaration",
+          "Expression",
+          "IIFE",
+          "new Function(…) constructor with the body as a string"
+        ],
         "answer": 3
       },
       {
         "q": "An arrow function does NOT have its own…",
-        "options": ["Parameters", "Return value", "this", "Body"],
+        "options": [
+          "Parameters",
+          "Return value",
+          "this",
+          "Body"
+        ],
         "answer": 2,
         "explain": "Arrow functions have no own this, super, new.target or arguments."
       },
       {
         "q": "A function passed into another function to be invoked later is a…",
-        "options": ["Constructor", "Callback", "Prototype", "Closure"],
+        "options": [
+          "Constructor",
+          "Callback",
+          "Prototype",
+          "Closure"
+        ],
         "answer": 1
       },
       {
@@ -412,7 +517,12 @@
       },
       {
         "q": "console.log(myString) runs before var myString = 'Hello' in the same function. What is printed?",
-        "options": ["'Hello'", "undefined", "ReferenceError", "null"],
+        "options": [
+          "'Hello'",
+          "undefined",
+          "ReferenceError",
+          "null"
+        ],
         "answer": 1,
         "explain": "The declaration is hoisted, not the initialization."
       },
@@ -458,13 +568,23 @@
       },
       {
         "q": "Which is safer for inserting simple text into an element?",
-        "options": ["innerHTML", "innerText", "document.write", "eval"],
+        "options": [
+          "innerHTML",
+          "innerText",
+          "document.write",
+          "eval"
+        ],
         "answer": 1,
         "explain": "innerHTML is fast but risks injecting unvalidated markup."
       },
       {
         "q": "querySelectorAll() returns…",
-        "options": ["A live NodeList", "A static (not live) NodeList", "A single element", "An array of strings"],
+        "options": [
+          "A live NodeList",
+          "A static (not live) NodeList",
+          "A single element",
+          "An array of strings"
+        ],
         "answer": 1
       },
       {
@@ -479,7 +599,12 @@
       },
       {
         "q": "Code touching an element errors because the element isn't loaded yet. Where should initialization go?",
-        "options": ["window.onload", "Inside <head> directly", "document.write", "A CSS file"],
+        "options": [
+          "window.onload",
+          "Inside <head> directly",
+          "document.write",
+          "A CSS file"
+        ],
         "answer": 0
       },
       {
@@ -496,7 +621,12 @@
     "04-the-http-protocol": [
       {
         "q": "Which is NOT one of HTTP's four defining traits?",
-        "options": ["Client–server", "Request–response", "Stateful", "Carried over TCP"],
+        "options": [
+          "Client–server",
+          "Request–response",
+          "Stateful",
+          "Carried over TCP"
+        ],
         "answer": 2,
         "explain": "HTTP is stateless — each request stands alone."
       },
@@ -512,63 +642,123 @@
       },
       {
         "q": "IP delivery is…",
-        "options": ["Guaranteed and ordered", "Best-effort, not guaranteed", "Encrypted", "Connection-oriented"],
+        "options": [
+          "Guaranteed and ordered",
+          "Best-effort, not guaranteed",
+          "Encrypted",
+          "Connection-oriented"
+        ],
         "answer": 1
       },
       {
         "q": "Which IPv4 range is private address space?",
-        "options": ["8.8.8.0 – 8.8.8.255", "192.168.0.0 – 192.168.255.255", "142.108.0.0 – 142.108.255.255", "1.1.1.0 – 1.1.1.255"],
+        "options": [
+          "8.8.8.0 – 8.8.8.255",
+          "192.168.0.0 – 192.168.255.255",
+          "142.108.0.0 – 142.108.255.255",
+          "1.1.1.0 – 1.1.1.255"
+        ],
         "answer": 1
       },
       {
         "q": "How is FF01:0:0:0:0:0:0:43 written in compressed IPv6 form?",
-        "options": ["FF01::43", "FF01:43", "FF01:0::43:0", "::FF01:43"],
+        "options": [
+          "FF01::43",
+          "FF01:43",
+          "FF01:0::43:0",
+          "::FF01:43"
+        ],
         "answer": 0
       },
       {
         "q": "A TCP socket is identified by…",
-        "options": ["A domain name", "An (IP address, port number) pair", "A MAC address", "A URL"],
+        "options": [
+          "A domain name",
+          "An (IP address, port number) pair",
+          "A MAC address",
+          "A URL"
+        ],
         "answer": 1
       },
       {
         "q": "In the TCP example, ACK 2 never arrives. What does the sender do?",
-        "options": ["Give up", "Resend packet 2", "Send ACK 2 itself", "Restart the connection"],
+        "options": [
+          "Give up",
+          "Resend packet 2",
+          "Send ACK 2 itself",
+          "Restart the connection"
+        ],
         "answer": 1
       },
       {
         "q": "HTTPS uses which default port?",
-        "options": ["80", "8080", "443", "22"],
+        "options": [
+          "80",
+          "8080",
+          "443",
+          "22"
+        ],
         "answer": 2
       },
       {
         "q": "One domain name maps to multiple IP addresses. This enables…",
-        "options": ["Virtual hosting", "Load balancing", "Private addressing", "Pipelining"],
+        "options": [
+          "Virtual hosting",
+          "Load balancing",
+          "Private addressing",
+          "Pipelining"
+        ],
         "answer": 1,
         "explain": "Load balancing = one domain → many IPs. Virtual hosting = many domains → one IP."
       },
       {
         "q": "How does an HTTP server know the request headers are finished?",
-        "options": ["A blank line", "Content-Length", "The connection closes", "A special END header"],
+        "options": [
+          "A blank line",
+          "Content-Length",
+          "The connection closes",
+          "A special END header"
+        ],
         "answer": 0
       },
       {
         "q": "A request for /foo maps to a directory. What does the server look for?",
-        "options": ["foo.html", "index.html (or index.htm)", "default.css", "Nothing — 404"],
+        "options": [
+          "foo.html",
+          "index.html (or index.htm)",
+          "default.css",
+          "Nothing — 404"
+        ],
         "answer": 1
       },
       {
         "q": "In Accept-Language: en-US,en;q=0.5, what does q=0.5 mean?",
-        "options": ["Quality of service", "A preference weight between 0 and 1", "Query number 5", "Timeout"],
+        "options": [
+          "Quality of service",
+          "A preference weight between 0 and 1",
+          "Query number 5",
+          "Timeout"
+        ],
         "answer": 1
       },
       {
         "q": "Which two methods must every HTTP server implement?",
-        "options": ["GET and POST", "GET and HEAD", "POST and PUT", "OPTIONS and TRACE"],
+        "options": [
+          "GET and POST",
+          "GET and HEAD",
+          "POST and PUT",
+          "OPTIONS and TRACE"
+        ],
         "answer": 1
       },
       {
         "q": "Which methods are idempotent but NOT safe?",
-        "options": ["GET, HEAD", "PUT, DELETE", "POST, PATCH", "OPTIONS, TRACE"],
+        "options": [
+          "GET, HEAD",
+          "PUT, DELETE",
+          "POST, PATCH",
+          "OPTIONS, TRACE"
+        ],
         "answer": 1
       },
       {
@@ -583,12 +773,22 @@
       },
       {
         "q": "Which status code class means a client error?",
-        "options": ["2xx", "3xx", "4xx", "5xx"],
+        "options": [
+          "2xx",
+          "3xx",
+          "4xx",
+          "5xx"
+        ],
         "answer": 2
       },
       {
         "q": "A form with <option value=\"med\">Medium</option> is submitted with Medium selected. What is sent?",
-        "options": ["foo_sel=Medium", "foo_sel=med", "Medium", "foo_sel=1"],
+        "options": [
+          "foo_sel=Medium",
+          "foo_sel=med",
+          "Medium",
+          "foo_sel=1"
+        ],
         "answer": 1
       },
       {
@@ -623,19 +823,34 @@
       },
       {
         "q": "What's the recommended way to make HTTP Basic auth acceptable?",
-        "options": ["Use Digest instead", "Use it over HTTPS", "Use a longer password", "Use GET"],
+        "options": [
+          "Use Digest instead",
+          "Use it over HTTPS",
+          "Use a longer password",
+          "Use GET"
+        ],
         "answer": 1,
         "explain": "Digest relies on MD5, which is broken. Basic over HTTPS lets TLS do the protecting."
       },
       {
         "q": "Which Cache-Control directive forbids storing a copy anywhere?",
-        "options": ["no-cache", "no-store", "private", "must-revalidate"],
+        "options": [
+          "no-cache",
+          "no-store",
+          "private",
+          "must-revalidate"
+        ],
         "answer": 1,
         "explain": "no-cache allows a copy but forces revalidation before each reuse."
       },
       {
         "q": "A server returns 206 Partial Content. What did the client send?",
-        "options": ["A Range header", "A POST", "Connection: close", "An If-Modified-Since header"],
+        "options": [
+          "A Range header",
+          "A POST",
+          "Connection: close",
+          "An If-Modified-Since header"
+        ],
         "answer": 0
       },
       {
@@ -670,7 +885,12 @@
       },
       {
         "q": "Signing with the private key so anyone with the public key can verify it gives…",
-        "options": ["Confidentiality", "A digital signature", "A hash", "Symmetric encryption"],
+        "options": [
+          "Confidentiality",
+          "A digital signature",
+          "A hash",
+          "Symmetric encryption"
+        ],
         "answer": 1
       },
       {
@@ -683,17 +903,801 @@
         ],
         "answer": 1
       }
+    ],
+    "05-server-side-scripting": [
+      {
+        "q": "With server-side scripting, what does the browser receive?",
+        "options": [
+          "The script's source code",
+          "The database",
+          "The server's configuration",
+          "The generated HTML"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does MEAN stand for?",
+        "options": [
+          "MySQL, Express, Apache, Node.js",
+          "MongoDB, Ember, Apache, Nginx",
+          "MongoDB, Express, Angular, Node.js",
+          "MySQL, Ember, Angular, Node.js"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does LAMP stand for?",
+        "options": [
+          "Linux, Angular, MongoDB, PHP",
+          "Linux, Apache, MySQL, PHP",
+          "Linux, Apache, MongoDB, Python",
+          "LDAP, Apache, MySQL, Perl"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In REST, what do URLs represent?",
+        "options": [
+          "Verbs: actions",
+          "Database queries",
+          "HTML files only",
+          "Nouns: resources"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Is REST a standard?",
+        "options": [
+          "Yes, from the W3C",
+          "No, it is a design pattern",
+          "Yes, from ISO",
+          "No, it is a programming language"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which HTTP method is safe?",
+        "options": [
+          "GET",
+          "PUT",
+          "POST",
+          "DELETE"
+        ],
+        "answer": 0,
+        "explain": "Safe means it doesn't change anything on the server."
+      },
+      {
+        "q": "Which HTTP method is neither safe nor idempotent?",
+        "options": [
+          "GET",
+          "PUT",
+          "POST",
+          "DELETE"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which request creates part 042 with that given ID in the course's REST example?",
+        "options": [
+          "GET /parts/042",
+          "PUT /parts/042",
+          "POST /parts/create?id=042",
+          "DELETE /parts/042"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is Express?",
+        "options": [
+          "A NoSQL database",
+          "Routing middleware for Node.js",
+          "A front-end framework",
+          "A JavaScript engine"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which engine runs JavaScript in Node.js?",
+        "options": [
+          "V8",
+          "SpiderMonkey",
+          "Apache",
+          "Kestrel"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In Mongoose, what does a Schema define?",
+        "options": [
+          "The URL routes",
+          "The server's port",
+          "The structure of each record",
+          "The HTML template"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What are the settled states of a promise?",
+        "options": [
+          "Fulfilled or rejected",
+          "Pending or fulfilled",
+          "Pending or rejected",
+          "Open or closed"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A handler is added with .then() after the promise is fulfilled. What happens?",
+        "options": [
+          "It is ignored",
+          "It throws an error",
+          "It still runs",
+          "The promise restarts"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Unlike an event, how many times can a promise succeed or fail?",
+        "options": [
+          "Any number of times",
+          "Twice",
+          "Never",
+          "Once"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which input sanitization approach is recommended?",
+        "options": [
+          "Reject known bad and accept everything else",
+          "Accept known good and reject everything else",
+          "Accept everything and log it",
+          "Trust input from logged-in users"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A user's \"name\" contains JavaScript that runs in other users' browsers. What attack is it?",
+        "options": [
+          "SQL injection",
+          "Cross-site scripting",
+          "Denial of service",
+          "Phishing"
+        ],
+        "answer": 1
+      }
+    ],
+    "06-angular": [
+      {
+        "q": "What language is Angular written in?",
+        "options": [
+          "PHP",
+          "TypeScript",
+          "Java",
+          "CoffeeScript"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What main problem do frameworks like Angular solve?",
+        "options": [
+          "Compressing images",
+          "Encrypting traffic",
+          "Keeping server data and the DOM in sync",
+          "Hosting databases"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is two-way data binding?",
+        "options": [
+          "The component updates the DOM only",
+          "DOM events update the component only",
+          "Two servers share data",
+          "Changes in the DOM and the model update each other"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In Angular, what defines a view?",
+        "options": [
+          "A service",
+          "A component",
+          "A provider",
+          "A token"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How do components get services?",
+        "options": [
+          "Inheritance",
+          "Dependency injection",
+          "Global variables",
+          "HTTP requests"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What tells Angular how to use a class?",
+        "options": [
+          "A decorator's metadata",
+          "Its file size",
+          "A comment",
+          "Its database table"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "When do decorators apply, compared with inheritance?",
+        "options": [
+          "At compile time; inheritance is at run time",
+          "Both at compile time",
+          "Neither changes behaviour",
+          "At run time; inheritance is at compile time"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is a single page application?",
+        "options": [
+          "A site with one paragraph",
+          "Loaded once, then updated in place without full reloads",
+          "An app with one user",
+          "A page with no JavaScript"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In React, what is useState() for?",
+        "options": [
+          "Calling the back-end",
+          "Routing URLs",
+          "Styling elements",
+          "Storing information inside a component"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In React, what is useEffect() typically used for in this course?",
+        "options": [
+          "Declaring HTML",
+          "Defining types",
+          "Talking to the back-end",
+          "Storing passwords"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "The front-end runs on port 4200 and the back-end on 3000 of the same host. Why does CORS matter?",
+        "options": [
+          "Ports above 3000 are blocked",
+          "HTTP requires one port",
+          "Different ports make requests cross-origin",
+          "It doesn't matter"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does [1,2,3,4].filter(n => n % 2) return?",
+        "options": [
+          "[1, 3]",
+          "[2, 4]",
+          "[1, 0, 1, 0]",
+          "2"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does [1,2,3].map(n => n * 2) return?",
+        "options": [
+          "12",
+          "[1, 2, 3]",
+          "[2, 4, 6]",
+          "[1, 4, 9]"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Without an initial value, what does [1,2,3].reduce((s, c) => s + c*c) return?",
+        "options": [
+          "6",
+          "36",
+          "14",
+          "13"
+        ],
+        "answer": 2,
+        "explain": "s starts at 1, then 1 + 4 + 9. It matches the sum of squares only because 1 squared is 1."
+      },
+      {
+        "q": "How does an observable differ from a promise?",
+        "options": [
+          "It delivers exactly one value",
+          "It can deliver many values over time",
+          "It can't report errors",
+          "It runs only on the server"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the three parts of a JWT?",
+        "options": [
+          "User, password, token",
+          "Header, payload, signature",
+          "Key, value, hash",
+          "Header, body, footer"
+        ],
+        "answer": 1
+      }
+    ],
+    "07-xml-technologies": [
+      {
+        "q": "What is XML?",
+        "options": [
+          "A programming language",
+          "A database",
+          "A framework for defining markup languages",
+          "A replacement for HTTP"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Conceptually, what is an XML document?",
+        "options": [
+          "A tree",
+          "A table",
+          "A list",
+          "A graph with cycles"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which is NOT well-formed?",
+        "options": [
+          "<x><y></x></y>",
+          "<x><y></y></x>",
+          "<x/>",
+          "<x a=\"1\"></x>"
+        ],
+        "answer": 0,
+        "explain": "Tags must nest properly."
+      },
+      {
+        "q": "How many root elements must an XML document have?",
+        "options": [
+          "Exactly one",
+          "At least one",
+          "At most two",
+          "Any number"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does valid differ from well-formed?",
+        "options": [
+          "Valid only means proper syntax",
+          "Valid also conforms to a schema",
+          "Well-formed requires a schema",
+          "They mean the same"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is one of the five predefined entity references?",
+        "options": [
+          "&apos;",
+          "&nbsp;",
+          "&copy;",
+          "&euro;"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What problem do namespaces solve?",
+        "options": [
+          "Slow parsing",
+          "Ambiguous element names when languages are combined",
+          "Missing end tags",
+          "Encryption"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does a namespace declaration bind to a prefix?",
+        "options": [
+          "A file path",
+          "A URI",
+          "A database",
+          "A color"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the scope of a namespace declaration?",
+        "options": [
+          "The whole document always",
+          "Only its sibling elements",
+          "Only the next element",
+          "The element containing it and its contents"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is a schema?",
+        "options": [
+          "A stylesheet",
+          "A formal definition of the syntax of an XML language",
+          "A parser",
+          "An XML comment"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does XSLT do?",
+        "options": [
+          "Validates XML",
+          "Stores XML",
+          "Encrypts XML",
+          "Transforms XML documents into other documents"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What kind of document is an XSLT stylesheet?",
+        "options": [
+          "A CSS file",
+          "A JavaScript file",
+          "An XML document",
+          "A binary file"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is XPath for?",
+        "options": [
+          "Formatting pages for print",
+          "Referring to parts of an XML document",
+          "Sending XML by email",
+          "Compressing XML"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A root A has children B, C, D, and B has children E, F. What is the document order?",
+        "options": [
+          "A, B, C, D, E, F",
+          "E, F, B, C, D, A",
+          "A, B, E, F, C, D",
+          "A, D, C, B, F, E"
+        ],
+        "answer": 2
+      }
+    ],
+    "08-social-ethical-and-legal-issues": [
+      {
+        "q": "Which service means tampering is detected?",
+        "options": [
+          "Confidentiality",
+          "Integrity",
+          "Authenticity",
+          "Non-repudiation"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which service means a sender can't deny sending a message?",
+        "options": [
+          "Non-repudiation",
+          "Integrity",
+          "Confidentiality",
+          "Authenticity"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which security services does SSL/TLS provide, according to the notes?",
+        "options": [
+          "All five",
+          "Only confidentiality",
+          "Non-repudiation and DoS protection",
+          "Confidentiality, integrity and authenticity"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How does privacy differ from security?",
+        "options": [
+          "Privacy is purely technical",
+          "Security is not well understood",
+          "Privacy is a social issue that is less well defined",
+          "They are identical"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which Canadian law covers personal information used by for-profit companies?",
+        "options": [
+          "Privacy Act",
+          "PHIPA",
+          "PIPEDA",
+          "CCPA"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does Canada's Privacy Act cover?",
+        "options": [
+          "How the federal government handles personal information",
+          "Health information in Ontario",
+          "Private companies only",
+          "Children's websites"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which law covers health information in Ontario?",
+        "options": [
+          "HIPAA",
+          "PIPEDA",
+          "COPPA",
+          "PHIPA"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which law covers information collected from children in the US?",
+        "options": [
+          "CCPA",
+          "COPPA",
+          "HIPAA",
+          "GDPR"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which law includes a limited right to erasure?",
+        "options": [
+          "HIPAA",
+          "DMCA",
+          "GDPR",
+          "PIPEDA"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does copyright protect?",
+        "options": [
+          "The idea itself",
+          "Only registered works",
+          "A specific production, not the idea",
+          "Only software"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does a patent require that copyright doesn't?",
+        "options": [
+          "Full disclosure and an approval process",
+          "A website",
+          "A trademark",
+          "Nothing"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "DMCA section 512(c) is a safe harbour for what?",
+        "options": [
+          "Online storage",
+          "System caching",
+          "Transitory communications",
+          "Information location tools"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How do the DMCA and Canada's Notice and Notice differ?",
+        "options": [
+          "The DMCA forwards a notice; Canada takes content down first",
+          "The DMCA takes content down first; Notice and Notice forwards a notice",
+          "They are identical",
+          "Canada has no copyright system"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Under Notice and Notice, how long must an OSP keep a record if no claim is filed?",
+        "options": [
+          "14 days",
+          "Six months",
+          "One year",
+          "Five years"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "To keep its safe harbour, an OSP needs a policy to do what?",
+        "options": [
+          "Read all users' email",
+          "Pay copyright owners",
+          "Ban uploads",
+          "Terminate repeat infringers' accounts"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does WCAG cover?",
+        "options": [
+          "Children's privacy",
+          "Copyright claims",
+          "Accessible web content",
+          "Encryption standards"
+        ],
+        "answer": 2
+      }
+    ],
+    "09-semantic-web": [
+      {
+        "q": "What is the Semantic Web's goal?",
+        "options": [
+          "Make pages load faster",
+          "Replace HTML with images",
+          "Encrypt the Web",
+          "Give information well-defined meaning that computers can process"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why isn't XML enough on its own?",
+        "options": [
+          "It can't store text",
+          "It is not a standard",
+          "It can't be parsed",
+          "Its tags have no meaning machines share"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What are the three parts of an RDF triple?",
+        "options": [
+          "Subject, property, object",
+          "Class, instance, method",
+          "Key, value, type",
+          "Header, body, footer"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "\"John Smith created index.html.\" What is the subject in RDF?",
+        "options": [
+          "John Smith",
+          "created",
+          "index.html",
+          "The whole sentence"
+        ],
+        "answer": 2,
+        "explain": "The subject is the thing described; the property is creator and the object is John Smith."
+      },
+      {
+        "q": "What does RDF Schema add to RDF?",
+        "options": [
+          "Vocabulary definitions: classes and properties",
+          "Encryption",
+          "Page styling",
+          "Network transport"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does OWL express?",
+        "options": [
+          "Raw facts only",
+          "Page layout",
+          "User passwords",
+          "Relationships between vocabularies"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which vocabulary describes people?",
+        "options": [
+          "Dublin Core",
+          "DOAP",
+          "RSS",
+          "FOAF"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which vocabulary describes document-like objects?",
+        "options": [
+          "FOAF",
+          "Dublin Core",
+          "DOAP",
+          "OWL"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which vocabulary describes open-source projects?",
+        "options": [
+          "FOAF",
+          "DOAP",
+          "RDFa",
+          "Dublin Core"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does RDFa do?",
+        "options": [
+          "Stores RDF in a separate file",
+          "Embeds RDF triples in a page using attributes",
+          "Replaces OWL",
+          "Validates HTML"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which RDF drawback does RDFa fix?",
+        "options": [
+          "Being too short",
+          "Using URIs",
+          "Having triples",
+          "Being separate from the content"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How do RDFS properties differ from OOP attributes?",
+        "options": [
+          "They must be numbers",
+          "They are private",
+          "They can't have types",
+          "They are global, not defined inside a class"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which layers of the cake are still mostly future work?",
+        "options": [
+          "Unicode and URI",
+          "RDF",
+          "XML and namespaces",
+          "Logic, proof and trust"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which statement belongs to the OWL layer?",
+        "options": [
+          "Resource X is named Drew",
+          "There is a class called Person",
+          "X is an instance of Person",
+          "Persons in vocabulary A are the same as Users in B"
+        ],
+        "answer": 3
+      }
     ]
   },
   "final": [
     {
       "q": "A one-stylesheet change restyles an entire site. Which principle makes this possible?",
-      "options": ["Structure versus presentation", "Statelessness", "Idempotency", "Hoisting"],
+      "options": [
+        "Structure versus presentation",
+        "Statelessness",
+        "Idempotency",
+        "Hoisting"
+      ],
       "answer": 0
     },
     {
       "q": "HTML stores \"Hello World!\" in 28 bytes vs 11,274 for Word. What does this illustrate?",
-      "options": ["HTML is compressed", "HTML is a very lightweight format", "Word is broken", "HTML has no structure"],
+      "options": [
+        "HTML is compressed",
+        "HTML is a very lightweight format",
+        "Word is broken",
+        "HTML has no structure"
+      ],
       "answer": 1
     },
     {
@@ -718,7 +1722,12 @@
     },
     {
       "q": "An <i> inside <b> turns red even though no rule selects i. Why?",
-      "options": ["Specificity", "Inheritance from the enclosing b", "A browser default", "Hoisting"],
+      "options": [
+        "Specificity",
+        "Inheritance from the enclosing b",
+        "A browser default",
+        "Hoisting"
+      ],
       "answer": 1
     },
     {
@@ -753,22 +1762,42 @@
     },
     {
       "q": "Network byte order is…",
-      "options": ["Little endian", "Big endian", "Undefined", "Mixed"],
+      "options": [
+        "Little endian",
+        "Big endian",
+        "Undefined",
+        "Mixed"
+      ],
       "answer": 1
     },
     {
       "q": "What does i18n stand for?",
-      "options": ["Localization", "Internationalization", "Multilingualization", "Integration"],
+      "options": [
+        "Localization",
+        "Internationalization",
+        "Multilingualization",
+        "Integration"
+      ],
       "answer": 1
     },
     {
       "q": "A page needs JS to work at all, and a screen-reader user can't use it. Which principle was violated?",
-      "options": ["Fail-safe design", "Strict mode", "Idempotency", "Specificity"],
+      "options": [
+        "Fail-safe design",
+        "Strict mode",
+        "Idempotency",
+        "Specificity"
+      ],
       "answer": 0
     },
     {
       "q": "A form's dropdown triggers a full page reload every time it changes. Which technique avoids this?",
-      "options": ["AJAX", "HTTP Basic auth", "Cookies", "Pipelining"],
+      "options": [
+        "AJAX",
+        "HTTP Basic auth",
+        "Cookies",
+        "Pipelining"
+      ],
       "answer": 0
     },
     {
@@ -783,7 +1812,12 @@
     },
     {
       "q": "if (0) {…} never runs. Why?",
-      "options": ["0 is falsy", "0 is undefined", "Syntax error", "0 is null"],
+      "options": [
+        "0 is falsy",
+        "0 is undefined",
+        "Syntax error",
+        "0 is null"
+      ],
       "answer": 0
     },
     {
@@ -818,7 +1852,12 @@
     },
     {
       "q": "How does JavaScript achieve inheritance without classes?",
-      "options": ["Prototypes", "Interfaces", "Mixins only", "It doesn't"],
+      "options": [
+        "Prototypes",
+        "Interfaces",
+        "Mixins only",
+        "It doesn't"
+      ],
       "answer": 0
     },
     {
@@ -833,7 +1872,12 @@
     },
     {
       "q": "The event object property that says which element dispatched the event is…",
-      "options": ["type", "bubbles", "target", "cancelable"],
+      "options": [
+        "type",
+        "bubbles",
+        "target",
+        "cancelable"
+      ],
       "answer": 2
     },
     {
@@ -848,27 +1892,52 @@
     },
     {
       "q": "HTTP lives at which layer?",
-      "options": ["Application", "Transport", "Internet", "Network interface"],
+      "options": [
+        "Application",
+        "Transport",
+        "Internet",
+        "Network interface"
+      ],
       "answer": 0
     },
     {
       "q": "Two websites on different domains are served from one IP address. This is…",
-      "options": ["Load balancing", "Virtual hosting", "NAT", "Pipelining"],
+      "options": [
+        "Load balancing",
+        "Virtual hosting",
+        "NAT",
+        "Pipelining"
+      ],
       "answer": 1
     },
     {
       "q": "Ports 0–1023 are called…",
-      "options": ["Ephemeral ports", "Well-known (privileged) ports", "Private ports", "Dynamic ports"],
+      "options": [
+        "Ephemeral ports",
+        "Well-known (privileged) ports",
+        "Private ports",
+        "Dynamic ports"
+      ],
       "answer": 1
     },
     {
       "q": "In HTTP/1.1, the request line and header field names must be in…",
-      "options": ["UTF-8", "US-ASCII", "UTF-16", "Any encoding"],
+      "options": [
+        "UTF-8",
+        "US-ASCII",
+        "UTF-16",
+        "Any encoding"
+      ],
       "answer": 1
     },
     {
       "q": "A browser sends Authorization: Basic … only after receiving which status?",
-      "options": ["200", "301", "401", "500"],
+      "options": [
+        "200",
+        "301",
+        "401",
+        "500"
+      ],
       "answer": 2
     },
     {
@@ -903,12 +1972,22 @@
     },
     {
       "q": "Which HTTP version introduced one TCP connection with multiple streams?",
-      "options": ["HTTP/1.0", "HTTP/1.1", "HTTP/2", "HTTP/0.9"],
+      "options": [
+        "HTTP/1.0",
+        "HTTP/1.1",
+        "HTTP/2",
+        "HTTP/0.9"
+      ],
       "answer": 2
     },
     {
       "q": "Which is NOT a session management technique listed in the notes?",
-      "options": ["URL rewriting", "Hidden form fields", "Cookies", "Range requests"],
+      "options": [
+        "URL rewriting",
+        "Hidden form fields",
+        "Cookies",
+        "Range requests"
+      ],
       "answer": 3
     },
     {
@@ -933,7 +2012,12 @@
     },
     {
       "q": "How does TLS detect tampering with messages?",
-      "options": ["A message authentication code (MAC)", "Base64", "Sequence numbers", "Cookies"],
+      "options": [
+        "A message authentication code (MAC)",
+        "Base64",
+        "Sequence numbers",
+        "Cookies"
+      ],
       "answer": 0
     },
     {

@@ -43,12 +43,22 @@
       },
       {
         "q": "Which device forwards on MAC addresses within one network?",
-        "options": ["Router", "Switch", "Modem", "Host"],
+        "options": [
+          "Router",
+          "Switch",
+          "Modem",
+          "Host"
+        ],
         "answer": 1
       },
       {
         "q": "Which device forwards on IP addresses between different networks?",
-        "options": ["Switch", "Access point", "Router", "Modem"],
+        "options": [
+          "Switch",
+          "Access point",
+          "Router",
+          "Modem"
+        ],
         "answer": 2
       },
       {
@@ -73,7 +83,12 @@
       },
       {
         "q": "Which hop usually sets the bottleneck on a home user's path?",
-        "options": ["The core", "The access network", "The tier-1 backbone", "The server's LAN"],
+        "options": [
+          "The core",
+          "The access network",
+          "The tier-1 backbone",
+          "The server's LAN"
+        ],
         "answer": 1
       },
       {
@@ -118,7 +133,12 @@
       },
       {
         "q": "A 1 Mb/s link with 100 kb/s users active 10% of the time. Circuit switching supports 10 users. Packet switching supports about…",
-        "options": ["10", "~35", "100", "1"],
+        "options": [
+          "10",
+          "~35",
+          "100",
+          "1"
+        ],
         "answer": 1
       },
       {
@@ -143,12 +163,22 @@
       },
       {
         "q": "Which delay does NOT depend on packet length or link rate?",
-        "options": ["Transmission", "Queueing", "Propagation", "None"],
+        "options": [
+          "Transmission",
+          "Queueing",
+          "Propagation",
+          "None"
+        ],
         "answer": 2
       },
       {
         "q": "Which of the four nodal delays is the only one that changes with load?",
-        "options": ["Processing", "Queueing", "Transmission", "Propagation"],
+        "options": [
+          "Processing",
+          "Queueing",
+          "Transmission",
+          "Propagation"
+        ],
         "answer": 1
       },
       {
@@ -173,7 +203,12 @@
       },
       {
         "q": "A path has links of 100, 1 and 100 Mb/s. What is the throughput?",
-        "options": ["201 Mb/s", "100 Mb/s", "67 Mb/s", "1 Mb/s"],
+        "options": [
+          "201 Mb/s",
+          "100 Mb/s",
+          "67 Mb/s",
+          "1 Mb/s"
+        ],
         "answer": 3
       },
       {
@@ -188,7 +223,12 @@
       },
       {
         "q": "In the five-layer stack, the transport layer's unit is a…",
-        "options": ["Message", "Segment", "Datagram", "Frame"],
+        "options": [
+          "Message",
+          "Segment",
+          "Datagram",
+          "Frame"
+        ],
         "answer": 1,
         "explain": "Application: message · Transport: segment · Network: datagram · Link: frame · Physical: bits."
       },
@@ -206,54 +246,99 @@
     "01-equation-sheet": [
       {
         "q": "What is L for a 1,500-byte packet?",
-        "options": ["1,500 bits", "12,000 bits", "150 bits", "187.5 bits"],
+        "options": [
+          "1,500 bits",
+          "12,000 bits",
+          "150 bits",
+          "187.5 bits"
+        ],
         "answer": 1,
         "explain": "Bytes × 8. The missing factor of eight is the commonest lost mark."
       },
       {
         "q": "Transmission delay of a 1,000-byte packet on a 2 Mb/s link?",
-        "options": ["0.5 ms", "4 ms", "2 ms", "8 ms"],
+        "options": [
+          "0.5 ms",
+          "4 ms",
+          "2 ms",
+          "8 ms"
+        ],
         "answer": 1,
         "explain": "8,000 bits / 2×10⁶ b/s = 4 ms."
       },
       {
         "q": "Propagation delay over 1,000 km of fiber (s = 2×10⁸ m/s)?",
-        "options": ["0.5 ms", "5 ms", "50 ms", "2 ms"],
+        "options": [
+          "0.5 ms",
+          "5 ms",
+          "50 ms",
+          "2 ms"
+        ],
         "answer": 1,
         "explain": "10⁶ / 2×10⁸ = 5 ms. Rule of thumb: fiber covers 200 km per ms."
       },
       {
         "q": "A 1,500-byte packet joins a 10 Mb/s queue behind 3 packets of the same size. Queueing delay?",
-        "options": ["1.2 ms", "3.6 ms", "4.8 ms", "0.36 ms"],
+        "options": [
+          "1.2 ms",
+          "3.6 ms",
+          "4.8 ms",
+          "0.36 ms"
+        ],
         "answer": 1,
         "explain": "3 × 12,000 / 10⁷ = 3 × 1.2 ms = 3.6 ms."
       },
       {
         "q": "1,000-byte packet, 400 km, 2 Mb/s, 2 packets queued, negligible processing. Nodal delay?",
-        "options": ["10 ms", "12 ms", "14 ms", "6 ms"],
+        "options": [
+          "10 ms",
+          "12 ms",
+          "14 ms",
+          "6 ms"
+        ],
         "answer": 2,
         "explain": "L/R = 4 ms. Queue 8 + trans 4 + prop 2 = 14 ms."
       },
       {
         "q": "A 1,500-byte packet crosses three idle 10 Mb/s links. Ignoring propagation, what is the total transmission delay?",
-        "options": ["1.2 ms", "3.6 ms", "0.4 ms", "12 ms"],
+        "options": [
+          "1.2 ms",
+          "3.6 ms",
+          "0.4 ms",
+          "12 ms"
+        ],
         "answer": 1,
         "explain": "Store-and-forward: 1.2 ms per link × 3."
       },
       {
         "q": "L = 12,000 bits, a = 500 pkt/s, R = 10 Mb/s. Traffic intensity I?",
-        "options": ["0.06", "0.6", "6", "1.2"],
+        "options": [
+          "0.06",
+          "0.6",
+          "6",
+          "1.2"
+        ],
         "answer": 1,
         "explain": "La/R = 6×10⁶ / 10⁷ = 0.6."
       },
       {
         "q": "A 20-slot buffer on a link where L/R = 1.2 ms. What's the longest possible queueing wait?",
-        "options": ["1.2 ms", "12 ms", "24 ms", "Unbounded"],
+        "options": [
+          "1.2 ms",
+          "12 ms",
+          "24 ms",
+          "Unbounded"
+        ],
         "answer": 2
       },
       {
         "q": "A 10 MB file crosses a path of 20, 5 and 100 Mb/s links. Download time?",
-        "options": ["2 s", "4 s", "16 s", "0.8 s"],
+        "options": [
+          "2 s",
+          "4 s",
+          "16 s",
+          "0.8 s"
+        ],
         "answer": 2,
         "explain": "F = 80×10⁶ bits. Throughput = min = 5 Mb/s. T = 16 s."
       },
@@ -270,42 +355,77 @@
       },
       {
         "q": "A 2 Mb/s link divided into 250 kb/s TDM slots supports how many users?",
-        "options": ["4", "8", "16", "250"],
+        "options": [
+          "4",
+          "8",
+          "16",
+          "250"
+        ],
         "answer": 1
       },
       {
         "q": "20 µs expressed in ms is…",
-        "options": ["2 ms", "0.2 ms", "0.02 ms", "0.002 ms"],
+        "options": [
+          "2 ms",
+          "0.2 ms",
+          "0.02 ms",
+          "0.002 ms"
+        ],
         "answer": 2
       }
     ],
     "02-equation-sheet": [
       {
         "q": "Non-persistent HTTP: 1 HTML + 5 objects, RTT 50 ms, negligible transmission. Total time?",
-        "options": ["300 ms", "350 ms", "600 ms", "550 ms"],
+        "options": [
+          "300 ms",
+          "350 ms",
+          "600 ms",
+          "550 ms"
+        ],
         "answer": 2,
         "explain": "2·RTT·(n+1) = 2 × 50 × 6 = 600 ms."
       },
       {
         "q": "Same page with persistent HTTP?",
-        "options": ["300 ms", "350 ms", "400 ms", "600 ms"],
+        "options": [
+          "300 ms",
+          "350 ms",
+          "400 ms",
+          "600 ms"
+        ],
         "answer": 1,
         "explain": "RTT·(n+2) = 50 × 7 = 350 ms."
       },
       {
         "q": "How much does persistent HTTP save over non-persistent for n referenced objects?",
-        "options": ["RTT", "2·RTT", "n·RTT", "(n+1)·RTT"],
+        "options": [
+          "RTT",
+          "2·RTT",
+          "n·RTT",
+          "(n+1)·RTT"
+        ],
         "answer": 2,
         "explain": "Exactly the n skipped connection setups."
       },
       {
         "q": "10 req/s of 100 kbit objects over a 2 Mb/s access link, no cache. Utilization ρ?",
-        "options": ["0.05", "0.5", "5", "0.25"],
+        "options": [
+          "0.05",
+          "0.5",
+          "5",
+          "0.25"
+        ],
         "answer": 1
       },
       {
         "q": "Same link with a 50% cache hit rate. ρ?",
-        "options": ["0.5", "0.25", "0.1", "0.75"],
+        "options": [
+          "0.5",
+          "0.25",
+          "0.1",
+          "0.75"
+        ],
         "answer": 1,
         "explain": "ρ = (1−h)λL/R = 0.5 × 10⁶ / 2×10⁶ = 0.25."
       },
@@ -321,13 +441,23 @@
       },
       {
         "q": "u_s = 5u, F/u = 1 h, N = 20. Client–server distribution time (ignore download limits)?",
-        "options": ["1 h", "4 h", "20 h", "0.8 h"],
+        "options": [
+          "1 h",
+          "4 h",
+          "20 h",
+          "0.8 h"
+        ],
         "answer": 1,
         "explain": "NF/u_s = 20 / 5 = 4 h."
       },
       {
         "q": "Same setup with P2P where each peer uploads u. Distribution time?",
-        "options": ["4 h", "0.2 h", "0.8 h (48 min)", "1 h"],
+        "options": [
+          "4 h",
+          "0.2 h",
+          "0.8 h (48 min)",
+          "1 h"
+        ],
         "answer": 2,
         "explain": "Largest of F/u_s = 0.2 h and NF/(u_s + Σu_i) = 20/25 = 0.8 h."
       },
@@ -343,18 +473,33 @@
       },
       {
         "q": "Raw rate of 1280 × 720 video at 24 bits/pixel and 30 fps?",
-        "options": ["≈ 66 Mb/s", "≈ 664 Mb/s", "≈ 1.5 Gb/s", "≈ 22 Mb/s"],
+        "options": [
+          "≈ 66 Mb/s",
+          "≈ 664 Mb/s",
+          "≈ 1.5 Gb/s",
+          "≈ 22 Mb/s"
+        ],
         "answer": 1,
         "explain": "1280 × 720 × 24 × 30 ≈ 663.6 × 10⁶ b/s."
       },
       {
         "q": "A player has received 40 s of video and played 25 s. How much is buffered?",
-        "options": ["65 s", "15 s", "25 s", "40 s"],
+        "options": [
+          "65 s",
+          "15 s",
+          "25 s",
+          "40 s"
+        ],
         "answer": 1
       },
       {
         "q": "A record with TTL 6 h is cached at 10 a.m. and changed at 11 a.m. Until when can users see the old answer?",
-        "options": ["11 a.m.", "4 p.m.", "5 p.m.", "Forever"],
+        "options": [
+          "11 a.m.",
+          "4 p.m.",
+          "5 p.m.",
+          "Forever"
+        ],
         "answer": 1,
         "explain": "Stale until t_cached + TTL = 10 a.m. + 6 h, not t_changed + TTL."
       }
@@ -362,7 +507,12 @@
     "02-the-application-layer": [
       {
         "q": "What actually communicates across the network?",
-        "options": ["Hosts", "Processes", "Routers", "Switches"],
+        "options": [
+          "Hosts",
+          "Processes",
+          "Routers",
+          "Switches"
+        ],
         "answer": 1
       },
       {
@@ -387,7 +537,12 @@
       },
       {
         "q": "Which transport requirement can NO protocol buy you?",
-        "options": ["Data integrity", "A timing guarantee", "Both can be bought", "Reliability"],
+        "options": [
+          "Data integrity",
+          "A timing guarantee",
+          "Both can be bought",
+          "Reliability"
+        ],
         "answer": 1,
         "explain": "Timing and guaranteed throughput can't be bought; integrity is paid for by resending."
       },
@@ -453,7 +608,12 @@
       },
       {
         "q": "Which header has been mandatory in requests since HTTP/1.1, enabling virtual hosting?",
-        "options": ["User-Agent", "Host", "Accept", "Connection"],
+        "options": [
+          "User-Agent",
+          "Host",
+          "Accept",
+          "Connection"
+        ],
         "answer": 1
       },
       {
@@ -478,12 +638,22 @@
       },
       {
         "q": "You delete a shop's cookie from your browser. What happens to their database record about you?",
-        "options": ["It's deleted too", "Nothing — you threw away your key, not their record", "It's anonymized", "It's emailed to you"],
+        "options": [
+          "It's deleted too",
+          "Nothing — you threw away your key, not their record",
+          "It's anonymized",
+          "It's emailed to you"
+        ],
         "answer": 1
       },
       {
         "q": "Which cookie flag stops scripts from reading the session cookie?",
-        "options": ["Secure", "HttpOnly", "SameSite=Lax", "Max-Age"],
+        "options": [
+          "Secure",
+          "HttpOnly",
+          "SameSite=Lax",
+          "Max-Age"
+        ],
         "answer": 1,
         "explain": "Secure: encrypted connections only. SameSite=Lax: defends against CSRF."
       },
@@ -499,7 +669,12 @@
       },
       {
         "q": "In an iterated DNS query, who does all the asking?",
-        "options": ["The root server", "The local resolver", "The authoritative server", "The TLD server"],
+        "options": [
+          "The root server",
+          "The local resolver",
+          "The authoritative server",
+          "The TLD server"
+        ],
         "answer": 1
       },
       {
@@ -534,7 +709,12 @@
       },
       {
         "q": "Which record type returns an address and ends the search?",
-        "options": ["NS", "CNAME", "MX", "A"],
+        "options": [
+          "NS",
+          "CNAME",
+          "MX",
+          "A"
+        ],
         "answer": 3
       },
       {
@@ -579,12 +759,22 @@
       },
       {
         "q": "You mark a message unread on your phone and your laptop shows it too. Which protocol?",
-        "options": ["POP", "IMAP", "SMTP", "HTTP"],
+        "options": [
+          "POP",
+          "IMAP",
+          "SMTP",
+          "HTTP"
+        ],
         "answer": 1
       },
       {
         "q": "A conditional GET with an unchanged object returns 304. What does it save?",
-        "options": ["Latency", "Bandwidth — the round trip is still paid", "Both", "Neither"],
+        "options": [
+          "Latency",
+          "Bandwidth — the round trip is still paid",
+          "Both",
+          "Neither"
+        ],
         "answer": 1
       },
       {
@@ -609,7 +799,12 @@
       },
       {
         "q": "In DASH, who decides which quality to fetch next?",
-        "options": ["The server", "The client, chunk by chunk", "The CDN", "The ISP"],
+        "options": [
+          "The server",
+          "The client, chunk by chunk",
+          "The CDN",
+          "The ISP"
+        ],
         "answer": 1
       },
       {
@@ -642,6 +837,1168 @@
         ],
         "answer": 1
       }
+    ],
+    "03-equation-sheet": [
+      {
+        "q": "A link has L/R = 8 µs and RTT = 30 ms. What is stop-and-wait utilization, roughly?",
+        "options": [
+          "2.7%",
+          "27%",
+          "0.27%",
+          "0.027%"
+        ],
+        "answer": 3,
+        "explain": "U = (L/R) / (RTT + L/R) = 0.008 / 30.008."
+      },
+      {
+        "q": "With pipelining of N packets that don't fill the pipe, how does utilization change?",
+        "options": [
+          "It is N times smaller",
+          "It doesn't change",
+          "It is N² times larger",
+          "It is N times larger"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "EstimatedRTT = 100 ms, SampleRTT = 180 ms and α = 0.125. What is the new EstimatedRTT?",
+        "options": [
+          "140 ms",
+          "110 ms",
+          "170 ms",
+          "102.5 ms"
+        ],
+        "answer": 1,
+        "explain": "0.875 × 100 + 0.125 × 180 = 87.5 + 22.5."
+      },
+      {
+        "q": "What is TCP's timeout interval?",
+        "options": [
+          "EstimatedRTT + DevRTT",
+          "2 × EstimatedRTT",
+          "4 × EstimatedRTT + DevRTT",
+          "EstimatedRTT + 4 × DevRTT"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "RcvBuffer = 4096, LastByteRcvd = 3000 and LastByteRead = 1000. What is rwnd?",
+        "options": [
+          "1096",
+          "4096",
+          "2096",
+          "2000"
+        ],
+        "answer": 2,
+        "explain": "4096 − (3000 − 1000)."
+      },
+      {
+        "q": "While cwnd is the smaller window, TCP's sending rate is about what?",
+        "options": [
+          "cwnd / RTT",
+          "cwnd × RTT",
+          "RTT / cwnd",
+          "cwnd / 2"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In AIMD, TCP's average throughput with window W at loss is about what?",
+        "options": [
+          "W / RTT",
+          "0.75 W / RTT",
+          "0.5 W / RTT",
+          "2 W / RTT"
+        ],
+        "answer": 1,
+        "explain": "The window saws between W/2 and W."
+      },
+      {
+        "q": "What is the maximum Go-Back-N window with 3-bit sequence numbers?",
+        "options": [
+          "7",
+          "8",
+          "4",
+          "3"
+        ],
+        "answer": 0,
+        "explain": "2^k − 1."
+      },
+      {
+        "q": "One's complement: what is the checksum of a sum of 1011 0010?",
+        "options": [
+          "1011 0010",
+          "0100 1101",
+          "0100 1110",
+          "1100 1101"
+        ],
+        "answer": 1,
+        "explain": "Invert every bit."
+      },
+      {
+        "q": "On Ethernet with a 1500-byte MTU and no options, what is the TCP MSS?",
+        "options": [
+          "1460 bytes",
+          "1500 bytes",
+          "1480 bytes",
+          "1440 bytes"
+        ],
+        "answer": 0,
+        "explain": "1500 − 20 (IP) − 20 (TCP)."
+      }
+    ],
+    "03-the-transport-layer": [
+      {
+        "q": "What does the transport layer add to the network layer's service?",
+        "options": [
+          "Host-to-host delivery",
+          "Node-to-node delivery",
+          "Process-to-process delivery",
+          "A guaranteed route"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where does the transport layer run?",
+        "options": [
+          "In every router and host",
+          "Only in routers",
+          "In switches and hosts",
+          "Only in end systems"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which values identify a UDP socket for demultiplexing?",
+        "options": [
+          "Destination IP and destination port",
+          "Source IP and source port",
+          "All four addresses and ports",
+          "Destination port and protocol only"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A web server has three TCP clients connected to port 443. How many connection sockets does it use, besides the welcoming socket?",
+        "options": [
+          "1",
+          "0",
+          "3",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "Each TCP connection is identified by a four-tuple and has its own socket."
+      },
+      {
+        "q": "Two clients send UDP datagrams to the same server port. How many server sockets receive them?",
+        "options": [
+          "Two, one per client",
+          "One per datagram",
+          "One",
+          "None until a handshake"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "When is UDP the better choice?",
+        "options": [
+          "When every byte must arrive in order",
+          "When late data is worse than missing data",
+          "When the file is very large",
+          "When congestion control is required"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does a UDP checksum do when it finds an error?",
+        "options": [
+          "Detects it, but does not correct it",
+          "Corrects single-bit errors",
+          "Asks the router to resend",
+          "Switches to TCP"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "The end-to-end principle says error detection that must hold between two ends belongs where?",
+        "options": [
+          "At every router",
+          "On the fastest link",
+          "At the ends",
+          "In the link layer only"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why does rdt2.1 add sequence numbers?",
+        "options": [
+          "To detect bit errors",
+          "To speed up the sender",
+          "To avoid using a checksum",
+          "So the receiver can recognize a duplicate after a corrupted ACK or NAK"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does rdt3.0 add to handle packet loss?",
+        "options": [
+          "NAKs",
+          "A window of N packets",
+          "A second checksum",
+          "A countdown timer at the sender"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In Go-Back-N, packet 2 is lost and packets 3, 4 and 5 arrive. What does the receiver do?",
+        "options": [
+          "Buffers 3, 4 and 5",
+          "Acknowledges each one individually",
+          "Closes the connection",
+          "Discards 3, 4 and 5 and re-acknowledges packet 1"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the same case with Selective Repeat, what is resent?",
+        "options": [
+          "Packets 2 to 5",
+          "Only packet 2",
+          "Every packet in the file",
+          "Nothing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "With k-bit sequence numbers, what is the largest safe Selective Repeat window?",
+        "options": [
+          "2^k",
+          "2^(k−1)",
+          "2^k − 1",
+          "k"
+        ],
+        "answer": 1,
+        "explain": "Otherwise a retransmission can be mistaken for new data. Go-Back-N allows 2^k − 1."
+      },
+      {
+        "q": "A TCP segment has Seq = 42 and carries 100 bytes. What ACK number comes back?",
+        "options": [
+          "43",
+          "141",
+          "142",
+          "100"
+        ],
+        "answer": 2,
+        "explain": "The ACK number is the next byte expected: 42 + 100."
+      },
+      {
+        "q": "What triggers TCP fast retransmit?",
+        "options": [
+          "One duplicate ACK",
+          "A FIN",
+          "Three duplicate ACKs",
+          "A full receive window"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Karn's rule says not to measure SampleRTT from what?",
+        "options": [
+          "A retransmitted segment",
+          "The first segment",
+          "A SYN",
+          "A segment with no data"
+        ],
+        "answer": 0,
+        "explain": "You can't tell which copy the ACK is for."
+      },
+      {
+        "q": "When a TCP timer expires, what does the sender resend?",
+        "options": [
+          "Only the oldest unacknowledged segment",
+          "Every unacknowledged segment",
+          "The whole file",
+          "The most recent segment"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the order of the three-way handshake?",
+        "options": [
+          "SYN, ACK, SYNACK",
+          "SYN, SYNACK, ACK",
+          "ACK, SYN, FIN",
+          "SYN, ACK, FIN"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does flow control protect?",
+        "options": [
+          "The receiver's buffer",
+          "Router queues",
+          "The sender's buffer",
+          "The link's bit error rate"
+        ],
+        "answer": 0,
+        "explain": "Congestion control protects the network."
+      },
+      {
+        "q": "How does cwnd grow during slow start?",
+        "options": [
+          "It grows by 1 MSS every RTT",
+          "It halves every RTT",
+          "It doubles every RTT",
+          "It stays constant"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "TCP Reno gets three duplicate ACKs when cwnd = 16. What are ssthresh and cwnd next, by the course's rule?",
+        "options": [
+          "ssthresh = 8, cwnd = 1",
+          "ssthresh = 8, cwnd = 8",
+          "ssthresh = 16, cwnd = 8",
+          "ssthresh = 4, cwnd = 4"
+        ],
+        "answer": 1,
+        "explain": "Fast recovery halves cwnd. Tahoe would restart at 1."
+      },
+      {
+        "q": "After a timeout with cwnd = 16, what do both Tahoe and Reno do?",
+        "options": [
+          "ssthresh = 8 and cwnd = 8",
+          "ssthresh = 16 and cwnd = 1",
+          "ssthresh = 1 and cwnd = 8",
+          "ssthresh = 8 and cwnd = 1"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What limits unacknowledged data in flight?",
+        "options": [
+          "min(cwnd, rwnd)",
+          "max(cwnd, rwnd)",
+          "cwnd + rwnd",
+          "rwnd only"
+        ],
+        "answer": 0
+      }
+    ],
+    "04-equation-sheet": [
+      {
+        "q": "How many usable hosts does a /26 have?",
+        "options": [
+          "64",
+          "30",
+          "126",
+          "62"
+        ],
+        "answer": 3,
+        "explain": "2^6 − 2."
+      },
+      {
+        "q": "What is the mask for /26?",
+        "options": [
+          "255.255.255.224",
+          "255.255.255.192",
+          "255.255.255.128",
+          "255.255.255.240"
+        ],
+        "answer": 1,
+        "explain": "The last octet is 11000000 = 192."
+      },
+      {
+        "q": "What is the network address of 130.47.85.150/26?",
+        "options": [
+          "130.47.85.128",
+          "130.47.85.0",
+          "130.47.85.192",
+          "130.47.85.144"
+        ],
+        "answer": 0,
+        "explain": "150 AND 192 = 128."
+      },
+      {
+        "q": "What is the broadcast address of 130.47.85.128/26?",
+        "options": [
+          "130.47.85.255",
+          "130.47.85.192",
+          "130.47.85.190",
+          "130.47.85.191"
+        ],
+        "answer": 3,
+        "explain": "128 + 64 − 1."
+      },
+      {
+        "q": "You need 8 equal subnets. How many host bits must you borrow?",
+        "options": [
+          "8",
+          "4",
+          "2",
+          "3"
+        ],
+        "answer": 3,
+        "explain": "2^3 = 8."
+      },
+      {
+        "q": "A /20 is split into eight equal blocks. What is the new prefix length?",
+        "options": [
+          "/28",
+          "/17",
+          "/23",
+          "/24"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many addresses are in a /23?",
+        "options": [
+          "256",
+          "512",
+          "1024",
+          "510"
+        ],
+        "answer": 1,
+        "explain": "2^9, of which 510 are usable."
+      },
+      {
+        "q": "What is the Bellman-Ford equation?",
+        "options": [
+          "D_s(t) = max over n of c(s,n) + D_n(t)",
+          "D_s(t) = min over n of c(s,n) + D_n(t)",
+          "D_s(t) = c(s,t) + D_s(n)",
+          "D_s(t) = min over n of D_n(t)"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "WFQ has weights 3, 2 and 1 on a 60 Mb/s link. What is the weight-2 class guaranteed?",
+        "options": [
+          "30 Mb/s",
+          "10 Mb/s",
+          "40 Mb/s",
+          "20 Mb/s"
+        ],
+        "answer": 3,
+        "explain": "60 × 2/6."
+      }
+    ],
+    "04-the-network-layer-and-routing": [
+      {
+        "q": "How do forwarding and routing differ?",
+        "options": [
+          "Forwarding is global; routing is local",
+          "Forwarding is software; routing is hardware",
+          "Forwarding is local and per packet; routing is global and fills in the tables",
+          "They are the same job"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where do the data plane and control plane meet?",
+        "options": [
+          "The switching fabric",
+          "The output queue",
+          "The forwarding table",
+          "The transport header"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "An address matches entries with prefixes /21, /24 and /0. Which is used?",
+        "options": [
+          "/21",
+          "/0",
+          "/24",
+          "The first one listed"
+        ],
+        "answer": 2,
+        "explain": "Longest prefix matching."
+      },
+      {
+        "q": "Which switching fabric can move several packets at once?",
+        "options": [
+          "Shared bus",
+          "Crossbar interconnection network",
+          "Memory",
+          "Routing processor"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is head-of-line blocking?",
+        "options": [
+          "A packet is dropped at a full output buffer",
+          "A packet waits behind another bound for a busy port, though its own port is idle",
+          "A router loses its routing table",
+          "A high-priority queue starves a lower one"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does active queue management differ from drop-tail?",
+        "options": [
+          "It drops or marks packets early, before the buffer is full",
+          "It drops packets only when the buffer is full",
+          "It never drops or marks packets",
+          "It makes buffers larger"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which scheduling policy can starve a class?",
+        "options": [
+          "Round robin",
+          "Weighted fair queueing",
+          "Priority queueing",
+          "FIFO"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which IPv4 field stops a datagram looping forever?",
+        "options": [
+          "Header checksum",
+          "Time to live",
+          "Identification",
+          "Protocol"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What defines a subnet?",
+        "options": [
+          "Hosts connected to the same ISP",
+          "All hosts with the same MAC prefix",
+          "Interfaces on the same router",
+          "Interfaces that can reach each other without passing through a router"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Three routers are connected in a triangle, each with one host network. How many subnets are there?",
+        "options": [
+          "3",
+          "4",
+          "6",
+          "9"
+        ],
+        "answer": 2,
+        "explain": "Three host networks plus three router-to-router links."
+      },
+      {
+        "q": "What is the order of DHCP messages?",
+        "options": [
+          "Request, offer, discover, ACK",
+          "Discover, request, offer, ACK",
+          "Offer, discover, ACK, request",
+          "Discover, offer, request, ACK"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does NAT use to send a reply back to the right home host?",
+        "options": [
+          "The host's MAC address",
+          "The TTL",
+          "The destination port, looked up in its translation table",
+          "DNS"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which was removed from the IPv6 header compared with IPv4?",
+        "options": [
+          "Hop limit",
+          "Header checksum",
+          "Source address",
+          "Version"
+        ],
+        "answer": 1,
+        "explain": "Fragmentation fields and options were removed too."
+      },
+      {
+        "q": "An IPv6 router receives a datagram too big for the next link. What does it do?",
+        "options": [
+          "Fragments it",
+          "Compresses it",
+          "Forwards it anyway",
+          "Discards it and sends Packet Too Big to the source"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does Dijkstra's algorithm need that distance vector does not?",
+        "options": [
+          "A neighbour's vector",
+          "A policy from the AS",
+          "The complete network graph",
+          "A controller"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Link costs: u to v is 2, to x is 1, to w is 5. They report distances to z of 5, 3 and 3. What is u's least cost to z, and by which next hop?",
+        "options": [
+          "7, via v",
+          "8, via w",
+          "3, via x",
+          "4, via x"
+        ],
+        "answer": 3,
+        "explain": "min(2+5, 1+3, 5+3)."
+      },
+      {
+        "q": "Which problem affects distance vector after a cost increase?",
+        "options": [
+          "Route oscillation from flooding",
+          "Head-of-line blocking",
+          "Count to infinity",
+          "Area 0 failure"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What kind of protocol is OSPF?",
+        "options": [
+          "Inter-AS link state",
+          "Intra-AS distance vector",
+          "Intra-AS link state",
+          "Inter-AS path vector"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which rule does BGP apply first when choosing a route?",
+        "options": [
+          "Shortest AS-PATH",
+          "Closest NEXT-HOP",
+          "Highest local preference",
+          "Lowest BGP identifier"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is hot potato routing?",
+        "options": [
+          "Choosing the fewest ASs end to end",
+          "Sending packets on every link",
+          "Dropping packets when a queue is full",
+          "Using the gateway with the least cost inside your own AS"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In SDN, what connects the controller to the switches?",
+        "options": [
+          "The northbound interface",
+          "The southbound interface, such as OpenFlow",
+          "BGP",
+          "SNMP"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does traceroute know it has reached the destination?",
+        "options": [
+          "It receives ICMP TTL expired",
+          "It receives ICMP port unreachable",
+          "It receives a SYNACK",
+          "The TTL reaches 255"
+        ],
+        "answer": 1
+      }
+    ],
+    "05-equation-sheet": [
+      {
+        "q": "G = 1001. How many CRC bits are appended?",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "9"
+        ],
+        "answer": 2,
+        "explain": "G has r + 1 bits."
+      },
+      {
+        "q": "D = 101110 and G = 1001. What is the CRC remainder R?",
+        "options": [
+          "011",
+          "101",
+          "110",
+          "001"
+        ],
+        "answer": 0,
+        "explain": "Divide 101110000 by 1001 in modulo-2 arithmetic."
+      },
+      {
+        "q": "In modulo-2 arithmetic, what are addition and subtraction?",
+        "options": [
+          "Both XOR",
+          "AND and OR",
+          "Ordinary binary with carries",
+          "Addition is XOR and subtraction is AND"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Slotted ALOHA with N nodes, each sending with probability p: what is the efficiency?",
+        "options": [
+          "N p",
+          "p (1 − p)^N",
+          "1 − (1 − p)^N",
+          "N p (1 − p)^(N−1)"
+        ],
+        "answer": 3,
+        "explain": "Exactly one of the N nodes must send."
+      },
+      {
+        "q": "After the 3rd collision, K is chosen from what set?",
+        "options": [
+          "{0, 1, 2, 3}",
+          "{0, 1, ..., 7}",
+          "{1, 2, 3}",
+          "{0, 1, ..., 8}"
+        ],
+        "answer": 1,
+        "explain": "From 0 to 2^m − 1."
+      },
+      {
+        "q": "On Ethernet, K = 4 is drawn. How long does the node wait?",
+        "options": [
+          "512 bit times",
+          "4 bit times",
+          "4096 bit times",
+          "2048 bit times"
+        ],
+        "answer": 3,
+        "explain": "K × 512."
+      },
+      {
+        "q": "What value of p maximizes slotted ALOHA's efficiency for N nodes?",
+        "options": [
+          "1/2",
+          "1/e",
+          "N/2",
+          "1/N"
+        ],
+        "answer": 3
+      }
+    ],
+    "05-the-link-layer-and-local-area-networks": [
+      {
+        "q": "What does the link layer move, and how far?",
+        "options": [
+          "A datagram across one link between adjacent nodes",
+          "A segment between two processes",
+          "A datagram from source to destination host",
+          "A bit across the Internet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where is most of the link layer implemented?",
+        "options": [
+          "In the application",
+          "In the routing processor",
+          "In the network interface card",
+          "In the DNS server"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does a single parity bit fail to detect?",
+        "options": [
+          "Any flipped bit",
+          "An odd number of flipped bits",
+          "A single flipped bit",
+          "An even number of flipped bits"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What can two-dimensional parity do that a single parity bit can't?",
+        "options": [
+          "Locate and correct one flipped bit",
+          "Detect any number of errors",
+          "Retransmit a frame",
+          "Encrypt the data"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "With a CRC, when does the receiver accept a frame?",
+        "options": [
+          "When the remainder equals R",
+          "When dividing by G leaves remainder 0",
+          "When the number of 1s is even",
+          "When the quotient is 0"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In TDMA with 6 nodes, one node is active. What rate does it get?",
+        "options": [
+          "R",
+          "R/2",
+          "6R",
+          "R/6"
+        ],
+        "answer": 3,
+        "explain": "Channel partitioning wastes the idle slots."
+      },
+      {
+        "q": "What is slotted ALOHA's maximum efficiency?",
+        "options": [
+          "About 18%",
+          "About 37%",
+          "50%",
+          "100%"
+        ],
+        "answer": 1,
+        "explain": "1/e. Pure ALOHA gets about 18%."
+      },
+      {
+        "q": "Why can collisions still happen with CSMA?",
+        "options": [
+          "Nodes don't listen before sending",
+          "Frames are too short",
+          "There is no acknowledgment",
+          "Propagation delay: a node can sense idle before another's signal arrives"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does CSMA/CD add to CSMA?",
+        "options": [
+          "Nodes reserve the channel with a token",
+          "A master polls the nodes",
+          "Every frame is acknowledged",
+          "Nodes stop sending as soon as they detect a collision"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is a drawback of polling?",
+        "options": [
+          "Collisions are frequent",
+          "The master is a single point of failure",
+          "It needs synchronized slots",
+          "It can't be used wirelessly"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does ARP resolve?",
+        "options": [
+          "A host name to an IP address",
+          "An IP address to a MAC address on the same subnet",
+          "A MAC address to a port",
+          "An IP address to a route"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A host sends a datagram to another subnet. Whose MAC address is the frame's destination?",
+        "options": [
+          "The default gateway's",
+          "The final destination host's",
+          "The DNS server's",
+          "The switch's"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "As a datagram crosses a router, what changes?",
+        "options": [
+          "The MAC addresses change; the IP addresses stay the same",
+          "The IP addresses change; the MAC addresses stay",
+          "Both change",
+          "Neither changes"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does a switch learn where hosts are?",
+        "options": [
+          "From the destination MAC address",
+          "From the source MAC address of arriving frames",
+          "From ARP tables",
+          "From an administrator"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A switch gets a frame whose destination isn't in its table. What does it do?",
+        "options": [
+          "Drops it",
+          "Returns it to the sender",
+          "Floods it out every other port",
+          "Sends it to the router"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many collision domains does a hub with 4 hosts have?",
+        "options": [
+          "1",
+          "4",
+          "2",
+          "0"
+        ],
+        "answer": 0,
+        "explain": "A hub only repeats bits. A switch has one per link."
+      },
+      {
+        "q": "What ends a broadcast domain?",
+        "options": [
+          "A switch",
+          "A hub",
+          "A NIC",
+          "A router"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What problem do VLANs solve?",
+        "options": [
+          "One switched network is one broadcast domain",
+          "Switches can't learn addresses",
+          "Routers are too fast",
+          "MAC addresses run out"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A laptop joins a network and loads a web page. What is the order?",
+        "options": [
+          "DNS, DHCP, ARP, HTTP, TCP",
+          "DHCP, ARP, DNS, TCP, HTTP",
+          "ARP, DHCP, TCP, DNS, HTTP",
+          "TCP, HTTP, DNS, DHCP, ARP"
+        ],
+        "answer": 1
+      }
+    ],
+    "06-data-center-and-wireless-networks": [
+      {
+        "q": "What is east-west traffic?",
+        "options": [
+          "Traffic between a data center and its clients",
+          "Traffic between two ISPs",
+          "Traffic between hosts inside a data center",
+          "Broadcast traffic only"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does a data center load balancer do?",
+        "options": [
+          "Assigns IP addresses to racks",
+          "Owns an application's public address and spreads requests over hosts",
+          "Encrypts east-west traffic",
+          "Cools the racks"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "40 hosts at 10 Gb/s share 2 uplinks of 100 Gb/s. What is the oversubscription ratio?",
+        "options": [
+          "4:1",
+          "2:1",
+          "1:1",
+          "20:1"
+        ],
+        "answer": 1,
+        "explain": "400 Gb/s down over 200 Gb/s up."
+      },
+      {
+        "q": "What does a Clos network give that a tree does not?",
+        "options": [
+          "A single root switch",
+          "Fewer links",
+          "No need for TOR switches",
+          "Many disjoint equal paths between switches"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why does ECMP keep all packets of a flow on one path?",
+        "options": [
+          "So they are encrypted",
+          "To save addresses",
+          "So they arrive in order",
+          "Because hashing is random per packet"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is NOT in the 5-tuple ECMP hashes?",
+        "options": [
+          "MAC address",
+          "Source port",
+          "Destination IP",
+          "Protocol"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is multipath fading?",
+        "options": [
+          "A signal weakens with distance",
+          "Another device transmits in the same band",
+          "Reflected copies of a signal arrive late and interfere with it",
+          "Packets take several routes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is the hidden terminal problem?",
+        "options": [
+          "A station can't find the access point's SSID",
+          "A station is out of everyone's range",
+          "Two stations that can't hear each other collide at a third",
+          "An AP hides its MAC address"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why doesn't 802.11 use collision detection?",
+        "options": [
+          "A radio can't hear a faint signal over its own transmission",
+          "Collisions never happen on radio",
+          "Frames are too short",
+          "The AP forbids it"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In CSMA/CA, what happens to a station's backoff counter while another station transmits?",
+        "options": [
+          "It resets to zero",
+          "It freezes",
+          "It keeps counting",
+          "It doubles"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why is SIFS shorter than DIFS?",
+        "options": [
+          "So data goes before ACKs",
+          "So ACKs get the channel before new data frames",
+          "To save power",
+          "To detect collisions"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How do RTS/CTS protect a long frame?",
+        "options": [
+          "The RTS encrypts the frame",
+          "They raise the transmit power",
+          "They split the frame in two",
+          "The CTS tells hidden stations to stay quiet for its duration"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In an 802.11 frame from a laptop to a router, what is address 3?",
+        "options": [
+          "The AP",
+          "The laptop",
+          "Unused",
+          "The router interface beyond the AP"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In 4G LTE, which element is the edge to the Internet?",
+        "options": [
+          "S-GW",
+          "MME",
+          "P-GW",
+          "HSS"
+        ],
+        "answer": 2
+      }
+    ],
+    "06-equation-sheet": [
+      {
+        "q": "A fat tree uses k-port switches. How many pods does it have?",
+        "options": [
+          "k/2",
+          "k²",
+          "k",
+          "k³/4"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many hosts does a fat tree of 4-port switches support?",
+        "options": [
+          "4",
+          "64",
+          "16",
+          "8"
+        ],
+        "answer": 2,
+        "explain": "k³/4 = 64/4."
+      },
+      {
+        "q": "How many core switches does a k = 24 fat tree have?",
+        "options": [
+          "24",
+          "576",
+          "144",
+          "12"
+        ],
+        "answer": 2,
+        "explain": "(k/2)² = 12²."
+      },
+      {
+        "q": "Forty hosts share 200 Gb/s of uplink and all send at once. What does each get?",
+        "options": [
+          "5 Gb/s",
+          "10 Gb/s",
+          "2 Gb/s",
+          "20 Gb/s"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Each half of a network could send 400 Gb/s, but the cut carries 100 Gb/s. What is its bisection bandwidth?",
+        "options": [
+          "Full",
+          "One half of full",
+          "Four times full",
+          "One quarter of full"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "A flow hashes to 51,203 and there are four uplinks, numbered 0 to 3. Which is used?",
+        "options": [
+          "0",
+          "1",
+          "3",
+          "2"
+        ],
+        "answer": 2,
+        "explain": "51,203 mod 4 = 3."
+      },
+      {
+        "q": "Ten flows share a 100 Gb/s link equally. What does each get?",
+        "options": [
+          "100 Gb/s",
+          "10 Gb/s",
+          "1 Gb/s",
+          "20 Gb/s"
+        ],
+        "answer": 1
+      }
     ]
   },
   "final": [
@@ -657,17 +2014,32 @@
     },
     {
       "q": "Host is a role, not a size. Which of these is a host?",
-      "options": ["A core router", "A switch", "A thermostat on Wi-Fi", "A modem"],
+      "options": [
+        "A core router",
+        "A switch",
+        "A thermostat on Wi-Fi",
+        "A modem"
+      ],
       "answer": 2
     },
     {
       "q": "A data center uses a leaf-spine mesh. If one spine fails, what happens?",
-      "options": ["The site goes offline", "Capacity halves; nothing goes dark", "Nothing changes", "Routing stops"],
+      "options": [
+        "The site goes offline",
+        "Capacity halves; nothing goes dark",
+        "Nothing changes",
+        "Routing stops"
+      ],
       "answer": 1
     },
     {
       "q": "In an enterprise tree with one border router, the border router fails. What happens?",
-      "options": ["Traffic reroutes", "The site is offline", "Capacity halves", "Only Wi-Fi fails"],
+      "options": [
+        "Traffic reroutes",
+        "The site is offline",
+        "Capacity halves",
+        "Only Wi-Fi fails"
+      ],
       "answer": 1
     },
     {
@@ -682,12 +2054,22 @@
     },
     {
       "q": "Packet switching's price for supporting more users than circuit switching is…",
-      "options": ["Setup time", "Queueing delay and packet loss", "Fixed slots", "Higher cost per link"],
+      "options": [
+        "Setup time",
+        "Queueing delay and packet loss",
+        "Fixed slots",
+        "Higher cost per link"
+      ],
       "answer": 1
     },
     {
       "q": "In the ISP hierarchy, money flows ____ and routes flow ____.",
-      "options": ["down; up", "up; down", "sideways; up", "nowhere; everywhere"],
+      "options": [
+        "down; up",
+        "up; down",
+        "sideways; up",
+        "nowhere; everywhere"
+      ],
       "answer": 1
     },
     {
@@ -702,39 +2084,74 @@
     },
     {
       "q": "Doubling the packet size changes which delay?",
-      "options": ["Propagation", "Transmission", "Processing", "None"],
+      "options": [
+        "Propagation",
+        "Transmission",
+        "Processing",
+        "None"
+      ],
       "answer": 1
     },
     {
       "q": "Moving the receiver farther away changes which delay?",
-      "options": ["Transmission", "Propagation", "Processing", "Queueing"],
+      "options": [
+        "Transmission",
+        "Propagation",
+        "Processing",
+        "Queueing"
+      ],
       "answer": 1
     },
     {
       "q": "A 1,500-byte packet on a 100 Mb/s link over 1,000 km of fiber, idle. One-way delay?",
-      "options": ["0.12 ms", "5.00 ms", "5.12 ms", "17 ms"],
+      "options": [
+        "0.12 ms",
+        "5.00 ms",
+        "5.12 ms",
+        "17 ms"
+      ],
       "answer": 2,
       "explain": "Trans 0.12 ms + prop 5.00 ms."
     },
     {
       "q": "1,500-byte packet: link 1 at 100 Mb/s (1 ms prop), link 2 at 10 Mb/s (5 ms prop), link 3 at 50 Mb/s (2 ms prop). End-to-end delay?",
-      "options": ["8.00 ms", "9.56 ms", "1.56 ms", "10.2 ms"],
+      "options": [
+        "8.00 ms",
+        "9.56 ms",
+        "1.56 ms",
+        "10.2 ms"
+      ],
       "answer": 1,
       "explain": "Trans 0.12 + 1.20 + 0.24 = 1.56 ms; prop 8 ms."
     },
     {
       "q": "Traffic intensity approaches 1. What happens to queueing delay?",
-      "options": ["Stays flat", "Rises steeply", "Drops to zero", "Becomes negative"],
+      "options": [
+        "Stays flat",
+        "Rises steeply",
+        "Drops to zero",
+        "Becomes negative"
+      ],
       "answer": 1
     },
     {
       "q": "You upgrade a link that isn't the bottleneck. Throughput…",
-      "options": ["Doubles", "Doesn't change", "Halves", "Becomes unlimited"],
+      "options": [
+        "Doubles",
+        "Doesn't change",
+        "Halves",
+        "Becomes unlimited"
+      ],
       "answer": 1
     },
     {
       "q": "Which device reads up to the network layer?",
-      "options": ["Switch", "Router", "Modem", "Hub"],
+      "options": [
+        "Switch",
+        "Router",
+        "Modem",
+        "Hub"
+      ],
       "answer": 1
     },
     {
@@ -759,17 +2176,32 @@
     },
     {
       "q": "A bank transfer and a voice call have different needs. Which does the voice call tolerate?",
-      "options": ["Loss of some data", "Long delay", "Neither", "Both"],
+      "options": [
+        "Loss of some data",
+        "Long delay",
+        "Neither",
+        "Both"
+      ],
       "answer": 0
     },
     {
       "q": "Which protocols run over TCP?",
-      "options": ["DNS and RTP", "HTTP/1.1, SMTP, IMAP", "QUIC", "All of them"],
+      "options": [
+        "DNS and RTP",
+        "HTTP/1.1, SMTP, IMAP",
+        "QUIC",
+        "All of them"
+      ],
       "answer": 1
     },
     {
       "q": "12 kB HTML + 10 × 60 kB images, 10 Mb/s, RTT 100 ms. Non-persistent ≈ 2.69 s, persistent ≈ 1.69 s. What dominates the slower time?",
-      "options": ["Content transmission", "Connection setups (round trips)", "DNS", "Processing"],
+      "options": [
+        "Content transmission",
+        "Connection setups (round trips)",
+        "DNS",
+        "Processing"
+      ],
       "answer": 1
     },
     {
@@ -784,17 +2216,32 @@
     },
     {
       "q": "Which HTTP method is idempotent and stores the payload at exactly the given path?",
-      "options": ["GET", "POST", "PUT", "HEAD"],
+      "options": [
+        "GET",
+        "POST",
+        "PUT",
+        "HEAD"
+      ],
       "answer": 2
     },
     {
       "q": "After login, what is the credential for the rest of the session?",
-      "options": ["The password, sent each time", "The session cookie", "The IP address", "The User-Agent"],
+      "options": [
+        "The password, sent each time",
+        "The session cookie",
+        "The IP address",
+        "The User-Agent"
+      ],
       "answer": 1
     },
     {
       "q": "A signed token in the cookie instead of a server-side session table makes what hard?",
-      "options": ["Scaling", "Early logout — the token stays valid until it expires", "Verification", "Statelessness"],
+      "options": [
+        "Scaling",
+        "Early logout — the token stays valid until it expires",
+        "Verification",
+        "Statelessness"
+      ],
       "answer": 1
     },
     {
@@ -829,7 +2276,12 @@
     },
     {
       "q": "In SMTP, who speaks first?",
-      "options": ["The sending server", "The receiving server (220 ready)", "The user agent", "The DNS server"],
+      "options": [
+        "The sending server",
+        "The receiving server (220 ready)",
+        "The user agent",
+        "The DNS server"
+      ],
       "answer": 1
     },
     {
@@ -854,7 +2306,12 @@
     },
     {
       "q": "A web cache acts as a ____ to the browser and a ____ to the origin on a miss.",
-      "options": ["client; server", "server; client", "router; switch", "peer; tracker"],
+      "options": [
+        "client; server",
+        "server; client",
+        "router; switch",
+        "peer; tracker"
+      ],
       "answer": 1
     },
     {
@@ -919,7 +2376,12 @@
     },
     {
       "q": "With a UDP socket, where is the destination address written?",
-      "options": ["Once in connect()", "On every message", "In the DNS record", "Nowhere"],
+      "options": [
+        "Once in connect()",
+        "On every message",
+        "In the DNS record",
+        "Nowhere"
+      ],
       "answer": 1
     }
   ]

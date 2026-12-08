@@ -377,6 +377,68 @@
         "answer": 0
       }
     ],
+    "05-project-planning-recap": [
+      {
+        "q": "What is a project management process?",
+        "options": [
+          "A logically connected series of activities with inputs, tools and outputs",
+          "A single task",
+          "A type of contract",
+          "A team role"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does PMI organize its processes in the deck?",
+        "options": [
+          "By team size",
+          "By budget",
+          "By focus areas and knowledge areas",
+          "Alphabetically"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many PM processes does the deck list?",
+        "options": [
+          "5",
+          "10",
+          "12",
+          "49"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What turns a process's inputs into its outputs?",
+        "options": [
+          "Stakeholders",
+          "Tools and techniques",
+          "The budget",
+          "The charter"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is a major project constraint?",
+        "options": [
+          "Office location",
+          "Team name",
+          "Quality",
+          "Programming language"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which set lists major project constraints from the deck?",
+        "options": [
+          "Plan, do, check, act",
+          "Initiating, planning, executing, closing",
+          "Scope, schedule, budget, resources, quality, risk",
+          "People, process, product, profit"
+        ],
+        "answer": 2
+      }
+    ],
     "06-project-planning-part-1": [
       {
         "q": "How many of the 49 processes are in the Planning process group?",
@@ -1322,6 +1384,149 @@
         "answer": 1
       }
     ],
+    "11-more-agile-approaches": [
+      {
+        "q": "Which approach is best described as a mindset?",
+        "options": [
+          "Kanban",
+          "Lean",
+          "XP",
+          "Scrumban"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which approach is mainly engineering practices?",
+        "options": [
+          "XP",
+          "Lean",
+          "Kanban",
+          "Scrumban"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In Lean, who defines value?",
+        "options": [
+          "The manager",
+          "The customer",
+          "The developer",
+          "The Scrum Master"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which waste is like factory inventory?",
+        "options": [
+          "Extra features",
+          "Handoffs",
+          "Defects",
+          "Partially done work"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "A Kanban column with a WIP limit of 3 has 3 cards. What should people do?",
+        "options": [
+          "Start a fourth card",
+          "Raise the limit",
+          "Move a card back",
+          "Help finish work before pulling more"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "When does cycle time start on a Kanban board?",
+        "options": [
+          "At the commitment point",
+          "When the idea is written down",
+          "When testing starts",
+          "At release"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Average WIP is 12 and throughput is 4 items per week. What is average cycle time?",
+        "options": [
+          "48 weeks",
+          "8 weeks",
+          "3 weeks",
+          "1/3 week"
+        ],
+        "answer": 2,
+        "explain": "Little's Law: 12 ÷ 4."
+      },
+      {
+        "q": "Which flow metric is the early warning for an unfinished item?",
+        "options": [
+          "Throughput",
+          "Work item age",
+          "Cycle time",
+          "Velocity"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which two cadences do most single Kanban teams need?",
+        "options": [
+          "Daily Kanban meeting and replenishment",
+          "Strategy and risk reviews",
+          "Sprint planning and review",
+          "Operations and delivery reviews"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What triggers planning in Scrumban?",
+        "options": [
+          "The Ready queue dropping below a set level",
+          "The start of a sprint",
+          "A manager's request",
+          "The end of the month"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the TDD cycle?",
+        "options": [
+          "Red, green, refactor",
+          "Green, red, refactor",
+          "Plan, code, test",
+          "Refactor, red, green"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the green step of TDD, what do you write?",
+        "options": [
+          "The simplest code that passes",
+          "The full feature",
+          "More tests",
+          "Documentation"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In pair programming, what does the navigator do?",
+        "options": [
+          "Types the code",
+          "Manages the backlog",
+          "Reviews each line and thinks ahead",
+          "Deploys the build"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which XP value was added in the second edition?",
+        "options": [
+          "Courage",
+          "Respect",
+          "Feedback",
+          "Simplicity"
+        ],
+        "answer": 1
+      }
+    ],
     "11-other-agile-approaches": [
       {
         "q": "Lean is a ____, Kanban is a ____, XP is ____, and Scrumban is a ____.",
@@ -1552,6 +1757,1089 @@
           "Pair programming",
           "Stand-up",
           "Release plan"
+        ],
+        "answer": 1
+      }
+    ],
+    "12-intro-to-devops": [
+      {
+        "q": "What is DevOps?",
+        "options": [
+          "A job title",
+          "A tool you buy",
+          "A separate team",
+          "A way of working that unites development and operations"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why did Dev and Ops conflict?",
+        "options": [
+          "Dev wants change and Ops wants stability",
+          "Both want the same thing",
+          "Ops writes features",
+          "Dev runs servers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does CALMS stand for?",
+        "options": [
+          "Code, Agile, Lean, Metrics, Scrum",
+          "Culture, Automation, Lean, Measurement, Sharing",
+          "Culture, Agile, Learning, Monitoring, Speed",
+          "Change, Automation, Lead time, Measurement, Safety"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which CALMS pillar comes first?",
+        "options": [
+          "Automation",
+          "Culture",
+          "Measurement",
+          "Sharing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does a blameless post-mortem ask?",
+        "options": [
+          "Who did this?",
+          "Who should be fired?",
+          "How do we hide it?",
+          "What in our system allowed this?"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How does continuous delivery differ from continuous deployment?",
+        "options": [
+          "Delivery goes live automatically; deployment needs approval",
+          "They are identical",
+          "Delivery is ready to release; deployment goes live automatically",
+          "Deployment has no tests"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is continuous integration?",
+        "options": [
+          "Releasing once a year",
+          "Testing after release",
+          "Merging small changes at least daily, built and tested automatically",
+          "Merging all work at the end"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which are the two DORA speed metrics?",
+        "options": [
+          "Change failure rate and time to restore",
+          "Velocity and burndown",
+          "WIP and throughput",
+          "Deployment frequency and lead time for changes"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which are the two DORA stability metrics?",
+        "options": [
+          "Deployment frequency and lead time",
+          "Uptime and cost",
+          "Cycle time and WIP",
+          "Change failure rate and time to restore service"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What did DORA find about speed and stability?",
+        "options": [
+          "They are not a trade-off",
+          "Speed always hurts stability",
+          "Stability always hurts speed",
+          "Neither can be measured"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In DevOps, what does \"done\" mean?",
+        "options": [
+          "Code complete",
+          "Running in production",
+          "Tests written",
+          "Approved by a manager"
+        ],
+        "answer": 1
+      }
+    ],
+    "12-the-phoenix-project-cartoon-summary": [
+      {
+        "q": "Who is the constraint in The Phoenix Project?",
+        "options": [
+          "Bill",
+          "Sarah",
+          "Steve",
+          "Brent"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Who mentors Bill?",
+        "options": [
+          "John",
+          "Wes",
+          "Erik",
+          "Patty"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the Theory of Constraints say?",
+        "options": [
+          "Every step should run at full speed",
+          "A system goes only as fast as its slowest step",
+          "Adding people always helps",
+          "Constraints don't matter"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the effect of speeding up a non-bottleneck step?",
+        "options": [
+          "The whole system speeds up",
+          "The bottleneck disappears",
+          "Work piles up before the bottleneck",
+          "Costs fall"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which of the four types of work is most destructive?",
+        "options": [
+          "Business projects",
+          "Internal IT projects",
+          "Unplanned work",
+          "Changes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "\"Upgrade the email server\" is which type of work?",
+        "options": [
+          "Internal IT project",
+          "Business project",
+          "Change",
+          "Unplanned work"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the coin game, what happens with smaller batches?",
+        "options": [
+          "Total time rises",
+          "The first coin arrives sooner and total time drops",
+          "Nothing changes",
+          "Only the last coin is faster"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the Three Ways?",
+        "options": [
+          "Plan, do, check",
+          "Flow, feedback, learning",
+          "People, process, tools",
+          "Speed, cost, quality"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Automated tests and monitoring belong to which Way?",
+        "options": [
+          "Flow",
+          "Learning",
+          "Feedback",
+          "None"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Blameless reviews and time for improvement belong to which Way?",
+        "options": [
+          "Flow",
+          "Feedback",
+          "Learning",
+          "None"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Work time is 13.5 hours and wait time is 160 hours. What is flow efficiency?",
+        "options": [
+          "About 7.8%",
+          "About 50%",
+          "About 92%",
+          "About 0.8%"
+        ],
+        "answer": 0,
+        "explain": "13.5 ÷ 173.5."
+      },
+      {
+        "q": "In value stream mapping, what is lead time?",
+        "options": [
+          "Work time plus wait time",
+          "Work time only",
+          "Wait time only",
+          "Work time divided by wait time"
+        ],
+        "answer": 0
+      }
+    ],
+    "13-agile-at-scale-part-1": [
+      {
+        "q": "Scaling agile is first a problem of what?",
+        "options": [
+          "Capacity",
+          "Coordination",
+          "Budget",
+          "Technology"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many communication paths do 7 people have?",
+        "options": [
+          "7",
+          "49",
+          "42",
+          "21"
+        ],
+        "answer": 3,
+        "explain": "n(n − 1)/2."
+      },
+      {
+        "q": "How does coordination load grow with headcount?",
+        "options": [
+          "In a straight line",
+          "Roughly with the square",
+          "It stays constant",
+          "It shrinks"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does Conway's Law say?",
+        "options": [
+          "Adding people delays projects",
+          "Systems mirror the organization's communication structure",
+          "Work expands to fill time",
+          "Teams should have 7 people"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the inverse Conway maneuver?",
+        "options": [
+          "Shape the architecture around existing teams",
+          "Remove all teams",
+          "Shape teams around the architecture you want",
+          "Let teams pick their names"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What is aligned autonomy?",
+        "options": [
+          "Leaders say what and why; teams decide how",
+          "Leaders say what, why and how",
+          "Teams act in any direction",
+          "Nobody knows the goal"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "High autonomy with low alignment gives what?",
+        "options": [
+          "Aligned autonomy",
+          "Authoritative culture",
+          "Indifference",
+          "Entrepreneurial chaos"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which framework is built on Agile Release Trains?",
+        "options": [
+          "SAFe",
+          "LeSS",
+          "Nexus",
+          "Scrum@Scale"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which approach is a case study rather than a framework?",
+        "options": [
+          "SAFe",
+          "The Spotify model",
+          "Nexus",
+          "LeSS"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which approach is a toolkit for choosing your way of working?",
+        "options": [
+          "SAFe",
+          "Nexus",
+          "Disciplined Agile",
+          "LeSS"
+        ],
+        "answer": 2
+      }
+    ],
+    "14-agile-at-scale-part-2-team-topologies-in-practice": [
+      {
+        "q": "What are the four team types?",
+        "options": [
+          "Front-end, back-end, database, QA",
+          "Stream-aligned, platform, enabling, complicated-subsystem",
+          "Scrum, Kanban, XP, Lean",
+          "Squad, tribe, chapter, guild"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which team type is the default?",
+        "options": [
+          "Stream-aligned",
+          "Platform",
+          "Enabling",
+          "Complicated-subsystem"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does a platform team provide?",
+        "options": [
+          "Features for end customers",
+          "Temporary coaching",
+          "Self-service internal products for other teams",
+          "Project funding"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does an enabling team do?",
+        "options": [
+          "Helps other teams gain skills, usually temporarily",
+          "Owns a user journey",
+          "Runs the servers",
+          "Approves releases"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What are the three interaction modes?",
+        "options": [
+          "Planning, doing, reviewing",
+          "Email, chat, meetings",
+          "Collaboration, X-as-a-Service, facilitating",
+          "Push, pull, batch"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What should limit a team's scope?",
+        "options": [
+          "Its office size",
+          "Its budget only",
+          "The number of tickets",
+          "Its cognitive load"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is the thinnest viable platform?",
+        "options": [
+          "The cheapest server",
+          "A platform with one user",
+          "The smallest set of services that removes repeated work",
+          "A platform with no documentation"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How should a platform's success be measured?",
+        "options": [
+          "Tickets closed",
+          "Lines of code",
+          "Number of meetings",
+          "Adoption and developer satisfaction"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "After what is a stream-aligned Lumen team named?",
+        "options": [
+          "A technology layer",
+          "A user journey",
+          "Its manager",
+          "A programming language"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is a team API?",
+        "options": [
+          "A REST endpoint",
+          "A contract with customers",
+          "A short public page on how to work with a team",
+          "A list of salaries"
+        ],
+        "answer": 2
+      }
+    ],
+    "14-the-scaled-agile-framework-safe": [
+      {
+        "q": "How large is a typical Agile Release Train?",
+        "options": [
+          "5–9 people",
+          "200–500 people",
+          "10–20 people",
+          "50–125 people"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is an ART organized around?",
+        "options": [
+          "A value stream",
+          "A department",
+          "A technology",
+          "A building"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Who is the chief Scrum Master of the train?",
+        "options": [
+          "Product Management",
+          "System Architect",
+          "Release Train Engineer",
+          "Business Owner"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How long is a Planning Interval?",
+        "options": [
+          "1–2 weeks",
+          "6 months",
+          "8–12 weeks",
+          "1 year"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How long is PI Planning?",
+        "options": [
+          "One hour",
+          "One week",
+          "Two days",
+          "Two weeks"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does ROAM stand for?",
+        "options": [
+          "Resolved, Owned, Accepted, Mitigated",
+          "Risk, Owner, Action, Metric",
+          "Review, Observe, Adapt, Measure",
+          "Ready, Open, Assigned, Merged"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How is WSJF calculated?",
+        "options": [
+          "Cost of Delay ÷ Job Size",
+          "Job Size ÷ Cost of Delay",
+          "Value × Job Size",
+          "Value + Risk"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Value 5, time criticality 13, RR/OE 8, job size 5. What is the WSJF?",
+        "options": [
+          "26",
+          "5.2",
+          "1.0",
+          "130"
+        ],
+        "answer": 1,
+        "explain": "(5 + 13 + 8) ÷ 5."
+      },
+      {
+        "q": "What is the target for ART predictability?",
+        "options": [
+          "50–60%",
+          "Exactly 100%",
+          "120%",
+          "80–100%"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What are uncommitted objectives?",
+        "options": [
+          "Planned, but at risk",
+          "Cancelled work",
+          "Guaranteed work",
+          "Work for another train"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "\"Develop on cadence\" is paired with what?",
+        "options": [
+          "Release every sprint",
+          "Release on demand",
+          "Release once a year",
+          "Release on cadence"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is a SAFe core value?",
+        "options": [
+          "Secrecy",
+          "Competition",
+          "Transparency",
+          "Individualism"
+        ],
+        "answer": 2
+      }
+    ],
+    "15-disciplined-agile": [
+      {
+        "q": "What is Disciplined Agile?",
+        "options": [
+          "A toolkit for choosing your way of working",
+          "A prescriptive framework",
+          "A programming method",
+          "A certification exam"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which organization now owns DA?",
+        "options": [
+          "Scrum.org",
+          "PMI",
+          "Scaled Agile, Inc.",
+          "Google"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which DA principle says no single way of working is best?",
+        "options": [
+          "Be awesome",
+          "Delight customers",
+          "Context counts",
+          "Optimize flow"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does enterprise awareness mean?",
+        "options": [
+          "Work only for your team",
+          "Sell to enterprises",
+          "Avoid guidance",
+          "Work for the whole organization and reuse its assets"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which is a primary DAD role?",
+        "options": [
+          "Architecture Owner",
+          "Integrator",
+          "Domain Expert",
+          "Independent Tester"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which is a secondary DAD role?",
+        "options": [
+          "Specialist",
+          "Product Owner",
+          "Team Lead",
+          "Stakeholder"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the Inception phase for?",
+        "options": [
+          "Writing all the code",
+          "A short start to agree the initiative makes sense",
+          "Retiring the product",
+          "A year of planning"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which life cycle suits unpredictable, frequent requests?",
+        "options": [
+          "Agile",
+          "Exploratory",
+          "Lean",
+          "Program"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which life cycle suits an unproven idea?",
+        "options": [
+          "Lean",
+          "Program",
+          "Exploratory",
+          "Continuous Delivery: Agile"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How many life cycles does DA offer?",
+        "options": [
+          "Three",
+          "Four",
+          "Eight",
+          "Six"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How does guided continuous improvement differ from plain kaizen?",
+        "options": [
+          "It avoids experiments",
+          "It is led by auditors",
+          "It happens once a year",
+          "It starts from a menu of proven options"
+        ],
+        "answer": 3
+      }
+    ],
+    "15-less-scrum-scale-and-nexus": [
+      {
+        "q": "What do LeSS, Scrum@Scale and Nexus share?",
+        "options": [
+          "Scrum's core",
+          "New roles for every team",
+          "Agile Release Trains",
+          "No sprints"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which question does Nexus answer?",
+        "options": [
+          "How does Scrum grow across an organization?",
+          "How do 3–9 teams integrate every Sprint?",
+          "How do we fund portfolios?",
+          "How do we choose a way of working?"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How many new roles does LeSS add?",
+        "options": [
+          "One",
+          "Three",
+          "None",
+          "Ten"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In LeSS, how many Product Backlogs does one product have?",
+        "options": [
+          "One per team",
+          "One",
+          "One per manager",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When is LeSS Huge used?",
+        "options": [
+          "With one team",
+          "With 3 teams",
+          "With more than 8 teams",
+          "With remote teams"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How does LeSS Huge divide the product?",
+        "options": [
+          "Into trains",
+          "Into tribes",
+          "Into Requirement Areas",
+          "Into layers"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which role does Nexus add?",
+        "options": [
+          "Release Train Engineer",
+          "Chief Product Owner",
+          "Area Coach",
+          "Nexus Integration Team"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What are Scrum@Scale's two leadership groups?",
+        "options": [
+          "Nexus and Nexus+",
+          "Tribe and guild",
+          "PMO and steering committee",
+          "Executive MetaScrum and Executive Action Team"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which Scrum@Scale cycle handles what to build?",
+        "options": [
+          "The Scrum Master cycle",
+          "The DevOps cycle",
+          "The Product Owner cycle",
+          "The PI cycle"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the Nexus Daily Scrum focus on?",
+        "options": [
+          "Integration issues",
+          "Budgets",
+          "Individual performance",
+          "Marketing"
+        ],
+        "answer": 0
+      }
+    ],
+    "17-dora-2025-ai-adoption-and-use": [
+      {
+        "q": "What is the headline of DORA 2025?",
+        "options": [
+          "AI replaces developers",
+          "AI always improves delivery",
+          "AI has no effect",
+          "AI is an amplifier"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What share of respondents use AI at work?",
+        "options": [
+          "47%",
+          "25%",
+          "60%",
+          "90%"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is the median time spent with AI per workday?",
+        "options": [
+          "30 minutes",
+          "2 hours",
+          "5 hours",
+          "8 hours"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What share report higher individual productivity?",
+        "options": [
+          "59%",
+          "24%",
+          "85%",
+          "40%"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What share report better code quality?",
+        "options": [
+          "85%",
+          "90%",
+          "30%",
+          "59%"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "About what share trust AI output a lot or a great deal?",
+        "options": [
+          "59%",
+          "24%",
+          "75%",
+          "90%"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How do developers treat AI output, according to the deck?",
+        "options": [
+          "As always correct",
+          "As useless",
+          "As a manager's order",
+          "Like Stack Overflow answers: useful, but verified"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Where do the biggest returns from AI come from?",
+        "options": [
+          "The newest model",
+          "Hiring more people",
+          "The system around the tools",
+          "Using AI for everything"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What happens to AI gains without good foundations?",
+        "options": [
+          "They double",
+          "They become permanent",
+          "They get lost downstream",
+          "Nothing"
+        ],
+        "answer": 2
+      }
+    ],
+    "18-dora-2025-ai-and-key-outcomes": [
+      {
+        "q": "Which outcome rises with AI adoption but is undesirable?",
+        "options": [
+          "Code quality",
+          "Delivery instability",
+          "Team performance",
+          "Throughput"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which two outcomes show no clear relationship with AI adoption?",
+        "options": [
+          "Burnout and friction",
+          "Throughput and code quality",
+          "Team and product performance",
+          "Instability and valuable work"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the METR study, developers slowed by 19% believed what?",
+        "options": [
+          "They were 19% slower",
+          "They were 20% more efficient",
+          "Nothing had changed",
+          "They should stop using AI"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which three items make up DORA's AI adoption factor?",
+        "options": [
+          "Speed, cost, quality",
+          "Age, role, industry",
+          "Reflexive use, reliance, trust",
+          "Prompts, tokens, models"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which relationship went from negative in 2024 to positive in 2025?",
+        "options": [
+          "Burnout",
+          "Friction",
+          "Delivery throughput",
+          "Instability"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Product performance went from what to positive?",
+        "options": [
+          "Negative",
+          "Neutral",
+          "Strongly positive",
+          "It wasn't measured"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why doesn't friction fall?",
+        "options": [
+          "AI writes no code",
+          "Developers refuse AI",
+          "It moves to prompting and verifying",
+          "It isn't measured"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Does faster AI-assisted delivery offset instability's harm?",
+        "options": [
+          "Yes",
+          "No",
+          "Only for leaders",
+          "Only in large firms"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which developer experience measure increases with AI adoption?",
+        "options": [
+          "Meaningful work",
+          "Authentic pride",
+          "Need for cognition",
+          "Existential connection"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which skill surprisingly rose in importance?",
+        "options": [
+          "Syntax memorization",
+          "Typing speed",
+          "Public speaking",
+          "Project budgeting"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the advice to leaders?",
+        "options": [
+          "Raise output targets at once",
+          "Ban AI",
+          "Wait for better models",
+          "Fix the system, and watch for work intensification"
+        ],
+        "answer": 3
+      }
+    ],
+    "19-dora-2025-ai-capabilities-model": [
+      {
+        "q": "How many capabilities are in DORA's AI Capabilities Model?",
+        "options": [
+          "4",
+          "15",
+          "10",
+          "7"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does \"amplify\" mean in the model?",
+        "options": [
+          "The capability replaces AI",
+          "The capability makes AI's effect on an outcome bigger",
+          "AI makes the capability louder",
+          "The capability causes AI adoption"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Without which capability does AI adoption hurt team performance?",
+        "options": [
+          "Healthy data ecosystems",
+          "Small batches",
+          "User-centric focus",
+          "Quality internal platforms"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which capability increases friction?",
+        "options": [
+          "Clear AI stance",
+          "Small batches",
+          "Quality internal platforms",
+          "User-centric focus"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which two capabilities reduce friction?",
+        "options": [
+          "Version control and platforms",
+          "Healthy data and platforms",
+          "Clear AI stance and small batches",
+          "User focus and version control"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the AI stance capability measure?",
+        "options": [
+          "How permissive the policy is",
+          "How strict the policy is",
+          "Clarity and awareness of the policy, not its content",
+          "How many tools are bought"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which outcome does a healthy data ecosystem amplify?",
+        "options": [
+          "Code quality",
+          "Organizational performance",
+          "Friction",
+          "Throughput"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which outcomes does AI-accessible internal data amplify?",
+        "options": [
+          "Individual effectiveness and code quality",
+          "Team performance and friction",
+          "Throughput and burnout",
+          "Product performance only"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Frequent rollbacks amplify which outcome?",
+        "options": [
+          "Code quality",
+          "Organizational performance",
+          "Friction",
+          "Team performance"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Small batches slightly reduce AI's gain for which outcome?",
+        "options": [
+          "Product performance",
+          "Individual effectiveness",
+          "Team performance",
+          "Code quality"
         ],
         "answer": 1
       }

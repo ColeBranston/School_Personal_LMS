@@ -57,7 +57,12 @@
       },
       {
         "q": "Which development model is described as an ad hoc loop with no planning or design phase?",
-        "options": ["Waterfall model", "Incremental model", "Build-and-fix model", "Evolutionary prototyping"],
+        "options": [
+          "Waterfall model",
+          "Incremental model",
+          "Build-and-fix model",
+          "Evolutionary prototyping"
+        ],
         "answer": 2,
         "explain": "Build-and-fix: Build → Use → Fix → Use → … → Retirement."
       },
@@ -74,7 +79,12 @@
       },
       {
         "q": "In the incremental model, each new increment is layered on top of a shared…",
-        "options": ["prototype", "kernel", "backlog", "specification"],
+        "options": [
+          "prototype",
+          "kernel",
+          "backlog",
+          "specification"
+        ],
         "answer": 1
       },
       {
@@ -111,7 +121,12 @@
       },
       {
         "q": "According to the Agile principles, what is the primary measure of progress?",
-        "options": ["Story points completed", "Working software", "Documentation coverage", "Number of releases"],
+        "options": [
+          "Story points completed",
+          "Working software",
+          "Documentation coverage",
+          "Number of releases"
+        ],
         "answer": 1
       },
       {
@@ -139,7 +154,12 @@
       },
       {
         "q": "MoSCoW analysis is a technique for…",
-        "options": ["Requirements traceability", "Requirements prioritization", "Requirements elicitation", "Estimating story points"],
+        "options": [
+          "Requirements traceability",
+          "Requirements prioritization",
+          "Requirements elicitation",
+          "Estimating story points"
+        ],
         "answer": 1,
         "explain": "Must have / Should have / Could have / Won't have."
       },
@@ -155,7 +175,12 @@
       },
       {
         "q": "\"Increase revenue by accepting credit-card payments before Dec. 31st\" is an example of a…",
-        "options": ["Business requirement", "Functional requirement", "Transition requirement", "Stakeholder requirement"],
+        "options": [
+          "Business requirement",
+          "Functional requirement",
+          "Transition requirement",
+          "Stakeholder requirement"
+        ],
         "answer": 0,
         "explain": "Business requirements are high-level organizational goals and should be measurable and time-bound."
       },
@@ -171,46 +196,86 @@
       },
       {
         "q": "\"The system must be deployed as a Docker container\" is what type of requirement?",
-        "options": ["Functional", "Business", "Transition", "Stakeholder"],
+        "options": [
+          "Functional",
+          "Business",
+          "Transition",
+          "Stakeholder"
+        ],
         "answer": 2,
         "explain": "Transition requirements describe how the solution is deployed/released — temporary capabilities like migration, data conversion and training."
       },
       {
         "q": "\"Ability to search by product code, name, or category\" is a…",
-        "options": ["Non-functional requirement", "Functional requirement", "Business requirement", "Transition requirement"],
+        "options": [
+          "Non-functional requirement",
+          "Functional requirement",
+          "Business requirement",
+          "Transition requirement"
+        ],
         "answer": 1,
         "explain": "FRs describe required behaviours of the solution, usually from the system's perspective."
       },
       {
         "q": "\"Restore service within 1 hour of an outage\" describes which quality attribute?",
-        "options": ["Availability", "Reliability", "Recoverability", "Capacity"],
+        "options": [
+          "Availability",
+          "Reliability",
+          "Recoverability",
+          "Capacity"
+        ],
         "answer": 2
       },
       {
         "q": "\"Support 1,000 simultaneous users and keep 5 years of historical data\" is which NFR attribute?",
-        "options": ["Scalability", "Capacity", "Maintainability", "Interoperability"],
+        "options": [
+          "Scalability",
+          "Capacity",
+          "Maintainability",
+          "Interoperability"
+        ],
         "answer": 1,
         "explain": "Capacity = the amount of data or services the solution can manage. Scalability is about growing to meet increased demand (e.g. 2× volume)."
       },
       {
         "q": "Which is NOT another name for non-functional requirements?",
-        "options": ["Service-level requirements", "Quality requirements", "Supplementary requirements", "Transition requirements"],
+        "options": [
+          "Service-level requirements",
+          "Quality requirements",
+          "Supplementary requirements",
+          "Transition requirements"
+        ],
         "answer": 3
       },
       {
         "q": "Which elicitation technique is especially good for uncovering tacit requirements people struggle to put into words?",
-        "options": ["Questionnaires and surveys", "Observation (job shadowing)", "Document analysis", "Brainstorming"],
+        "options": [
+          "Questionnaires and surveys",
+          "Observation (job shadowing)",
+          "Document analysis",
+          "Brainstorming"
+        ],
         "answer": 1
       },
       {
         "q": "You need input from 5,000 users quickly, including demographic data. Which technique fits best?",
-        "options": ["Interviews", "Focus group", "Questionnaires and surveys", "Facilitated workshop"],
+        "options": [
+          "Interviews",
+          "Focus group",
+          "Questionnaires and surveys",
+          "Facilitated workshop"
+        ],
         "answer": 2,
         "explain": "Surveys quickly solicit information from a large number of users using closed- or open-ended questions."
       },
       {
         "q": "Which technique convenes stakeholders in a structured session to reconcile differences and reach consensus?",
-        "options": ["Focus group", "Facilitated workshop", "Interview", "Interface analysis"],
+        "options": [
+          "Focus group",
+          "Facilitated workshop",
+          "Interview",
+          "Interface analysis"
+        ],
         "answer": 1,
         "explain": "Focus groups gather prequalified participants for qualitative attitudes/expectations; facilitated workshops aim at consensus and resolving conflicts."
       },
@@ -246,7 +311,12 @@
       },
       {
         "q": "Which is NOT one of the elicitation success factors?",
-        "options": ["Preparation", "Domain knowledge", "Active stakeholder engagement", "Writing the code early"],
+        "options": [
+          "Preparation",
+          "Domain knowledge",
+          "Active stakeholder engagement",
+          "Writing the code early"
+        ],
         "answer": 3,
         "explain": "The five: preparation, active stakeholder engagement, defined business/organizational need, domain knowledge, and a plan for the elicitation."
       },
@@ -296,7 +366,12 @@
       },
       {
         "q": "Starting from a requirement, you want to find every test case and design element built on it. That's…",
-        "options": ["Backward traceability", "Forward traceability", "Bidirectional traceability", "Progressive decomposition"],
+        "options": [
+          "Backward traceability",
+          "Forward traceability",
+          "Bidirectional traceability",
+          "Progressive decomposition"
+        ],
         "answer": 1,
         "explain": "Forward = everything that depends on it. Backward = everything it depended on (its sources). Bidirectional = both."
       },
@@ -323,12 +398,22 @@
       },
       {
         "q": "Which CoreX model is the only one that is NOT visual?",
-        "options": ["Domain model", "Workflow model", "Business rules model", "Data model"],
+        "options": [
+          "Domain model",
+          "Workflow model",
+          "Business rules model",
+          "Data model"
+        ],
         "answer": 2
       },
       {
         "q": "Which CoreX model is the only one tied to a target platform (GUI, touch, speech, IVR)?",
-        "options": ["Domain model", "Conceptual user interface design", "Data model", "Workflow model"],
+        "options": [
+          "Domain model",
+          "Conceptual user interface design",
+          "Data model",
+          "Workflow model"
+        ],
         "answer": 1
       },
       {
@@ -344,7 +429,12 @@
       },
       {
         "q": "Which tool is most popular for building the domain model?",
-        "options": ["Mind maps", "Sequence diagrams", "Gantt charts", "Traceability matrices"],
+        "options": [
+          "Mind maps",
+          "Sequence diagrams",
+          "Gantt charts",
+          "Traceability matrices"
+        ],
         "answer": 0
       },
       {
@@ -359,13 +449,23 @@
       },
       {
         "q": "The workflow model models the system's ____, while the data model models its ____.",
-        "options": ["structure; behaviour", "behaviour; structure", "scope; rules", "UI; database"],
+        "options": [
+          "structure; behaviour",
+          "behaviour; structure",
+          "scope; rules",
+          "UI; database"
+        ],
         "answer": 1,
         "explain": "Workflow = behaviour (simplified UML activity diagram). Data = structure (simplified class/ER diagram)."
       },
       {
         "q": "In a CoreX workflow model, which symbol is \"not likely to be needed at this level\"?",
-        "options": ["Decision (diamond)", "Activity (rounded box)", "Join / Fork (thick bar)", "Start (filled circle)"],
+        "options": [
+          "Decision (diamond)",
+          "Activity (rounded box)",
+          "Join / Fork (thick bar)",
+          "Start (filled circle)"
+        ],
         "answer": 2
       },
       {
@@ -380,7 +480,12 @@
       },
       {
         "q": "In CoreX's NAVA scheme, verbs and adverbs go into which model?",
-        "options": ["Entity/data model", "Workflow model", "Business rules model", "Domain model"],
+        "options": [
+          "Entity/data model",
+          "Workflow model",
+          "Business rules model",
+          "Domain model"
+        ],
         "answer": 1,
         "explain": "Nouns + adjectives → entity/data model (tables, fields). Verbs + adverbs → workflow model (buttons, links, command options)."
       },
@@ -396,7 +501,12 @@
       },
       {
         "q": "\"Loans of $100,000 or more must be approved by a senior officer\" belongs in which model?",
-        "options": ["Data model", "Workflow model", "Business rules model", "Domain model"],
+        "options": [
+          "Data model",
+          "Workflow model",
+          "Business rules model",
+          "Domain model"
+        ],
         "answer": 2,
         "explain": "Business rules cross-bind data, workflow and UI so the right people do the right activities on the right data at the right time."
       },
@@ -413,7 +523,12 @@
       },
       {
         "q": "Work requirements in CoreX come from which technique?",
-        "options": ["Job analysis and design (JAD)", "MoSCoW", "INVEST", "Brainstorming"],
+        "options": [
+          "Job analysis and design (JAD)",
+          "MoSCoW",
+          "INVEST",
+          "Brainstorming"
+        ],
         "answer": 0,
         "explain": "JAD defines a job's KRAs, KPIs, KTs and competencies."
       }
@@ -431,13 +546,23 @@
       },
       {
         "q": "In the online-store example, \"Shopping Cart\" is a(n)…",
-        "options": ["Epic", "Feature", "User story", "Task"],
+        "options": [
+          "Epic",
+          "Feature",
+          "User story",
+          "Task"
+        ],
         "answer": 1,
         "explain": "Online-Store is the epic, Shopping Cart is the feature, and \"As a shopper I would like to delete an item from my cart\" is a user story."
       },
       {
         "q": "Which level of the work-item hierarchy is optional — some teams skip it?",
-        "options": ["Epic", "Feature", "User story", "None of them"],
+        "options": [
+          "Epic",
+          "Feature",
+          "User story",
+          "None of them"
+        ],
         "answer": 1
       },
       {
@@ -452,7 +577,12 @@
       },
       {
         "q": "Which level of work items is outside the scope of SE 3352?",
-        "options": ["Epics", "Features", "User stories", "Tasks / sub-tasks"],
+        "options": [
+          "Epics",
+          "Features",
+          "User stories",
+          "Tasks / sub-tasks"
+        ],
         "answer": 3
       },
       {
@@ -488,12 +618,22 @@
       },
       {
         "q": "Per INVEST, how small should a story be?",
-        "options": ["Finishable in about 3–4 days", "Finishable in one hour", "Finishable in one release (3 months)", "Exactly one line of code"],
+        "options": [
+          "Finishable in about 3–4 days",
+          "Finishable in one hour",
+          "Finishable in one release (3 months)",
+          "Exactly one line of code"
+        ],
         "answer": 0
       },
       {
         "q": "A story is ____ if it can be released without depending on other stories.",
-        "options": ["Estimable", "Independent", "Valuable", "Testable"],
+        "options": [
+          "Estimable",
+          "Independent",
+          "Valuable",
+          "Testable"
+        ],
         "answer": 1
       },
       {
@@ -561,7 +701,12 @@
       },
       {
         "q": "Which thinking category contemplates \"what is not there\"?",
-        "options": ["Analytical thinking", "Creative thinking", "Quick thinking", "Critical thinking"],
+        "options": [
+          "Analytical thinking",
+          "Creative thinking",
+          "Quick thinking",
+          "Critical thinking"
+        ],
         "answer": 1,
         "explain": "Analytical = what IS there (linear, logical). Creative = what is NOT there (non-linear)."
       },
@@ -577,12 +722,22 @@
       },
       {
         "q": "The word \"critical\" comes from the Greek krisis, meaning…",
-        "options": ["to judge harshly", "to separate", "to create", "to decide quickly"],
+        "options": [
+          "to judge harshly",
+          "to separate",
+          "to create",
+          "to decide quickly"
+        ],
         "answer": 1
       },
       {
         "q": "Organizing everything you see in a picture into a 3-level hierarchy practices the same skill as building which model?",
-        "options": ["Business rules model", "Domain model", "Traceability matrix", "Storyboard"],
+        "options": [
+          "Business rules model",
+          "Domain model",
+          "Traceability matrix",
+          "Storyboard"
+        ],
         "answer": 1
       },
       {
@@ -598,7 +753,12 @@
       },
       {
         "q": "Coming up with three different ways to break \"Fill Order\" into sub-steps practices decomposition for which model?",
-        "options": ["Workflow model", "Data model", "Domain model", "Glossary"],
+        "options": [
+          "Workflow model",
+          "Data model",
+          "Domain model",
+          "Glossary"
+        ],
         "answer": 0
       },
       {
@@ -666,13 +826,23 @@
       },
       {
         "q": "A sequence of panels showing a candidate solution in use, scene by scene with text under each, is a…",
-        "options": ["Mind map", "Storyboard", "Process model", "Wireframe"],
+        "options": [
+          "Mind map",
+          "Storyboard",
+          "Process model",
+          "Wireframe"
+        ],
         "answer": 1,
         "explain": "Borrowed from film. Example: the home security solution with Brad and Janet."
       },
       {
         "q": "Which prototype type combines drawing and text, branching out from one central concept?",
-        "options": ["Storyboard", "Mind map", "Process model", "Hi-fi prototype"],
+        "options": [
+          "Storyboard",
+          "Mind map",
+          "Process model",
+          "Hi-fi prototype"
+        ],
         "answer": 1
       },
       {
@@ -726,23 +896,711 @@
         "answer": 1,
         "explain": "Others: why would this solve your problem? how would it affect the rest of your business? does it suggest some other solution?"
       }
+    ],
+    "07-system-decomposition": [
+      {
+        "q": "What does system design transform?",
+        "options": [
+          "Requirements into use cases",
+          "Source code into tests",
+          "The object design into source code",
+          "The analysis model into a system design model"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which three core activities make up system design?",
+        "options": [
+          "Identify design goals, design an initial decomposition, refine it",
+          "Elicit, analyze, validate requirements",
+          "Code, test, deploy",
+          "Plan, estimate, schedule"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the house analogy, what does system design correspond to?",
+        "options": [
+          "The floor plan",
+          "The furniture",
+          "The building permit",
+          "The client's wish list"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a subsystem?",
+        "options": [
+          "A replaceable part with well-defined interfaces that encapsulates its classes",
+          "Any single class",
+          "A physical server",
+          "A group of developers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a service?",
+        "options": [
+          "A single method call",
+          "A set of related operations that share a common purpose",
+          "A machine that runs code",
+          "A user-facing screen"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In ball-and-socket notation, what does the socket represent?",
+        "options": [
+          "A provided interface",
+          "A class",
+          "A deployment node",
+          "A required interface"
+        ],
+        "answer": 3,
+        "explain": "The ball (lollipop) is the provided interface."
+      },
+      {
+        "q": "What is coupling?",
+        "options": [
+          "The number of dependencies within a subsystem",
+          "The number of dependencies between two subsystems",
+          "The number of classes in a system",
+          "The number of developers per subsystem"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What combination should a good decomposition aim for?",
+        "options": [
+          "High coupling and high cohesion",
+          "Low coupling and low cohesion",
+          "Low coupling and high cohesion",
+          "High coupling and low cohesion"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Three subsystems use a database directly. How does adding a Storage subsystem in front of it reduce coupling?",
+        "options": [
+          "It removes the database",
+          "A database change then affects only Storage",
+          "It makes queries faster",
+          "It merges the three subsystems"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A subsystem holds a number of unrelated objects. What does it have?",
+        "options": [
+          "High cohesion",
+          "Low coupling",
+          "Low cohesion",
+          "High availability"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "DecisionSubsystem is split into Rationale and Planning subsystems. What is the trade-off?",
+        "options": [
+          "Lower cohesion, but fewer interfaces",
+          "Higher coupling and lower cohesion",
+          "Higher cohesion, but a new interface between them",
+          "Fewer classes"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Early in system design, when ownership of functionality is unclear, which notation is better?",
+        "options": [
+          "Ball-and-socket connectors",
+          "Plain dependency arrows",
+          "Sequence diagrams",
+          "Entity-relationship diagrams"
+        ],
+        "answer": 1
+      }
+    ],
+    "08-system-design-activities-design-goals": [
+      {
+        "q": "What is the first system design activity?",
+        "options": [
+          "Map subsystems to hardware",
+          "Describe boundary conditions",
+          "Implement subsystems",
+          "Define design goals"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Where can many design goals be inferred from?",
+        "options": [
+          "The source code",
+          "The nonfunctional requirements or the application domain",
+          "The project schedule",
+          "The class names"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What are the five groups of design criteria?",
+        "options": [
+          "Speed, size, color, cost, time",
+          "Performance, dependability, cost, maintenance, end user",
+          "Functional, nonfunctional, business, technical, legal",
+          "Analysis, design, coding, testing, deployment"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which criterion is the ability to survive invalid user input?",
+        "options": [
+          "Reliability",
+          "Robustness",
+          "Fault tolerance",
+          "Safety"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which criterion is the difference between specified and observed behaviour?",
+        "options": [
+          "Reliability",
+          "Availability",
+          "Robustness",
+          "Security"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which criterion is the percentage of time the system can be used normally?",
+        "options": [
+          "Throughput",
+          "Availability",
+          "Response time",
+          "Fault tolerance"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which criterion is about not endangering human lives, even during failures?",
+        "options": [
+          "Security",
+          "Robustness",
+          "Safety",
+          "Reliability"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Throughput measures what?",
+        "options": [
+          "How soon a request is acknowledged",
+          "How many tasks are completed in a fixed period",
+          "How much memory is used",
+          "How often the system fails"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Adding a cache to make a system faster is an example of which trade-off?",
+        "options": [
+          "Delivery time vs. quality",
+          "Delivery time vs. staffing",
+          "Delivery time vs. functionality",
+          "Space vs. speed"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why can adding staff late in a project backfire?",
+        "options": [
+          "It always lowers cost",
+          "It removes features",
+          "New people usually lower productivity while they are trained",
+          "It increases memory use"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Behind schedule, off-the-shelf software tends to favour what?",
+        "options": [
+          "Functionality over the delivery date",
+          "Staffing over quality",
+          "Space over speed",
+          "The delivery date over functionality"
+        ],
+        "answer": 3
+      }
+    ],
+    "09-system-design-activities-identifying-subsystems": [
+      {
+        "q": "Where should the initial subsystem decomposition come from?",
+        "options": [
+          "The hardware budget",
+          "The programming language",
+          "The functional requirements",
+          "The team's org chart"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is a heuristic for grouping objects?",
+        "options": [
+          "Put each object in its own subsystem",
+          "Group objects alphabetically",
+          "Put objects from one use case in the same subsystem",
+          "Maximize associations crossing boundaries"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Objects move data between subsystems. What does the heuristic suggest?",
+        "options": [
+          "Delete them",
+          "Copy them into every subsystem",
+          "Create a dedicated subsystem for them",
+          "Make them global variables"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What should be minimized at subsystem boundaries?",
+        "options": [
+          "The number of objects inside",
+          "The number of associations crossing them",
+          "The number of services",
+          "The number of use cases"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which two initial MyTrip subsystems came from its use cases?",
+        "options": [
+          "CommunicationSubsystem and StorageSubsystem",
+          "DriverSubsystem and MapSubsystem",
+          "ClientSubsystem and ServerSubsystem",
+          "RoutingSubsystem and PlanningSubsystem"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Trip, Direction, Destination, Crossing and Segment are shared by both MyTrip use cases. Where were they placed, if coupling comes first?",
+        "options": [
+          "RoutingSubsystem, with two",
+          "A separate subsystem, with three",
+          "Split evenly between both",
+          "PlanningSubsystem, with one crossing dependency"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why might the decomposition change later?",
+        "options": [
+          "It never changes once set",
+          "New issues cause subsystems to be merged, split or added",
+          "Only because the team changes",
+          "Because classes are renamed"
+        ],
+        "answer": 1
+      }
+    ],
+    "10-system-design-activities-other-activities": [
+      {
+        "q": "What does hardware/software mapping decide?",
+        "options": [
+          "Which developer writes each class",
+          "The order of use cases",
+          "Where each subsystem runs and how they communicate",
+          "The color of the interface"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In a UML deployment diagram, how is a node drawn?",
+        "options": [
+          "As an oval",
+          "As a 3D box",
+          "As a dashed arrow",
+          "As a stick figure"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Allocating MyTrip to two nodes revealed a need for what?",
+        "options": [
+          "A second driver",
+          "A larger screen",
+          "A CommunicationSubsystem",
+          "A new use case for billing"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why were TripProxy and SegmentProxy added?",
+        "options": [
+          "The routing side needs only the objects for one specific route",
+          "To encrypt all trips",
+          "To replace the database",
+          "To draw the map"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is persistent data?",
+        "options": [
+          "Data that never changes",
+          "Data that outlives a single execution of the system",
+          "Data held only in memory",
+          "Data that is encrypted"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does MyTrip store trips on the onboard computer?",
+        "options": [
+          "In files",
+          "In a multi-user relational database",
+          "In the cloud only",
+          "It doesn't store them"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which control flow suits a GUI application?",
+        "options": [
+          "Procedure-driven",
+          "Threads only",
+          "Batch",
+          "Event-driven"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In procedure-driven control, when does the program wait?",
+        "options": [
+          "In one main loop for external events",
+          "Never",
+          "Whenever an operation needs input from an actor",
+          "Only at shutdown"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What are boundary conditions?",
+        "options": [
+          "Limits on subsystem size",
+          "Rules for coupling",
+          "Startup, shutdown and handling of major failures",
+          "Network firewalls"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What do access control policies decide?",
+        "options": [
+          "Which machine runs which subsystem",
+          "Which actors can reach which functionality and data",
+          "How fast queries run",
+          "How subsystems are named"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What records the outcome of system design?",
+        "options": [
+          "The Requirements Analysis Document",
+          "The test plan",
+          "The System Design Document",
+          "The user manual"
+        ],
+        "answer": 2
+      }
+    ],
+    "11-architectural-styles": [
+      {
+        "q": "What is the key message about architectural styles?",
+        "options": [
+          "Multi-tier is always best",
+          "Simpler is always worse",
+          "Each system must use exactly one style",
+          "There is no best architecture, only trade-offs between design goals"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the repository style, how do subsystems interact?",
+        "options": [
+          "By calling each other directly",
+          "Only through the central repository",
+          "Through pipes",
+          "By electing a leader"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is the availability weakness of a repository?",
+        "options": [
+          "It has too many copies",
+          "It can't store data",
+          "It is a single point of failure",
+          "It needs every client online"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In MVC, which part holds domain knowledge?",
+        "options": [
+          "View",
+          "Controller",
+          "Pipe",
+          "Model"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How do views learn about model changes?",
+        "options": [
+          "The controller rewrites them",
+          "They read the source code",
+          "Subscribe/notify",
+          "The model calls each view class by name"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is a cost of MVC?",
+        "options": [
+          "The model can't be tested alone",
+          "Only one view is possible",
+          "Too complex for a small form",
+          "The UI can't change"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Client/server is a specialization of which style?",
+        "options": [
+          "Pipe and filter",
+          "Repository",
+          "Peer-to-peer",
+          "MVC"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Compared with client/server, what does peer-to-peer do better?",
+        "options": [
+          "Security and consistency",
+          "Scalability and availability",
+          "Simplicity",
+          "Central monitoring"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In a closed multi-tier architecture, which layers can a layer use?",
+        "options": [
+          "Only the one directly below",
+          "Any layer below",
+          "Any layer above",
+          "All layers"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What are the three tiers in a three-tier style?",
+        "options": [
+          "Interface, application logic, storage",
+          "Model, view, controller",
+          "Client, proxy, cache",
+          "Input, filter, output"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does a four-tier style differ from three-tier?",
+        "options": [
+          "The storage layer splits in two",
+          "It adds a peer layer",
+          "It removes application logic",
+          "The interface layer splits into client and presentation server"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "When is pipe and filter a good choice?",
+        "options": [
+          "Users interact heavily",
+          "Several tools edit one shared data structure",
+          "Data flows one way through a series of transformations",
+          "Peers share files"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "ps | grep | sort is an example of which style?",
+        "options": [
+          "Pipe and filter",
+          "Repository",
+          "Client/server",
+          "Multi-tier"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "An IDE's parser, debugger and refactoring tool share one syntax tree. Which style?",
+        "options": [
+          "MVC",
+          "Peer-to-peer",
+          "Pipe and filter",
+          "Repository"
+        ],
+        "answer": 3
+      }
+    ],
+    "12-architectural-styles-example-implementations": [
+      {
+        "q": "Why does the lecture implement the same LMS six times?",
+        "options": [
+          "To find the fastest language",
+          "To test six databases",
+          "To replace the course LMS",
+          "So the only differences are architectural"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the repository example, where is a grade of 140 rejected?",
+        "options": [
+          "In each tool",
+          "In the browser",
+          "In the repository itself",
+          "It isn't rejected"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Why does findSubmissions return copies?",
+        "options": [
+          "To use less memory",
+          "So tools can't bypass the rules by changing records directly",
+          "To sort the results",
+          "Because JavaScript requires it"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the MVC example, what must change to add a SmartwatchView?",
+        "options": [
+          "Rewrite the model",
+          "Add the view class and subscribe it; the model is untouched",
+          "Rewrite every view",
+          "Add a server"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the client/server example, a student's client calls grade(). What happens?",
+        "options": [
+          "The grade is saved",
+          "The client crashes",
+          "The server stops",
+          "The server refuses with 403"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Where does an \"instructors only\" check belong?",
+        "options": [
+          "In the client",
+          "On the server",
+          "In both, but only the client matters",
+          "In the browser's cookies"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In the peer-to-peer example, what stops a corrupted chunk spreading?",
+        "options": [
+          "The central server scans it",
+          "Its hash is checked against the manifest",
+          "Peers vote",
+          "Nothing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What turns a downloading peer into a source for others?",
+        "options": [
+          "Registering as a server",
+          "Leaving the network",
+          "Storing the verified chunk",
+          "Restarting"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In the multi-tier example, which tier checks prerequisites?",
+        "options": [
+          "Application",
+          "Presentation",
+          "Storage",
+          "All three"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A five-course limit per student is added. Which tier is mainly edited?",
+        "options": [
+          "Presentation",
+          "Storage",
+          "Application",
+          "None"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In the pipe-and-filter example, how are bad CSV rows handled?",
+        "options": [
+          "A filter drops them before later filters",
+          "The pipeline stops",
+          "The database rejects them",
+          "They become zeros"
+        ],
+        "answer": 0
+      }
     ]
   },
   "final": [
     {
       "q": "A hospital asks for software but can only describe its problem vaguely. Moving from that description to a precise program is…",
-      "options": ["The objective of software engineering", "Requirements traceability", "The build-and-fix model", "A transition requirement"],
+      "options": [
+        "The objective of software engineering",
+        "Requirements traceability",
+        "The build-and-fix model",
+        "A transition requirement"
+      ],
       "answer": 0
     },
     {
       "q": "A client hands you a complete, unambiguous spec for a payroll system that won't change. Which model is most defensible?",
-      "options": ["Build-and-fix", "Waterfall", "Sacrificial prototyping", "Vibe coding"],
+      "options": [
+        "Build-and-fix",
+        "Waterfall",
+        "Sacrificial prototyping",
+        "Vibe coding"
+      ],
       "answer": 1,
       "explain": "Waterfall works when you're confident you fully understand the requirements or they've been given unambiguously."
     },
     {
       "q": "The SDLC phase System Design + Object Design answers which question?",
-      "options": ["What needs to be done?", "How would it be done?", "Is it doing what it's supposed to?", "Who pays for it?"],
+      "options": [
+        "What needs to be done?",
+        "How would it be done?",
+        "Is it doing what it's supposed to?",
+        "Who pays for it?"
+      ],
       "answer": 1
     },
     {
@@ -767,27 +1625,52 @@
     },
     {
       "q": "\"The LMS must stay usable when enrolment doubles next year while still meeting performance targets.\" Which NFR attribute?",
-      "options": ["Capacity", "Scalability", "Availability", "Recoverability"],
+      "options": [
+        "Capacity",
+        "Scalability",
+        "Availability",
+        "Recoverability"
+      ],
       "answer": 1
     },
     {
       "q": "\"Instructors must be trained on the new grading module, and old grades must be migrated before launch.\" This is a…",
-      "options": ["Stakeholder requirement", "Transition requirement", "Functional requirement", "Business requirement"],
+      "options": [
+        "Stakeholder requirement",
+        "Transition requirement",
+        "Functional requirement",
+        "Business requirement"
+      ],
       "answer": 1
     },
     {
       "q": "\"Mean time between failures shall not exceed X\" describes…",
-      "options": ["Reliability", "Availability", "Maintainability", "Data integrity"],
+      "options": [
+        "Reliability",
+        "Availability",
+        "Maintainability",
+        "Data integrity"
+      ],
       "answer": 0
     },
     {
       "q": "\"Prompt users to confirm financial transactions after entering details\" is an example of which attribute?",
-      "options": ["Security", "Usability", "Interoperability", "Capacity"],
+      "options": [
+        "Security",
+        "Usability",
+        "Interoperability",
+        "Capacity"
+      ],
       "answer": 1
     },
     {
       "q": "Which requirement category provides the basis for identifying solution requirements by expressing the needs of a specific group?",
-      "options": ["Business requirements", "Stakeholder requirements", "Transition requirements", "Program requirements"],
+      "options": [
+        "Business requirements",
+        "Stakeholder requirements",
+        "Transition requirements",
+        "Program requirements"
+      ],
       "answer": 1
     },
     {
@@ -802,43 +1685,83 @@
     },
     {
       "q": "You're replacing a 15-year-old registration system and want to keep what works and drop what doesn't. Best technique?",
-      "options": ["Analyzing existing systems", "Analyzing similar systems", "Brainstorming", "Questionnaires"],
+      "options": [
+        "Analyzing existing systems",
+        "Analyzing similar systems",
+        "Brainstorming",
+        "Questionnaires"
+      ],
       "answer": 0
     },
     {
       "q": "Warehouse staff can't explain how they actually pick orders — they \"just know.\" Best technique?",
-      "options": ["Survey", "Observation (job shadowing)", "Document analysis", "Interface analysis"],
+      "options": [
+        "Survey",
+        "Observation (job shadowing)",
+        "Document analysis",
+        "Interface analysis"
+      ],
       "answer": 1
     },
     {
       "q": "Your system must exchange data with the provincial health registry. Which technique identifies its input/output needs and interoperability issues?",
-      "options": ["Focus group", "Interface analysis", "Storyboarding", "Mind mapping"],
+      "options": [
+        "Focus group",
+        "Interface analysis",
+        "Storyboarding",
+        "Mind mapping"
+      ],
       "answer": 1
     },
     {
       "q": "Sales and Finance disagree on the discount workflow. You need them to reach consensus early. Best technique?",
-      "options": ["Facilitated workshop", "Questionnaire", "Observation", "Document analysis"],
+      "options": [
+        "Facilitated workshop",
+        "Questionnaire",
+        "Observation",
+        "Document analysis"
+      ],
       "answer": 0
     },
     {
       "q": "An interview where questions are prepared in advance but you follow up freely based on answers is…",
-      "options": ["Structured", "Unstructured", "Hybrid", "A focus group"],
+      "options": [
+        "Structured",
+        "Unstructured",
+        "Hybrid",
+        "A focus group"
+      ],
       "answer": 2
     },
     {
       "q": "Which elicitation success factor is about deciding stakeholders, session order and how to conduct sessions before starting?",
-      "options": ["Preparation", "Domain knowledge", "Defined business need", "Active stakeholder engagement"],
+      "options": [
+        "Preparation",
+        "Domain knowledge",
+        "Defined business need",
+        "Active stakeholder engagement"
+      ],
       "answer": 0
     },
     {
       "q": "\"Not all requirements are known at the start, so elicitation is iterative\" is the idea of…",
-      "options": ["Progressive elaboration", "Progressive decomposition", "Evolutionary prototyping", "Traceability"],
+      "options": [
+        "Progressive elaboration",
+        "Progressive decomposition",
+        "Evolutionary prototyping",
+        "Traceability"
+      ],
       "answer": 0,
       "explain": "Progressive elaboration (PMI) is about requirements emerging over time; progressive decomposition (CoreX) is about building models top-down with level caps."
     },
     {
       "q": "A test fails and you need to know which business need and stakeholder the requirement came from. Which traceability direction?",
-      "options": ["Forward", "Backward", "Lateral", "None — use the glossary"],
+      "options": [
+        "Forward",
+        "Backward",
+        "Lateral",
+        "None — use the glossary"
+      ],
       "answer": 1
     },
     {
@@ -863,7 +1786,12 @@
     },
     {
       "q": "CoreX comes from which point of view?",
-      "options": ["Organizational psychology", "Compiler theory", "Project finance", "Network engineering"],
+      "options": [
+        "Organizational psychology",
+        "Compiler theory",
+        "Project finance",
+        "Network engineering"
+      ],
       "answer": 0
     },
     {
@@ -908,13 +1836,23 @@
     },
     {
       "q": "From the requirement \"Instructors grade submitted assignments promptly\", which word lands in the workflow model?",
-      "options": ["Instructors", "assignments", "grade", "submitted"],
+      "options": [
+        "Instructors",
+        "assignments",
+        "grade",
+        "submitted"
+      ],
       "answer": 2,
       "explain": "Verbs (grade) and adverbs (promptly) → workflow model. Nouns (Instructors, assignments) and adjectives (submitted) → entity model."
     },
     {
       "q": "In a GUI built from CoreX models, nouns and adjectives typically become…",
-      "options": ["Buttons and links", "Tables and forms (fields/columns)", "Error messages", "Navigation tabs only"],
+      "options": [
+        "Buttons and links",
+        "Tables and forms (fields/columns)",
+        "Error messages",
+        "Navigation tabs only"
+      ],
       "answer": 1
     },
     {
@@ -929,7 +1867,12 @@
     },
     {
       "q": "Which business-rule category covers \"which roles may perform which tasks on which data\"?",
-      "options": ["Data and relationships", "Workflows and tasks", "Roles and permissions", "Events and messages"],
+      "options": [
+        "Data and relationships",
+        "Workflows and tasks",
+        "Roles and permissions",
+        "Events and messages"
+      ],
       "answer": 2
     },
     {
@@ -954,19 +1897,34 @@
     },
     {
       "q": "The conceptual UI design is compared to an architect's…",
-      "options": ["Blueprint", "Artist's impression", "Building permit", "Foundation"],
+      "options": [
+        "Blueprint",
+        "Artist's impression",
+        "Building permit",
+        "Foundation"
+      ],
       "answer": 1,
       "explain": "Enough to confirm the concept with decision-makers before detailed design; usually key workbenches plus screens for key workflows, and usability-testable."
     },
     {
       "q": "On the conceptual UI example, the top navigation tabs trace back to which model?",
-      "options": ["Domain model", "Workflow model", "Business rules model", "Data model"],
+      "options": [
+        "Domain model",
+        "Workflow model",
+        "Business rules model",
+        "Data model"
+      ],
       "answer": 0,
       "explain": "Domain → navigation tabs; data → tables of records; workflow → Update/Manage controls; business rules → constraints like the running total."
     },
     {
       "q": "In the student-groups workflow, \"Groups are joinable?\" with Yes/No branches is drawn as a…",
-      "options": ["Fork bar", "Decision diamond", "Activity", "End circle"],
+      "options": [
+        "Fork bar",
+        "Decision diamond",
+        "Activity",
+        "End circle"
+      ],
       "answer": 1
     },
     {
@@ -991,12 +1949,22 @@
     },
     {
       "q": "A story would take the team three sprints. Which INVEST criterion does it most clearly fail?",
-      "options": ["Valuable", "Small", "Negotiable", "Testable"],
+      "options": [
+        "Valuable",
+        "Small",
+        "Negotiable",
+        "Testable"
+      ],
       "answer": 1
     },
     {
       "q": "A story has no acceptance criteria, so nobody can confirm when it's finished. Which INVEST criterion fails?",
-      "options": ["Independent", "Estimable", "Testable", "Valuable"],
+      "options": [
+        "Independent",
+        "Estimable",
+        "Testable",
+        "Valuable"
+      ],
       "answer": 2
     },
     {
@@ -1011,12 +1979,22 @@
     },
     {
       "q": "In Mike Cohn's example backlogs, notes like \"After each survey? After a set period?\" illustrate which INVEST idea?",
-      "options": ["Independent", "Negotiable — the story is a placeholder for a conversation", "Small", "Estimable"],
+      "options": [
+        "Independent",
+        "Negotiable — the story is a placeholder for a conversation",
+        "Small",
+        "Estimable"
+      ],
       "answer": 1
     },
     {
       "q": "For an LMS, \"Course Catalog\", \"Quizzes\" and \"Forums\" groupings in a backlog act like…",
-      "options": ["Tasks", "Epics/features", "Acceptance tests", "Business rules"],
+      "options": [
+        "Tasks",
+        "Epics/features",
+        "Acceptance tests",
+        "Business rules"
+      ],
       "answer": 1
     },
     {
@@ -1031,12 +2009,22 @@
     },
     {
       "q": "Sally's Freecycle chair example — Sally joins → takes photos → posts → time passes → applicant responds → pickup — is shown as a…",
-      "options": ["Storyboard", "Process model", "Mind map", "Domain model"],
+      "options": [
+        "Storyboard",
+        "Process model",
+        "Mind map",
+        "Domain model"
+      ],
       "answer": 1
     },
     {
       "q": "\"Good Food for One\" with branches for recipes, search, meal of the day, and profile is an example of a…",
-      "options": ["Mind map", "Wireframe", "Storyboard", "Process model"],
+      "options": [
+        "Mind map",
+        "Wireframe",
+        "Storyboard",
+        "Process model"
+      ],
       "answer": 0
     },
     {
@@ -1061,7 +2049,12 @@
     },
     {
       "q": "Which thinking category is linear and logical, analyzing what is there?",
-      "options": ["Creative thinking", "Analytical thinking", "Quick thinking", "Lateral thinking"],
+      "options": [
+        "Creative thinking",
+        "Analytical thinking",
+        "Quick thinking",
+        "Lateral thinking"
+      ],
       "answer": 1
     },
     {

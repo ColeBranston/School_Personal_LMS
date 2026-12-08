@@ -33,7 +33,12 @@
       },
       {
         "q": "Which unit adds a stack to the machine so it can count without bound?",
-        "options": ["Unit 1 — regular languages", "Unit 2 — context-free languages", "Unit 3 — Turing machines", "Unit 5 — complexity"],
+        "options": [
+          "Unit 1 — regular languages",
+          "Unit 2 — context-free languages",
+          "Unit 3 — Turing machines",
+          "Unit 5 — complexity"
+        ],
         "answer": 1
       },
       {
@@ -48,12 +53,22 @@
       },
       {
         "q": "Chomsky (1956) sorted grammars into levels. What turned out to match those levels?",
-        "options": ["Programming languages", "Machines (automata) exactly", "Complexity classes", "Quantum circuits"],
+        "options": [
+          "Programming languages",
+          "Machines (automata) exactly",
+          "Complexity classes",
+          "Quantum circuits"
+        ],
         "answer": 1
       },
       {
         "q": "\"Checking a proposed timetable takes seconds, but finding one has no known fast method\" illustrates which open question?",
-        "options": ["The halting problem", "P = NP?", "Kleene's theorem", "The pumping lemma"],
+        "options": [
+          "The halting problem",
+          "P = NP?",
+          "Kleene's theorem",
+          "The pumping lemma"
+        ],
         "answer": 1
       }
     ],
@@ -70,7 +85,12 @@
       },
       {
         "q": "|A| = 4. What is |𝒫(A)|?",
-        "options": ["4", "8", "16", "24"],
+        "options": [
+          "4",
+          "8",
+          "16",
+          "24"
+        ],
         "answer": 2,
         "explain": "Each element makes an independent in/out choice: 2⁴ = 16."
       },
@@ -97,23 +117,43 @@
       },
       {
         "q": "|A| = 4 and |B| = 3. What is |A × B|?",
-        "options": ["7", "12", "64", "81"],
+        "options": [
+          "7",
+          "12",
+          "64",
+          "81"
+        ],
         "answer": 1
       },
       {
         "q": "For f : ℤ → ℤ with f(x) = x², what is the image?",
-        "options": ["ℤ", "ℕ", "The perfect squares {0, 1, 4, 9, …}", "∅"],
+        "options": [
+          "ℤ",
+          "ℕ",
+          "The perfect squares {0, 1, 4, 9, …}",
+          "∅"
+        ],
         "answer": 2,
         "explain": "The codomain is declared (ℤ); the image is what's actually achieved."
       },
       {
         "q": "Over Σ = {A…Z}, why is PASSWORD1 not a string?",
-        "options": ["It's too long", "1 ∉ Σ", "Strings can't repeat letters", "It's infinite"],
+        "options": [
+          "It's too long",
+          "1 ∉ Σ",
+          "Strings can't repeat letters",
+          "It's infinite"
+        ],
         "answer": 1
       },
       {
         "q": "With a = 00 and b = 11, what is (ab)²?",
-        "options": ["00001111", "00110011", "0011", "11001100"],
+        "options": [
+          "00001111",
+          "00110011",
+          "0011",
+          "11001100"
+        ],
         "answer": 1,
         "explain": "(ab)² ≠ a²b² = 00001111."
       },
@@ -139,12 +179,22 @@
       },
       {
         "q": "What is the DFA transition function's signature?",
-        "options": ["δ : Q → Σ", "δ : Q × Σ → Q", "δ : Q × Σ → 𝒫(Q)", "δ : Σ → Q"],
+        "options": [
+          "δ : Q → Σ",
+          "δ : Q × Σ → Q",
+          "δ : Q × Σ → 𝒫(Q)",
+          "δ : Σ → Q"
+        ],
         "answer": 1
       },
       {
         "q": "The two-state DFA where 1 swaps states and 0 loops, accepting q₁: which string is accepted?",
-        "options": ["0110", "1010", "111", "0000"],
+        "options": [
+          "0110",
+          "1010",
+          "111",
+          "0000"
+        ],
         "answer": 2,
         "explain": "It accepts an odd number of 1s. 111 has three."
       }
@@ -212,7 +262,12 @@
       },
       {
         "q": "Accepting EE or OO in the parity machine collapses to which language?",
-        "options": ["Odd length", "Even length", "Contains 01", "All strings"],
+        "options": [
+          "Odd length",
+          "Even length",
+          "Contains 01",
+          "All strings"
+        ],
         "answer": 1
       },
       {
@@ -237,7 +292,12 @@
       },
       {
         "q": "How many states does a DFA for \"at least two 1s\" need?",
-        "options": ["2", "3", "4", "Infinitely many"],
+        "options": [
+          "2",
+          "3",
+          "4",
+          "Infinitely many"
+        ],
         "answer": 1,
         "explain": "zero, one, two+ — beyond two, the exact count stops mattering."
       },
@@ -285,7 +345,12 @@
       },
       {
         "q": "True or false: an NFA rejects as soon as one thread dies.",
-        "options": ["True", "False — rejection requires every thread to fail at the end", "True only with ε-moves", "True for DFAs"],
+        "options": [
+          "True",
+          "False — rejection requires every thread to fail at the end",
+          "True only with ε-moves",
+          "True for DFAs"
+        ],
         "answer": 1
       },
       {
@@ -310,7 +375,12 @@
       },
       {
         "q": "An NFA for \"contains s\" for a pattern of length n always has how many states?",
-        "options": ["n", "n + 1", "2ⁿ", "2n"],
+        "options": [
+          "n",
+          "n + 1",
+          "2ⁿ",
+          "2n"
+        ],
         "answer": 1
       },
       {
@@ -325,13 +395,23 @@
       },
       {
         "q": "What is E({p}) if p →ε q →ε r?",
-        "options": ["{p}", "{p, q}", "{p, q, r}", "{q, r}"],
+        "options": [
+          "{p}",
+          "{p, q}",
+          "{p, q, r}",
+          "{q, r}"
+        ],
         "answer": 2,
         "explain": "Chains count — keep following ε-arrows until nothing new appears."
       },
       {
         "q": "E({q}) when no ε-arrow leaves q is…",
-        "options": ["∅", "{q}", "Q", "Undefined"],
+        "options": [
+          "∅",
+          "{q}",
+          "Q",
+          "Undefined"
+        ],
         "answer": 1
       },
       {
@@ -356,13 +436,23 @@
       },
       {
         "q": "An NFA for \"third-to-last symbol is 1\" has 4 states. How many does the DFA need?",
-        "options": ["4", "6", "8", "16"],
+        "options": [
+          "4",
+          "6",
+          "8",
+          "16"
+        ],
         "answer": 2,
         "explain": "It must remember the last three symbols: 2³ = 8."
       },
       {
         "q": "A machine has an ε-arrow, some empty rows, and one row with two entries. It is…",
-        "options": ["A valid DFA", "A valid NFA but not a DFA", "Neither", "A PDA"],
+        "options": [
+          "A valid DFA",
+          "A valid NFA but not a DFA",
+          "Neither",
+          "A PDA"
+        ],
         "answer": 1
       }
     ],
@@ -379,12 +469,22 @@
       },
       {
         "q": "An NFA has 3 states. At most how many states can its subset DFA have?",
-        "options": ["3", "6", "8", "9"],
+        "options": [
+          "3",
+          "6",
+          "8",
+          "9"
+        ],
         "answer": 2
       },
       {
         "q": "What is the start state of the subset DFA?",
-        "options": ["{q₀}", "E({q₀})", "Q", "∅"],
+        "options": [
+          "{q₀}",
+          "E({q₀})",
+          "Q",
+          "∅"
+        ],
         "answer": 1,
         "explain": "Forgetting the closure on the start state is the most common conversion mistake."
       },
@@ -410,13 +510,23 @@
       },
       {
         "q": "In Example 1, state 3 →a 1 and 1 →ε 3. What is δ_D({3}, a)?",
-        "options": ["{1}", "{3}", "{1, 3}", "∅"],
+        "options": [
+          "{1}",
+          "{3}",
+          "{1, 3}",
+          "∅"
+        ],
         "answer": 2,
         "explain": "The closure applies after every step: E({1}) = {1, 3}."
       },
       {
         "q": "In the subset DFA, the empty set ∅ is…",
-        "options": ["The start state", "An accepting state", "The dead state", "Invalid"],
+        "options": [
+          "The start state",
+          "An accepting state",
+          "The dead state",
+          "Invalid"
+        ],
         "answer": 2
       },
       {
@@ -431,7 +541,12 @@
       },
       {
         "q": "Converting the ends-in-01 NFA yields how many reachable subset states?",
-        "options": ["2", "3", "5", "8"],
+        "options": [
+          "2",
+          "3",
+          "5",
+          "8"
+        ],
         "answer": 1,
         "explain": "{q₀}, {q₀, q₁}, {q₀, q₂} — exactly Lecture 3's hand-built DFA, renamed."
       },
@@ -529,17 +644,32 @@
       },
       {
         "q": "What language does 0*10* describe?",
-        "options": ["At least one 1", "Exactly one 1", "Starts with 1", "Ends with 0"],
+        "options": [
+          "At least one 1",
+          "Exactly one 1",
+          "Starts with 1",
+          "Ends with 0"
+        ],
         "answer": 1
       },
       {
         "q": "Is 0011 in 1*(01⁺)*?",
-        "options": ["Yes", "No — the first 0 is followed by a 0", "Only if ε", "Yes, as two blocks"],
+        "options": [
+          "Yes",
+          "No — the first 0 is followed by a 0",
+          "Only if ε",
+          "Yes, as two blocks"
+        ],
         "answer": 1
       },
       {
         "q": "What is ϕ* (star of the empty set)?",
-        "options": ["ϕ", "{ε}", "Σ*", "Undefined"],
+        "options": [
+          "ϕ",
+          "{ε}",
+          "Σ*",
+          "Undefined"
+        ],
         "answer": 1,
         "explain": "k = 0 blocks is always allowed and yields ε. But Rϕ = ϕ."
       },
@@ -555,18 +685,33 @@
       },
       {
         "q": "Which RE describes strings containing 11010?",
-        "options": ["Σ*11010", "11010Σ*", "Σ*11010Σ*", "(11010)*"],
+        "options": [
+          "Σ*11010",
+          "11010Σ*",
+          "Σ*11010Σ*",
+          "(11010)*"
+        ],
         "answer": 2
       },
       {
         "q": "The precedence in ab* ∪ c is…",
-        "options": ["((ab)*) ∪ c", "(a(b*)) ∪ c", "a(b* ∪ c)", "(ab)*c"],
+        "options": [
+          "((ab)*) ∪ c",
+          "(a(b*)) ∪ c",
+          "a(b* ∪ c)",
+          "(ab)*c"
+        ],
         "answer": 1,
         "explain": "Star binds tightest, then concatenation, then union."
       },
       {
         "q": "Reversing the ends-in-01 language gives…",
-        "options": ["Ends in 10", "Begins with 10", "Begins with 01", "Contains 01"],
+        "options": [
+          "Ends in 10",
+          "Begins with 10",
+          "Begins with 01",
+          "Contains 01"
+        ],
         "answer": 1
       }
     ],
@@ -593,7 +738,12 @@
       },
       {
         "q": "In the pumping lemma game, who chooses p and the split xyz?",
-        "options": ["You", "The adversary", "You choose p, adversary splits", "Adversary chooses p, you split"],
+        "options": [
+          "You",
+          "The adversary",
+          "You choose p, adversary splits",
+          "Adversary chooses p, you split"
+        ],
         "answer": 1,
         "explain": "Adversary: p and the split. You: s and i."
       },
@@ -639,12 +789,22 @@
       },
       {
         "q": "You pumped every split of a string successfully. What have you proved?",
-        "options": ["The language is regular", "Nothing", "The language is context-free", "The language is finite"],
+        "options": [
+          "The language is regular",
+          "Nothing",
+          "The language is context-free",
+          "The language is finite"
+        ],
         "answer": 1
       },
       {
         "q": "For L = {0ᵐ1ⁿ : m > n}, which pump works with s = 0ᵖ⁺¹1ᵖ?",
-        "options": ["i = 2", "i = 0 (pumping down)", "i = 1", "None"],
+        "options": [
+          "i = 2",
+          "i = 0 (pumping down)",
+          "i = 1",
+          "None"
+        ],
         "answer": 1,
         "explain": "Pumping up only increases the surplus of 0s; deleting y removes it."
       },
@@ -660,24 +820,44 @@
       },
       {
         "q": "Which condition ensures pumping actually changes the string?",
-        "options": ["xyⁱz ∈ L", "|y| > 0", "|xy| ≤ p", "|s| ≥ p"],
+        "options": [
+          "xyⁱz ∈ L",
+          "|y| > 0",
+          "|xy| ≤ p",
+          "|s| ≥ p"
+        ],
         "answer": 1
       },
       {
         "q": "Which string is a legitimate choice for proving {0ⁿ1ⁿ} non-regular?",
-        "options": ["(01)ᵖ", "0⁵⁰⁰1⁵⁰⁰", "0ᵖ1ᵖ", "1ᵖ0ᵖ"],
+        "options": [
+          "(01)ᵖ",
+          "0⁵⁰⁰1⁵⁰⁰",
+          "0ᵖ1ᵖ",
+          "1ᵖ0ᵖ"
+        ],
         "answer": 2
       }
     ],
     "08-context-free-grammars": [
       {
         "q": "A CFG is which tuple?",
-        "options": ["(Q, Σ, δ, q₀, F)", "(V, Σ, R, S)", "(Q, Σ, Γ, δ, q₀, F)", "(V, R)"],
+        "options": [
+          "(Q, Σ, δ, q₀, F)",
+          "(V, Σ, R, S)",
+          "(Q, Σ, Γ, δ, q₀, F)",
+          "(V, R)"
+        ],
         "answer": 1
       },
       {
         "q": "A → 0A1 | ε generates which language?",
-        "options": ["0*1*", "{0ⁿ1ⁿ : n ≥ 0}", "Equal 0s and 1s in any order", "Palindromes"],
+        "options": [
+          "0*1*",
+          "{0ⁿ1ⁿ : n ≥ 0}",
+          "Equal 0s and 1s in any order",
+          "Palindromes"
+        ],
         "answer": 1
       },
       {
@@ -692,7 +872,12 @@
       },
       {
         "q": "In a derivation, the arrow ⇒ is used for ____ and → for ____.",
-        "options": ["rules; steps", "steps; rules", "both are the same", "terminals; variables"],
+        "options": [
+          "rules; steps",
+          "steps; rules",
+          "both are the same",
+          "terminals; variables"
+        ],
         "answer": 1
       },
       {
@@ -717,7 +902,12 @@
       },
       {
         "q": "In S → (S) | SS | ε, removing which rule makes ()() unreachable?",
-        "options": ["(S)", "SS", "ε", "None"],
+        "options": [
+          "(S)",
+          "SS",
+          "ε",
+          "None"
+        ],
         "answer": 1
       },
       {
@@ -732,23 +922,43 @@
       },
       {
         "q": "What is the relationship between REG and CFL?",
-        "options": ["REG = CFL", "REG ⊂ CFL strictly", "CFL ⊂ REG", "Disjoint"],
+        "options": [
+          "REG = CFL",
+          "REG ⊂ CFL strictly",
+          "CFL ⊂ REG",
+          "Disjoint"
+        ],
         "answer": 1,
         "explain": "{0ⁿ1ⁿ} is the witness: context-free but not regular."
       },
       {
         "q": "In the DFA → CFG conversion, a transition qᵢ × s → qⱼ becomes…",
-        "options": ["Qⱼ → sQᵢ", "Qᵢ → sQⱼ", "Qᵢ → Qⱼs", "s → QᵢQⱼ"],
+        "options": [
+          "Qⱼ → sQᵢ",
+          "Qᵢ → sQⱼ",
+          "Qᵢ → Qⱼs",
+          "s → QᵢQⱼ"
+        ],
         "answer": 1
       },
       {
         "q": "In the DFA → CFG conversion, which states get an ε-rule?",
-        "options": ["The start state", "Accepting states", "Dead states", "All states"],
+        "options": [
+          "The start state",
+          "Accepting states",
+          "Dead states",
+          "All states"
+        ],
         "answer": 1
       },
       {
         "q": "Q0 → 1Q0 | 0Q1, Q1 → 1Q1 | 0Q2, Q2 → 1Q2 | ε generates…",
-        "options": ["At least two 0s", "Exactly two 0s", "Ends in 00", "Even number of 0s"],
+        "options": [
+          "At least two 0s",
+          "Exactly two 0s",
+          "Ends in 00",
+          "Even number of 0s"
+        ],
         "answer": 1
       },
       {
@@ -763,19 +973,34 @@
       },
       {
         "q": "Which grammar generates palindromes over {0, 1}?",
-        "options": ["P → 0P1 | ε", "P → 0P0 | 1P1 | 0 | 1 | ε", "P → PP | 0 | 1", "P → 0P | 1P | ε"],
+        "options": [
+          "P → 0P1 | ε",
+          "P → 0P0 | 1P1 | 0 | 1 | ε",
+          "P → PP | 0 | 1",
+          "P → 0P | 1P | ε"
+        ],
         "answer": 1
       }
     ],
     "09-pushdown-automata": [
       {
         "q": "A PDA is essentially…",
-        "options": ["A DFA with output", "An NFA plus a stack", "A Turing machine", "A CFG"],
+        "options": [
+          "A DFA with output",
+          "An NFA plus a stack",
+          "A Turing machine",
+          "A CFG"
+        ],
         "answer": 1
       },
       {
         "q": "A PDA is which tuple?",
-        "options": ["(Q, Σ, δ, q₀, F)", "(Q, Σ, Γ, δ, q₀, F)", "(V, Σ, R, S)", "(Q, Γ, δ)"],
+        "options": [
+          "(Q, Σ, δ, q₀, F)",
+          "(Q, Σ, Γ, δ, q₀, F)",
+          "(V, Σ, R, S)",
+          "(Q, Γ, δ)"
+        ],
         "answer": 1
       },
       {
@@ -810,12 +1035,22 @@
       },
       {
         "q": "In the {0ⁿ1ⁿ} PDA, what invariant does the stack hold?",
-        "options": ["All symbols read", "Exactly the unmatched 0s (above $)", "The 1s", "Nothing"],
+        "options": [
+          "All symbols read",
+          "Exactly the unmatched 0s (above $)",
+          "The 1s",
+          "Nothing"
+        ],
         "answer": 1
       },
       {
         "q": "Why must q₁ (the start state) of the {0ⁿ1ⁿ} PDA be accepting?",
-        "options": ["Convention", "To accept ε (n = 0)", "To push $", "To pop 1s"],
+        "options": [
+          "Convention",
+          "To accept ε (n = 0)",
+          "To push $",
+          "To pop 1s"
+        ],
         "answer": 1
       },
       {
@@ -860,7 +1095,12 @@
       },
       {
         "q": "What's the weakest machine for {s : s ends in 01}?",
-        "options": ["DFA", "PDA", "Turing machine", "None"],
+        "options": [
+          "DFA",
+          "PDA",
+          "Turing machine",
+          "None"
+        ],
         "answer": 0
       },
       {
@@ -873,32 +1113,1602 @@
         ],
         "answer": 1
       }
+    ],
+    "10-the-pumping-lemma-for-context-free-languages": [
+      {
+        "q": "Into how many parts does the CFL pumping lemma split s?",
+        "options": [
+          "Three: xyz",
+          "Two: uv",
+          "Five: uvxyz",
+          "Four: uvxy"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which parts are pumped?",
+        "options": [
+          "u and z",
+          "x only",
+          "v and y, the same number of times",
+          "v and y, independently"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which condition does the CFL pumping lemma include?",
+        "options": [
+          "|uv| ≤ p",
+          "|vxy| ≤ p",
+          "|x| > 0",
+          "|uz| ≤ p"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does |vy| > 0 mean?",
+        "options": [
+          "Neither v nor y is empty",
+          "v and y are not both empty",
+          "x is not empty",
+          "u is empty"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who chooses the split uvxyz in a non-context-freeness proof?",
+        "options": [
+          "You",
+          "The adversary",
+          "The grammar",
+          "Nobody; it is fixed"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "For s = aᵖbᵖcᵖ, why can't the window vxy contain both as and cs?",
+        "options": [
+          "a and c are not in the alphabet",
+          "x must be empty",
+          "v is always in the middle",
+          "They are more than p positions apart"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why is s = 0²ᵖ a poor choice for {ww}?",
+        "options": [
+          "It is too short",
+          "It can be pumped and stay in the language",
+          "It isn't in the language",
+          "It has no 1s to count"
+        ],
+        "answer": 1,
+        "explain": "Take v = y = 0: the length stays even and the string is still ww."
+      },
+      {
+        "q": "Which rigid string is the standard choice for {ww}?",
+        "options": [
+          "0ᵖ1ᵖ0ᵖ1ᵖ",
+          "0²ᵖ",
+          "0ᵖ1ᵖ",
+          "(01)ᵖ"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What argument underlies the CFL pumping lemma?",
+        "options": [
+          "A variable repeats on a long path of the parse tree",
+          "A DFA state repeats",
+          "The stack overflows",
+          "The tape is infinite"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why can a PDA recognize {wwᴿ} but not {ww}?",
+        "options": [
+          "ww is finite",
+          "A stack replays a string backwards, not forwards",
+          "wwᴿ is regular",
+          "A PDA can't read twice"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A language satisfies the CFL pumping lemma. What follows?",
+        "options": [
+          "It is context-free",
+          "It is regular",
+          "Nothing; it may or may not be context-free",
+          "It is not context-free"
+        ],
+        "answer": 2,
+        "explain": "The lemma only goes one way."
+      }
+    ],
+    "11-turing-machines": [
+      {
+        "q": "What can a TM's head do that a DFA's can't?",
+        "options": [
+          "Write, and move left",
+          "Read symbols",
+          "Change state",
+          "Accept strings"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "When does a TM in this course reject?",
+        "options": [
+          "When it enters a reject state only",
+          "When no rule applies",
+          "When the tape is full",
+          "After n steps"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What do Γ and Σ stand for?",
+        "options": [
+          "Γ is the tape alphabet and Σ the input alphabet",
+          "Γ is the input alphabet and Σ the tape alphabet",
+          "Γ is the states and Σ the rules",
+          "Both are the input alphabet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Is the blank symbol in Σ?",
+        "options": [
+          "Yes, always",
+          "Only for infinite inputs",
+          "It is in neither",
+          "No, it is in Γ only"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the machine for {0ⁿ1ⁿ}, what happens each round?",
+        "options": [
+          "One 0 and one 1 are crossed out",
+          "All the 0s are erased",
+          "The input is copied",
+          "A 0 is pushed on a stack"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the final audit in that machine for?",
+        "options": [
+          "To check that no uncrossed 0 or 1 remains",
+          "To count the steps",
+          "To erase the tape",
+          "To restart the machine"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why is crossing off stronger than popping a stack?",
+        "options": [
+          "Crossed-out cells stay on the tape and can be revisited",
+          "It is faster",
+          "It uses fewer states",
+          "It deletes the input"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does the # in {w#w} do?",
+        "options": [
+          "Marks the middle so the machine needn't find it",
+          "Ends the computation",
+          "Represents a blank",
+          "Makes the language regular"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which claim does the copy language demonstrate?",
+        "options": [
+          "TMs and PDAs are equivalent",
+          "TMs recognize languages no PDA can",
+          "Every language is context-free",
+          "DFAs can copy strings"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Can a TM accept without reading its whole input?",
+        "options": [
+          "Yes",
+          "No",
+          "Only if the input is empty",
+          "Only if it is a decider"
+        ],
+        "answer": 0
+      }
+    ],
+    "12-midterm-review": [
+      {
+        "q": "Which pair of languages is different?",
+        "options": [
+          "{ε} and ∅*",
+          "∅ and {ε}",
+          "L{ε} and L",
+          "L∅ and ∅"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "When does a DFA accept ε?",
+        "options": [
+          "Always",
+          "Never",
+          "Exactly when its start state is accepting",
+          "When it has a trap state"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How do you complement a regular language?",
+        "options": [
+          "Swap accepting states of a DFA",
+          "Swap accepting states of an NFA",
+          "Reverse the edges",
+          "Add an ε-move"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "L1 is regular and L2 is not. What is L1 ∪ L2?",
+        "options": [
+          "It depends",
+          "Always regular",
+          "Never regular",
+          "Always finite"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "L2 is not regular. What about its complement?",
+        "options": [
+          "Always regular",
+          "It depends",
+          "Never regular",
+          "Always finite"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which conversion goes only one way?",
+        "options": [
+          "NFA to DFA",
+          "Regular expression to NFA",
+          "NFA to regular expression",
+          "DFA to CFG"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Are (0*1*)* and (0+1)* the same?",
+        "options": [
+          "No, 10 differs",
+          "No, ε differs",
+          "Yes",
+          "No, 01 differs"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which string shows 0*+1* differs from (0+1)*?",
+        "options": [
+          "00",
+          "ε",
+          "11",
+          "01"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which grammar generates aⁱbʲ with i ≥ j?",
+        "options": [
+          "S → aSb | A, A → aA | ε",
+          "S → aSb | ε",
+          "S → aS | Sb | ε",
+          "S → aSb | A, A → bA | ε"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In a DFA-to-CFG conversion, which variables get an ε rule?",
+        "options": [
+          "The start variable only",
+          "Those for accepting states",
+          "All of them",
+          "None"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is a common pumping-proof error?",
+        "options": [
+          "Choosing the split yourself",
+          "Choosing s yourself",
+          "Choosing i yourself",
+          "Writing s in terms of p"
+        ],
+        "answer": 0
+      }
+    ],
+    "13-the-church-turing-thesis": [
+      {
+        "q": "What does the Church-Turing thesis say?",
+        "options": [
+          "Every function is computable",
+          "Every effectively calculable function is computable by a TM",
+          "Every TM halts",
+          "P equals NP"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why is it a thesis and not a theorem?",
+        "options": [
+          "It was disproved",
+          "It links an informal notion to a formal one",
+          "It applies only to DFAs",
+          "No one has tried to prove it"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did the Entscheidungsproblem ask for?",
+        "options": [
+          "A fast sorting algorithm",
+          "A mechanical procedure to tell whether a logical statement is provable",
+          "A machine that never halts",
+          "A proof that P ≠ NP"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is NOT required of an effective method?",
+        "options": [
+          "Finitely many steps",
+          "A correct answer",
+          "Ingenuity",
+          "Always producing a result"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What are the three outcomes of a TM run?",
+        "options": [
+          "Accept, reject, crash",
+          "Read, write, move",
+          "Start, run, halt",
+          "Accept, reject, loop forever"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "M recognizes L and s is not in L. What can M do on s?",
+        "options": [
+          "Reject or loop forever",
+          "Only reject",
+          "Only loop",
+          "Accept"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "M decides L. What must M do on every input?",
+        "options": [
+          "Accept",
+          "Halt",
+          "Loop",
+          "Erase the tape"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "M_walk loops on 000. Does this make \"contains a 1\" undecidable?",
+        "options": [
+          "Yes",
+          "No, M_stop decides it",
+          "Only for long strings",
+          "It is unknown"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Is every decider also a recognizer?",
+        "options": [
+          "No",
+          "Only for regular languages",
+          "Yes",
+          "Only if it loops"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Effectively calculable and computable: which is formal?",
+        "options": [
+          "Effectively calculable",
+          "Both",
+          "Computable",
+          "Neither"
+        ],
+        "answer": 2
+      }
+    ],
+    "14-decidable-and-recognizable-languages": [
+      {
+        "q": "When is a language Turing-decidable?",
+        "options": [
+          "Every TM for it halts",
+          "It is finite",
+          "Some TM loops on it",
+          "Some decider accepts exactly its strings"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is another name for recognizable?",
+        "options": [
+          "Recursive",
+          "Regular",
+          "Context-sensitive",
+          "Recursively enumerable"
+        ],
+        "answer": 3,
+        "explain": "Recursive is another name for decidable."
+      },
+      {
+        "q": "Which containment order is correct?",
+        "options": [
+          "Regular ⊂ decidable ⊂ context-free ⊂ recognizable",
+          "Regular ⊂ context-free ⊂ decidable ⊂ recognizable",
+          "Context-free ⊂ regular ⊂ recognizable ⊂ decidable",
+          "Decidable ⊂ recognizable ⊂ regular ⊂ context-free"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How is the complement of a decidable language decided?",
+        "options": [
+          "Run the recognizer and flip it",
+          "Reverse the input",
+          "Swap the tape alphabet",
+          "Run the decider and flip its verdict"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why doesn't flipping verdicts work for a recognizer?",
+        "options": [
+          "It always accepts",
+          "It may loop, giving no verdict to flip",
+          "It has no states",
+          "It only reads once"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Where does {aⁿbⁿcⁿ} belong, at its innermost?",
+        "options": [
+          "Context-free",
+          "Regular",
+          "Decidable",
+          "Not recognizable"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Where does {0ⁿ1ⁿ} belong, at its innermost?",
+        "options": [
+          "Regular",
+          "Decidable but not context-free",
+          "Not recognizable",
+          "Context-free"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does undecidable mean?",
+        "options": [
+          "One machine fails to decide it",
+          "It takes a long time",
+          "It is infinite",
+          "No machine at all decides it"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Is every decidable language recognizable?",
+        "options": [
+          "No",
+          "Yes",
+          "Only regular ones",
+          "Only finite ones"
+        ],
+        "answer": 1
+      }
+    ],
+    "15-universal-machines-and-undecidability": [
+      {
+        "q": "When is a system Turing complete?",
+        "options": [
+          "When it always halts",
+          "When it can recognize regular languages",
+          "When it has finite memory",
+          "When it can simulate every Turing machine"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is ⟨M⟩?",
+        "options": [
+          "The language of M",
+          "M's running time",
+          "A string describing machine M",
+          "M's output"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does the universal machine U do on ⟨M, w⟩?",
+        "options": [
+          "Decides whether M halts",
+          "Always accepts",
+          "Simulates M on w with the same outcome",
+          "Rewrites M"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "If M loops on w, what does U do on ⟨M, w⟩?",
+        "options": [
+          "Rejects",
+          "Accepts",
+          "Halts with an error",
+          "Loops"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "In the computer analogy, what is ⟨M⟩?",
+        "options": [
+          "The program",
+          "The computer",
+          "The input",
+          "The output"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is A_TM?",
+        "options": [
+          "Pairs ⟨M, w⟩ where M accepts w",
+          "Pairs ⟨M, w⟩ where M halts on w",
+          "Machines that accept everything",
+          "Machines that never halt"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which is true of A_TM?",
+        "options": [
+          "Decidable",
+          "Not recognizable",
+          "Context-free",
+          "Recognizable but undecidable"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which technique proves A_TM undecidable?",
+        "options": [
+          "The pumping lemma",
+          "Diagonalization",
+          "The subset construction",
+          "Induction on the input"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why doesn't a one-million-step limit decide A_TM?",
+        "options": [
+          "Some machine accepts later than that",
+          "It never halts",
+          "It uses too much tape",
+          "It accepts everything"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the proof, machine D asks H about ⟨D⟩ on ⟨D⟩ and does what?",
+        "options": [
+          "The same as H's answer",
+          "The opposite of H's answer",
+          "Loops always",
+          "Nothing"
+        ],
+        "answer": 1
+      }
+    ],
+    "16-the-halting-problem-and-unrecognizable-languages": [
+      {
+        "q": "What is HALT?",
+        "options": [
+          "Pairs ⟨M, w⟩ where M accepts w",
+          "Machines with a halt state",
+          "Machines that loop",
+          "Pairs ⟨M, w⟩ where M halts on w"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "M_stop rejects 00. Is ⟨M_stop, 00⟩ in HALT and A_TM?",
+        "options": [
+          "In both",
+          "In neither",
+          "In A_TM, not in HALT",
+          "In HALT, not in A_TM"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "M_walk loops on 00. Is ⟨M_walk, 00⟩ in HALT?",
+        "options": [
+          "Yes",
+          "Only in A_TM",
+          "No",
+          "It is undefined"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How is HALT shown undecidable?",
+        "options": [
+          "A decider for A_TM would give one for HALT",
+          "By the pumping lemma",
+          "By counting steps",
+          "A decider for HALT would give a decider for A_TM"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Given a HALT decider, how would you decide A_TM?",
+        "options": [
+          "Always run M on w",
+          "Accept if M halts",
+          "Reject if M halts",
+          "If M doesn't halt on w, reject; otherwise run M on w"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "To show X is undecidable, which way does the reduction go?",
+        "options": [
+          "From a known undecidable language to X",
+          "From X to a known undecidable language",
+          "Either way",
+          "From X to a decidable language"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "When is L decidable, in terms of recognizability?",
+        "options": [
+          "When L is recognizable",
+          "When L's complement is undecidable",
+          "When L is infinite",
+          "When L and its complement are both recognizable"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is true of the complement of A_TM?",
+        "options": [
+          "It is not recognizable",
+          "It is decidable",
+          "It is recognizable but undecidable",
+          "It is regular"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why isn't it recognizable?",
+        "options": [
+          "It is finite",
+          "Otherwise A_TM would be decidable",
+          "U recognizes it",
+          "It is context-free"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How can you decide L given recognizers for L and its complement?",
+        "options": [
+          "Run one to completion, then the other",
+          "Run both in parallel until one accepts",
+          "Flip the first's verdict",
+          "You can't"
+        ],
+        "answer": 1
+      }
+    ],
+    "17-running-time-big-o-and-nondeterministic-time": [
+      {
+        "q": "What does running time f(n) measure?",
+        "options": [
+          "The average steps",
+          "The fewest steps",
+          "The most steps on any input of length n",
+          "Seconds on a fast computer"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "For which machines is running time defined?",
+        "options": [
+          "All Turing machines",
+          "Those that loop",
+          "Those that halt on every input",
+          "Only DFAs"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "When is f(n) = O(g(n))?",
+        "options": [
+          "When f(n) = g(n) for all n",
+          "When f(n) ≤ c·g(n) for all n ≥ n₀, for some c and n₀",
+          "When f(n) ≥ g(n) for all n",
+          "When g(n) ≤ f(n) once"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is 3n² + 7n in Big-O?",
+        "options": [
+          "O(n)",
+          "O(3n)",
+          "O(log n)",
+          "O(n²)"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Is n² = O(n³)?",
+        "options": [
+          "No",
+          "Only for small n",
+          "Only if c = 1",
+          "Yes"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What is P?",
+        "options": [
+          "Languages decided in exponential time",
+          "Languages decided in polynomial time by a deterministic TM",
+          "Languages decided by NFAs",
+          "Problems with no solution"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is EXP?",
+        "options": [
+          "Languages decided in time nᵏ",
+          "Undecidable languages",
+          "Languages checked in polynomial time",
+          "Languages decided in time 2^(nᵏ)"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "When does an NTM accept?",
+        "options": [
+          "When every branch accepts",
+          "When most branches accept",
+          "When at least one branch accepts",
+          "When the first branch accepts"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How is NP defined with NTMs?",
+        "options": [
+          "Not decidable in polynomial time",
+          "Decided by an NTM in polynomial time",
+          "Decided by an NTM in exponential time",
+          "Decided by a DFA"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How does an NTM solve SUBSET-SUM?",
+        "options": [
+          "Try every subset one at a time",
+          "Guess which numbers to take, then check the sum",
+          "Sort the list",
+          "It can't"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A list has 100 numbers. How many subsets does brute force try?",
+        "options": [
+          "100²",
+          "2^100",
+          "100!",
+          "200"
+        ],
+        "answer": 1
+      }
+    ],
+    "18-verifiers-and-the-p-versus-np-question": [
+      {
+        "q": "What is a certificate?",
+        "options": [
+          "A string that convinces a verifier w is in L",
+          "A proof that w is not in L",
+          "The machine's description",
+          "The running time"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "When w is not in L, what does a verifier do?",
+        "options": [
+          "Accepts some certificate",
+          "Rejects every certificate",
+          "Loops forever",
+          "Accepts the empty certificate only"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What is NP in terms of verifiers?",
+        "options": [
+          "Languages with polynomial-time verifiers",
+          "Languages with no verifiers",
+          "Languages with exponential verifiers",
+          "Languages not in P"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a good certificate for 3COLOR?",
+        "options": [
+          "A color for each vertex",
+          "The number of edges",
+          "The graph itself",
+          "A list of cycles"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a good certificate for SUBSET-SUM?",
+        "options": [
+          "The numbers that add up to t",
+          "The sum of all numbers",
+          "The length of the list",
+          "The largest number"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why is P ⊆ NP?",
+        "options": [
+          "A polynomial decider is a verifier that ignores its certificate",
+          "Every NP problem is easy",
+          "P is undecidable",
+          "NTMs are slower"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Is P = NP?",
+        "options": [
+          "Yes, proved",
+          "No, proved",
+          "It is an open question",
+          "Only for small inputs"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How do you turn a verifier into an NTM?",
+        "options": [
+          "Guess a certificate, then run the verifier",
+          "Reverse the verifier",
+          "Try all inputs",
+          "Remove the certificate"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A claimed certificate fails. What does that show about w?",
+        "options": [
+          "w is not in L",
+          "w is in L",
+          "The verifier is broken",
+          "Nothing certain; another might work"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What would P = NP mean?",
+        "options": [
+          "Nothing could be solved quickly",
+          "All problems are undecidable",
+          "Verifiers don't exist",
+          "Anything quickly checked could be quickly solved"
+        ],
+        "answer": 3
+      }
+    ],
+    "19-np-completeness-and-polynomial-time-reductions": [
+      {
+        "q": "Which of these is in FACTOR = {⟨n, b⟩ : n has a factor f, 1 < f < b}?",
+        "options": [
+          "⟨91, 7⟩",
+          "⟨97, 50⟩",
+          "⟨13, 13⟩",
+          "⟨91, 10⟩"
+        ],
+        "answer": 3,
+        "explain": "7 divides 91 and 1 < 7 < 10."
+      },
+      {
+        "q": "Why isn't trial division polynomial for FACTOR?",
+        "options": [
+          "Division is exponential",
+          "n is always prime",
+          "It doesn't halt",
+          "The input length is the number of digits, not n"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does A ≤p B mean?",
+        "options": [
+          "B is no harder than A",
+          "A and B are equal",
+          "A is in P",
+          "A is no harder than B, up to polynomial work"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "To reduce 3COLOR to 4COLOR, what is added to G?",
+        "options": [
+          "One vertex joined to every other",
+          "A fourth color on each edge",
+          "A copy of G",
+          "Four isolated vertices"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which graph shows that returning 4COLORsolve(G) unchanged fails?",
+        "options": [
+          "K₄, four vertices all joined",
+          "A triangle",
+          "A single edge",
+          "A path of four vertices"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "2COLOR ≤p 3COLOR and 2COLOR is in P. What about 3COLOR?",
+        "options": [
+          "It is in P",
+          "It is not in P",
+          "It is undecidable",
+          "Nothing follows"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "When is B NP-complete?",
+        "options": [
+          "B reduces to every language in NP",
+          "B is not in P",
+          "B is in EXP",
+          "B is in NP and every language in NP reduces to B"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which formula is in CNF?",
+        "options": [
+          "(x₁ ∨ ¬x₂) ∧ (x₃)",
+          "(x₁ ∧ x₂) ∨ x₃",
+          "¬(x₁ ∨ x₂)",
+          "(x₁ ∧ ¬x₁) ∨ (x₂ ∧ x₃)"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does the Cook-Levin theorem say?",
+        "options": [
+          "SAT is NP-complete",
+          "SAT is in P",
+          "P ≠ NP",
+          "FACTOR is NP-complete"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "X is in NP. To show X is NP-complete, what do you need?",
+        "options": [
+          "X ≤p SAT",
+          "X ≤p X",
+          "SAT in P",
+          "SAT ≤p X"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "How is (a ∨ b ∨ c ∨ d) split for 3SAT?",
+        "options": [
+          "(a ∨ b ∨ z) ∧ (z ∨ c ∨ d)",
+          "(a ∨ b) ∧ (c ∨ d)",
+          "(a ∨ b ∨ c) ∧ (b ∨ c ∨ d)",
+          "(a ∨ b ∨ z) ∧ (¬z ∨ c ∨ d)"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "A polynomial algorithm is found for an NP-complete problem. What follows?",
+        "options": [
+          "P ≠ NP",
+          "P = NP",
+          "Only that problem is in P",
+          "Nothing"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A \"reduction\" from SAT tries every assignment, then calls Xsolve. What is wrong?",
+        "options": [
+          "It takes exponential time",
+          "It gives wrong answers",
+          "It calls Xsolve",
+          "SAT has no assignments"
+        ],
+        "answer": 0
+      }
+    ],
+    "20-np-hard-problems-and-clique": [
+      {
+        "q": "When is B NP-hard?",
+        "options": [
+          "B is in NP",
+          "Every language in NP reduces to B",
+          "B is not in P",
+          "B reduces to SAT"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Must an NP-hard language be in NP?",
+        "options": [
+          "Yes",
+          "Only if P = NP",
+          "No",
+          "Only if it is a graph problem"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "NP-complete is the overlap of which two classes?",
+        "options": [
+          "NP and NP-hard",
+          "P and NP",
+          "P and EXP",
+          "NP-hard and undecidable"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a k-clique?",
+        "options": [
+          "k vertices, no two joined",
+          "A cycle of length k",
+          "A path of k edges",
+          "k vertices, every two joined"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does a verifier for CLIQUE check?",
+        "options": [
+          "The graph has k edges",
+          "Every vertex has degree k",
+          "The certificate is k different vertices, all pairs joined",
+          "The graph is connected"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In 3SAT ≤p CLIQUE, what is k?",
+        "options": [
+          "The number of variables",
+          "Three",
+          "The number of clauses",
+          "The number of literals"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "A 3CNF formula has m clauses. How many vertices does G have?",
+        "options": [
+          "m",
+          "m²",
+          "3m",
+          "m³"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "When are two vertices joined in the construction?",
+        "options": [
+          "They are in the same clause",
+          "They are in different clauses and not contradictory",
+          "They contradict each other",
+          "Always"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Why are there no edges inside a clause?",
+        "options": [
+          "So a clique uses at most one vertex per clause",
+          "To save time",
+          "Because literals repeat",
+          "So G is a tree"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does CLIQUE ∈ NP plus 3SAT ≤p CLIQUE show?",
+        "options": [
+          "CLIQUE is in P",
+          "3SAT is in P",
+          "CLIQUE is NP-complete",
+          "CLIQUE is undecidable"
+        ],
+        "answer": 2
+      }
+    ],
+    "21-np-hard-problems-beyond-np-and-probabilistic-computation": [
+      {
+        "q": "What does SAT ≤p A_TM show about A_TM?",
+        "options": [
+          "It is NP-complete",
+          "It is in NP",
+          "It is decidable",
+          "It is NP-hard"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Why isn't A_TM NP-complete?",
+        "options": [
+          "It is in P",
+          "It is undecidable, so not in NP",
+          "Nothing reduces to it",
+          "It is finite"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "The machine in that reduction tries 2ⁿ assignments. Why is the reduction still polynomial?",
+        "options": [
+          "It only writes down the machine; it doesn't run it",
+          "2ⁿ is polynomial",
+          "n is always small",
+          "It skips most assignments"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Why isn't TSP (find a shortest tour) in NP?",
+        "options": [
+          "It isn't a yes/no question",
+          "It is undecidable",
+          "It is in P",
+          "It has no tours"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the decision version of TSP?",
+        "options": [
+          "Find the shortest tour",
+          "Count all tours",
+          "SUBSET-SUM",
+          "TOUR: is there a tour of length at most b?"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Items (weight, value): A(6, 30), B(5, 21), C(5, 20), D(2, 5). W = 10. What is the best value?",
+        "options": [
+          "35",
+          "30",
+          "41",
+          "51"
+        ],
+        "answer": 2,
+        "explain": "{B, C} weighs 10 and is worth 41."
+      },
+      {
+        "q": "On which problem was KNAPSACK's hardness based in the course?",
+        "options": [
+          "SUBSET-SUM ≤p KNAPSACK",
+          "KNAPSACK ≤p SAT",
+          "CLIQUE ≤p 2COLOR",
+          "PRIMES ≤p KNAPSACK"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A branch of a probabilistic TM uses k coin flips. What is its probability?",
+        "options": [
+          "2⁻ᵏ",
+          "1/k",
+          "k/2",
+          "1 − 2⁻ᵏ"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What error does BPP allow?",
+        "options": [
+          "At most 1/3 on every input",
+          "At most 1/2 on average",
+          "None",
+          "Any error below 1"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How can BPP error be reduced?",
+        "options": [
+          "Repeat and take the majority answer",
+          "Use a longer input",
+          "Flip fewer coins",
+          "It can't be"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Polynomial identity testing finds p(r) ≠ q(r). What is certain?",
+        "options": [
+          "The polynomials differ",
+          "They are the same",
+          "Nothing",
+          "They have the same degree"
+        ],
+        "answer": 0
+      }
+    ],
+    "22-primality-testing-and-quantum-computation": [
+      {
+        "q": "Why is trial division hopeless for a 300-digit number?",
+        "options": [
+          "It needs about 300 divisions",
+          "Large numbers can't be divided",
+          "It gives wrong answers",
+          "It needs about 10^150 divisions"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does Fermat's little theorem say for prime p and 1 ≤ a < p?",
+        "options": [
+          "a^p mod p = 0",
+          "a^(p−1) mod p = a",
+          "a^(p−1) mod p = 1",
+          "a mod p = 1"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "In the Fermat test, which answer is always right?",
+        "options": [
+          "Composite",
+          "Prime",
+          "Both",
+          "Neither"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What breaks the Fermat test?",
+        "options": [
+          "Even numbers",
+          "Large primes",
+          "Carmichael numbers",
+          "Powers of two"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "At most what fraction of bases pass Miller-Rabin for an odd composite?",
+        "options": [
+          "1/2",
+          "1/3",
+          "1/4",
+          "3/4"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What did AKS show in 2002?",
+        "options": [
+          "PRIMES is NP-complete",
+          "FACTOR is in P",
+          "PRIMES is in P",
+          "BPP = P"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What do most researchers believe about BPP and P?",
+        "options": [
+          "BPP = P",
+          "BPP ≠ P",
+          "BPP = NP",
+          "BPP = EXP"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What happens when a qubit is measured?",
+        "options": [
+          "It gives both values",
+          "It gives all 2ⁿ answers",
+          "Nothing",
+          "It gives 0 or 1"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Which chain is known?",
+        "options": [
+          "P ⊆ BPP ⊆ BQP ⊆ EXP",
+          "BQP ⊆ P ⊆ BPP ⊆ EXP",
+          "EXP ⊆ BQP ⊆ P",
+          "NP ⊆ P ⊆ BQP"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does Shor's algorithm do?",
+        "options": [
+          "Searches a list in √n steps",
+          "Factors integers in polynomial time on a quantum computer",
+          "Solves SAT in polynomial time",
+          "Tests primes classically"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "About how many steps does Grover's algorithm take to search 10¹² items?",
+        "options": [
+          "10¹²",
+          "10⁶",
+          "12",
+          "10³"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Is it known that BQP contains every NP-complete problem?",
+        "options": [
+          "Yes",
+          "Only SAT",
+          "Only CLIQUE",
+          "No"
+        ],
+        "answer": 3
+      }
+    ],
+    "23-final-examination-review": [
+      {
+        "q": "A DFA accepts strings where every 1 is immediately followed by two 0s. Which is rejected?",
+        "options": [
+          "0100",
+          "100100",
+          "ε",
+          "1001"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Are (a+b)*a(a+b)* and b*a(a+b)* the same language?",
+        "options": [
+          "No, bab differs",
+          "No, ε differs",
+          "Yes, both mean \"contains an a\"",
+          "No, aab differs"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Is the union of two non-regular languages always non-regular?",
+        "options": [
+          "Yes",
+          "Only if both are finite",
+          "No",
+          "Only if both are context-free"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What language does S → aSb | bSa | SS | ε generate?",
+        "options": [
+          "as before bs",
+          "Palindromes",
+          "Equally many as and bs",
+          "All strings"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which is NOT context-free?",
+        "options": [
+          "{aⁱbʲcʲdⁱ}",
+          "{aⁿbⁿ}",
+          "Balanced brackets",
+          "{aⁱbʲcⁱdʲ}"
+        ],
+        "answer": 3,
+        "explain": "Crossing matches defeat a stack; nested ones don't."
+      },
+      {
+        "q": "Is {⟨M⟩ : M accepts ε} decidable?",
+        "options": [
+          "Yes, run M on ε",
+          "Yes, count its states",
+          "It isn't recognizable",
+          "No, by reduction from A_TM"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Is {⟨M⟩ : M has at most 5 states} decidable?",
+        "options": [
+          "No, by reduction from A_TM",
+          "Only if M halts",
+          "Yes, count the states",
+          "It isn't recognizable"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Is {⟨B⟩ : B is a DFA accepting no string} decidable?",
+        "options": [
+          "No",
+          "Only for small DFAs",
+          "It isn't recognizable",
+          "Yes, check whether an accepting state is reachable"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "M recognizes L and w is not in L. Must M reject w?",
+        "options": [
+          "Yes",
+          "Only if w is long",
+          "Only if L is infinite",
+          "No, it may loop"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "n doubles. How does a 2ⁿ running time change?",
+        "options": [
+          "It doubles",
+          "It is squared",
+          "It grows 8 times",
+          "It grows by 2"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How do you reduce CLIQUE to INDSET?",
+        "options": [
+          "Use the same graph with k + 1",
+          "Remove k vertices",
+          "Use the complement graph with the same k",
+          "Add a vertex joined to all"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Error is at most 1/3 per run and only on yes. How many runs bring it below 1/100?",
+        "options": [
+          "3",
+          "33",
+          "100",
+          "5"
+        ],
+        "answer": 3,
+        "explain": "3⁵ = 243 > 100."
+      },
+      {
+        "q": "A construction writes one clause for each subset of n vertices. Is it polynomial?",
+        "options": [
+          "Yes",
+          "Only if n is even",
+          "Yes, n² clauses",
+          "No, there are 2ⁿ subsets"
+        ],
+        "answer": 3
+      }
     ]
   },
   "final": [
     {
       "q": "What is |{{1, 2}}|?",
-      "options": ["0", "1", "2", "3"],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
       "answer": 1
     },
     {
       "q": "For Σ = {0, 1}, how many strings are in Σ³?",
-      "options": ["3", "6", "8", "9"],
+      "options": [
+        "3",
+        "6",
+        "8",
+        "9"
+      ],
       "answer": 2
     },
     {
       "q": "ε0εε1 equals…",
-      "options": ["ε01", "01", "0ε1", "Undefined"],
+      "options": [
+        "ε01",
+        "01",
+        "0ε1",
+        "Undefined"
+      ],
       "answer": 1
     },
     {
       "q": "The DFA's transition function being a function is what makes it…",
-      "options": ["Finite", "Deterministic", "Regular", "Minimal"],
+      "options": [
+        "Finite",
+        "Deterministic",
+        "Regular",
+        "Minimal"
+      ],
       "answer": 1
     },
     {
       "q": "A DFA's entire memory is…",
-      "options": ["A stack", "Which state it's currently in", "The whole input", "A tape"],
+      "options": [
+        "A stack",
+        "Which state it's currently in",
+        "The whole input",
+        "A tape"
+      ],
       "answer": 1
     },
     {
@@ -913,22 +2723,42 @@
     },
     {
       "q": "Is the empty string accepted by the divisible-by-4 DFA?",
-      "options": ["Yes — 0 is divisible by 4", "No — ε isn't a binary integer", "Depends", "Only with a dead state"],
+      "options": [
+        "Yes — 0 is divisible by 4",
+        "No — ε isn't a binary integer",
+        "Depends",
+        "Only with a dead state"
+      ],
       "answer": 1
     },
     {
       "q": "The KMP string-matching algorithm builds what kind of machine?",
-      "options": ["An NFA", "A DFA like the contains-11010 machine", "A PDA", "A Turing machine"],
+      "options": [
+        "An NFA",
+        "A DFA like the contains-11010 machine",
+        "A PDA",
+        "A Turing machine"
+      ],
       "answer": 1
     },
     {
       "q": "Which is NOT a freedom an NFA has over a DFA?",
-      "options": ["Several arrows per symbol", "No arrow for a symbol", "ε-moves", "A stack"],
+      "options": [
+        "Several arrows per symbol",
+        "No arrow for a symbol",
+        "ε-moves",
+        "A stack"
+      ],
       "answer": 3
     },
     {
       "q": "In the ING/ER NFA, the live set before reading anything is…",
-      "options": ["{s}", "{s, a₁, b₁}", "{a₁, b₁}", "∅"],
+      "options": [
+        "{s}",
+        "{s, a₁, b₁}",
+        "{a₁, b₁}",
+        "∅"
+      ],
       "answer": 1
     },
     {
@@ -953,7 +2783,12 @@
     },
     {
       "q": "The subset DFA for \"second-to-last symbol is 1\" has how many reachable states?",
-      "options": ["3", "4", "8", "2"],
+      "options": [
+        "3",
+        "4",
+        "8",
+        "2"
+      ],
       "answer": 1
     },
     {
@@ -968,7 +2803,12 @@
     },
     {
       "q": "Is ℕ closed under subtraction?",
-      "options": ["Yes", "No — e.g. 1 − 2 ∉ ℕ", "Only for even numbers", "Undefined"],
+      "options": [
+        "Yes",
+        "No — e.g. 1 − 2 ∉ ℕ",
+        "Only for even numbers",
+        "Undefined"
+      ],
       "answer": 1
     },
     {
@@ -993,12 +2833,22 @@
     },
     {
       "q": "R⁺ means…",
-      "options": ["R*", "RR* — one or more", "R ∪ ε", "R twice"],
+      "options": [
+        "R*",
+        "RR* — one or more",
+        "R ∪ ε",
+        "R twice"
+      ],
       "answer": 1
     },
     {
       "q": "Which RE describes even-length strings over {0, 1}?",
-      "options": ["Σ*Σ", "(ΣΣ)*", "Σ*01", "0*1*"],
+      "options": [
+        "Σ*Σ",
+        "(ΣΣ)*",
+        "Σ*01",
+        "0*1*"
+      ],
       "answer": 1
     },
     {
@@ -1023,22 +2873,42 @@
     },
     {
       "q": "The pumping lemma can show a language is…",
-      "options": ["Regular", "Not regular", "Context-free", "Both regular and not regular"],
+      "options": [
+        "Regular",
+        "Not regular",
+        "Context-free",
+        "Both regular and not regular"
+      ],
       "answer": 1
     },
     {
       "q": "In the pumping lemma, which objects do YOU choose?",
-      "options": ["p and the split", "s and i", "p and s", "The split and i"],
+      "options": [
+        "p and the split",
+        "s and i",
+        "p and s",
+        "The split and i"
+      ],
       "answer": 1
     },
     {
       "q": "Pumping s = 0ᵖ1ᵖ with y = 0ᵏ and i = 2 gives…",
-      "options": ["0ᵖ1ᵖ", "0ᵖ⁺ᵏ1ᵖ", "0ᵖ1ᵖ⁺ᵏ", "0ᵖ⁻ᵏ1ᵖ"],
+      "options": [
+        "0ᵖ1ᵖ",
+        "0ᵖ⁺ᵏ1ᵖ",
+        "0ᵖ1ᵖ⁺ᵏ",
+        "0ᵖ⁻ᵏ1ᵖ"
+      ],
       "answer": 1
     },
     {
       "q": "For the copy language {ww}, which string is used?",
-      "options": ["0ᵖ0ᵖ", "0ᵖ1 0ᵖ1", "(01)ᵖ", "1ᵖ0ᵖ"],
+      "options": [
+        "0ᵖ0ᵖ",
+        "0ᵖ1 0ᵖ1",
+        "(01)ᵖ",
+        "1ᵖ0ᵖ"
+      ],
       "answer": 1
     },
     {
@@ -1063,7 +2933,12 @@
     },
     {
       "q": "A grammar for \"ends in 01\" directly is…",
-      "options": ["S → 0S | 1S | 01", "S → 01S | ε", "S → S01", "S → 0S1"],
+      "options": [
+        "S → 0S | 1S | 01",
+        "S → 01S | ε",
+        "S → S01",
+        "S → 0S1"
+      ],
       "answer": 0
     },
     {
@@ -1098,7 +2973,12 @@
     },
     {
       "q": "Start from an empty stack: push $, push 0, push 0, pop, push 1, pop, pop. What remains?",
-      "options": ["Empty", "$", "$0", "$01"],
+      "options": [
+        "Empty",
+        "$",
+        "$0",
+        "$01"
+      ],
       "answer": 1
     },
     {
@@ -1113,7 +2993,12 @@
     },
     {
       "q": "In the balanced-parentheses PDA, the stack height over time equals…",
-      "options": ["The string length", "The nesting depth", "The number of ) read", "Always 1"],
+      "options": [
+        "The string length",
+        "The nesting depth",
+        "The number of ) read",
+        "Always 1"
+      ],
       "answer": 1
     },
     {
@@ -1148,7 +3033,12 @@
     },
     {
       "q": "{wwᴿ : w ∈ {0,1}*} — weakest machine?",
-      "options": ["DFA", "NFA", "PDA", "None"],
+      "options": [
+        "DFA",
+        "NFA",
+        "PDA",
+        "None"
+      ],
       "answer": 2
     }
   ]

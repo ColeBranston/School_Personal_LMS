@@ -419,6 +419,108 @@
         "explain": "Chasm trap: the pathway doesn't exist for some occurrences. Fix by adding Branch –Offers– Property directly."
       }
     ],
+    "04-enhanced-entity-relationship-modeling": [
+      {
+        "q": "A Manager has staffNo, name, position, salary from Staff plus mgrStartDate and bonus. This is…",
+        "options": [
+          "Attribute inheritance",
+          "Composition",
+          "A derived attribute",
+          "Normalization"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which relationship could a single Staff entity NOT express well, motivating a Manager subclass?",
+        "options": [
+          "Branch Has Staff",
+          "Manager Manages Branch — a relationship only managers take part in",
+          "Staff Oversees Property",
+          "Client Holds Lease"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "{Mandatory, And} means every superclass member is in…",
+        "options": [
+          "Exactly one subclass",
+          "Zero or one subclass",
+          "One or more subclasses",
+          "Zero or more subclasses"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "{Optional, And} means every superclass member is in…",
+        "options": [
+          "Exactly one subclass",
+          "Zero or one subclass",
+          "One or more subclasses",
+          "Zero or more subclasses"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Person → Staff → Supervisor/Manager is an example of…",
+        "options": [
+          "A shared subclass",
+          "A specialization hierarchy (a subclass with its own subclasses)",
+          "Composition",
+          "A ternary relationship"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "A shared subclass is one that…",
+        "options": [
+          "Has more than one superclass and inherits from all of them",
+          "Has no attributes",
+          "Belongs to one superclass only",
+          "Is always optional"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In the DreamHome EER branch view, the separate POwns and BOwns relationships became…",
+        "options": [
+          "Two weak entities",
+          "A single Owns relationship to a new Owner superclass",
+          "A composition",
+          "A ternary relationship"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Branch Has Staff and Branch Offers PropertyForRent are drawn as aggregations. Which is the whole?",
+        "options": [
+          "Staff",
+          "PropertyForRent",
+          "Branch",
+          "Oversees"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "With aggregation, can the part be shared by many wholes?",
+        "options": [
+          "Yes",
+          "No",
+          "Only with composition",
+          "Only if it's a weak entity"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where does the (E)ER diagram sit in database design?",
+        "options": [
+          "It is the physical model",
+          "It is the conceptual data model, before the logical (relational) model",
+          "It comes after normalization",
+          "It replaces the logical model"
+        ],
+        "answer": 1
+      }
+    ],
     "04-enhanced-er-modeling": [
       {
         "q": "Why was the EER model introduced?",
@@ -559,108 +661,6 @@
           "Composition",
           "Generalization",
           "A fan trap"
-        ],
-        "answer": 1
-      }
-    ],
-    "04-enhanced-entity-relationship-modeling": [
-      {
-        "q": "A Manager has staffNo, name, position, salary from Staff plus mgrStartDate and bonus. This is…",
-        "options": [
-          "Attribute inheritance",
-          "Composition",
-          "A derived attribute",
-          "Normalization"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Which relationship could a single Staff entity NOT express well, motivating a Manager subclass?",
-        "options": [
-          "Branch Has Staff",
-          "Manager Manages Branch — a relationship only managers take part in",
-          "Staff Oversees Property",
-          "Client Holds Lease"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "{Mandatory, And} means every superclass member is in…",
-        "options": [
-          "Exactly one subclass",
-          "Zero or one subclass",
-          "One or more subclasses",
-          "Zero or more subclasses"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "{Optional, And} means every superclass member is in…",
-        "options": [
-          "Exactly one subclass",
-          "Zero or one subclass",
-          "One or more subclasses",
-          "Zero or more subclasses"
-        ],
-        "answer": 3
-      },
-      {
-        "q": "Person → Staff → Supervisor/Manager is an example of…",
-        "options": [
-          "A shared subclass",
-          "A specialization hierarchy (a subclass with its own subclasses)",
-          "Composition",
-          "A ternary relationship"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "A shared subclass is one that…",
-        "options": [
-          "Has more than one superclass and inherits from all of them",
-          "Has no attributes",
-          "Belongs to one superclass only",
-          "Is always optional"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "In the DreamHome EER branch view, the separate POwns and BOwns relationships became…",
-        "options": [
-          "Two weak entities",
-          "A single Owns relationship to a new Owner superclass",
-          "A composition",
-          "A ternary relationship"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Branch Has Staff and Branch Offers PropertyForRent are drawn as aggregations. Which is the whole?",
-        "options": [
-          "Staff",
-          "PropertyForRent",
-          "Branch",
-          "Oversees"
-        ],
-        "answer": 2
-      },
-      {
-        "q": "With aggregation, can the part be shared by many wholes?",
-        "options": [
-          "Yes",
-          "No",
-          "Only with composition",
-          "Only if it's a weak entity"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "Where does the (E)ER diagram sit in database design?",
-        "options": [
-          "It is the physical model",
-          "It is the conceptual data model, before the logical (relational) model",
-          "It comes after normalization",
-          "It replaces the logical model"
         ],
         "answer": 1
       }
@@ -1109,6 +1109,921 @@
           "Only in UNF"
         ],
         "answer": 1
+      }
+    ],
+    "07-sql-data-definition-and-constraints": [
+      {
+        "q": "Which two parts make up SQL?",
+        "options": [
+          "A compiler for queries and a scheduler for transactions",
+          "A DDL for structure and access, and a DML for retrieving and updating data",
+          "A procedural language and a report writer",
+          "A DML for structure and a DDL for queries"
+        ],
+        "answer": 1,
+        "explain": "DDL defines structure and controls access; DML retrieves and updates data."
+      },
+      {
+        "q": "Why is SQL called non-procedural?",
+        "options": [
+          "It cannot contain conditions",
+          "You say what data you want, not how to get it",
+          "It runs without a DBMS",
+          "Its statements must run in a fixed order"
+        ],
+        "answer": 1,
+        "explain": "The DBMS decides how to fetch the data. Relational algebra, by contrast, is procedural."
+      },
+      {
+        "q": "Which statement about case in SQL is correct?",
+        "options": [
+          "Everything is case-sensitive",
+          "Nothing is case-sensitive",
+          "Only reserved words are case-sensitive",
+          "Literal character data is case-sensitive; most of the rest is not"
+        ],
+        "answer": 3,
+        "explain": "SELECT and select are the same, but 'Ana' and 'ANA' are different values."
+      },
+      {
+        "q": "What can a column declared DECIMAL(7,2) hold?",
+        "options": [
+          "7 digits before the point and 2 after",
+          "7 digits in total, 2 of them after the point",
+          "9 digits in total",
+          "Up to 7 characters"
+        ],
+        "answer": 1,
+        "explain": "Precision 7 is the total digits; scale 2 is how many follow the point."
+      },
+      {
+        "q": "A foreign key is declared ON DELETE SET NULL. What happens when the parent row is deleted?",
+        "options": [
+          "The parent is deleted and matching child FK values become NULL",
+          "The delete is rejected",
+          "The matching child rows are deleted",
+          "The child FK values take their default"
+        ],
+        "answer": 0,
+        "explain": "This also requires the FK column to allow NULL."
+      },
+      {
+        "q": "Which referential action is used if you don't specify one?",
+        "options": [
+          "CASCADE",
+          "NO ACTION",
+          "SET NULL",
+          "SET DEFAULT"
+        ],
+        "answer": 1,
+        "explain": "NO ACTION rejects deleting a parent row that still has matching children."
+      },
+      {
+        "q": "When is SET DEFAULT a valid referential action?",
+        "options": [
+          "Only if the parent table is empty",
+          "Only if the foreign key is also the primary key",
+          "Only if the foreign key columns have a DEFAULT",
+          "Always"
+        ],
+        "answer": 2,
+        "explain": "Each FK column is set to its default, so one must exist."
+      },
+      {
+        "q": "What does DROP DOMAIN ... CASCADE do to columns that use the domain?",
+        "options": [
+          "They are deleted from their tables",
+          "Their values are set to NULL",
+          "Nothing; the drop is refused",
+          "They fall back to the domain's underlying data type"
+        ],
+        "answer": 3,
+        "explain": "The domain's default and constraint also become column defaults and constraints."
+      },
+      {
+        "q": "DROP SCHEMA is run without RESTRICT or CASCADE on a schema containing tables. What happens?",
+        "options": [
+          "It drops every table",
+          "It drops only empty tables",
+          "It moves the tables to another schema",
+          "It fails, because RESTRICT is the default"
+        ],
+        "answer": 3,
+        "explain": "With RESTRICT the schema must be empty."
+      },
+      {
+        "q": "What is the difference between DROP TABLE and DELETE FROM?",
+        "options": [
+          "DELETE removes the table; DROP TABLE removes rows",
+          "They are synonyms",
+          "DROP TABLE removes the table itself; DELETE removes rows and keeps the structure",
+          "DROP TABLE only works on empty tables"
+        ],
+        "answer": 2,
+        "explain": "After a DELETE with no WHERE the empty table still exists."
+      },
+      {
+        "q": "Which statement adds a column to an existing table?",
+        "options": [
+          "UPDATE TABLE Client ADD prefNoRooms SMALLINT",
+          "INSERT INTO Client COLUMN prefNoRooms SMALLINT",
+          "ALTER TABLE Client ADD prefNoRooms SMALLINT",
+          "CREATE COLUMN prefNoRooms ON Client SMALLINT"
+        ],
+        "answer": 2,
+        "explain": "ALTER TABLE changes the structure of an existing table."
+      },
+      {
+        "q": "What may a CHECK clause on a single column reference?",
+        "options": [
+          "Only the column being defined",
+          "Any column of any table",
+          "Only primary key columns",
+          "Only foreign keys"
+        ],
+        "answer": 0,
+        "explain": "Use a table-level CHECK to involve several columns."
+      }
+    ],
+    "08-sql-queries": [
+      {
+        "q": "Which SELECT clauses are mandatory?",
+        "options": [
+          "SELECT, FROM and WHERE",
+          "SELECT only",
+          "SELECT, FROM and ORDER BY",
+          "SELECT and FROM"
+        ],
+        "answer": 3,
+        "explain": "All the other clauses are optional, but their order cannot change."
+      },
+      {
+        "q": "Which is the correct clause order?",
+        "options": [
+          "FROM, GROUP BY, WHERE, HAVING, ORDER BY",
+          "WHERE, FROM, GROUP BY, ORDER BY, HAVING",
+          "FROM, WHERE, GROUP BY, HAVING, ORDER BY",
+          "FROM, WHERE, HAVING, GROUP BY, ORDER BY"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How do you find rows where comment has no value?",
+        "options": [
+          "WHERE comment = NULL",
+          "WHERE comment IS NULL",
+          "WHERE comment = ''",
+          "WHERE NOT comment"
+        ],
+        "answer": 1,
+        "explain": "Null must be tested explicitly; = NULL never evaluates to true."
+      },
+      {
+        "q": "WHERE salary BETWEEN 20000 AND 30000 is equivalent to which condition?",
+        "options": [
+          "salary > 20000 AND salary < 30000",
+          "salary >= 20000 AND salary < 30000",
+          "salary > 20000 OR salary < 30000",
+          "salary >= 20000 AND salary <= 30000"
+        ],
+        "answer": 3,
+        "explain": "BETWEEN includes both endpoints."
+      },
+      {
+        "q": "Which pattern matches any string whose second character is 'a'?",
+        "options": [
+          "LIKE '%a%'",
+          "LIKE 'a_%'",
+          "LIKE '_a%'",
+          "LIKE '%a_'"
+        ],
+        "answer": 2,
+        "explain": "_ matches exactly one character; % matches zero or more."
+      },
+      {
+        "q": "A column has the values 5, NULL, 5, 10. What do COUNT(*), COUNT(col) and COUNT(DISTINCT col) return?",
+        "options": [
+          "4, 4, 2",
+          "4, 3, 2",
+          "3, 3, 2",
+          "4, 3, 3"
+        ],
+        "answer": 1,
+        "explain": "COUNT(*) counts every row; the others drop nulls first, and DISTINCT then removes the repeated 5."
+      },
+      {
+        "q": "Where can aggregate functions appear?",
+        "options": [
+          "In WHERE and HAVING",
+          "In FROM and WHERE",
+          "In any clause",
+          "In the SELECT list and HAVING"
+        ],
+        "answer": 3,
+        "explain": "That is why HAVING exists: WHERE cannot use aggregates."
+      },
+      {
+        "q": "Why is SELECT staffNo, COUNT(salary) FROM Staff illegal?",
+        "options": [
+          "It mixes a plain column with an aggregate and has no GROUP BY",
+          "COUNT cannot be used on numbers",
+          "COUNT must be the first item",
+          "staffNo must be DISTINCT"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A query has both WHERE and GROUP BY. Which is applied first?",
+        "options": [
+          "WHERE, then groups form from the remaining rows",
+          "GROUP BY, then WHERE filters the groups",
+          "Both at once",
+          "It depends on the DBMS"
+        ],
+        "answer": 0,
+        "explain": "HAVING is the clause that filters groups after they form."
+      },
+      {
+        "q": "How does GROUP BY treat rows with NULL in the grouping column?",
+        "options": [
+          "Each null is its own group",
+          "All the nulls form one group",
+          "They are discarded",
+          "The query fails"
+        ],
+        "answer": 1,
+        "explain": "ISO treats two nulls as equal for grouping."
+      },
+      {
+        "q": "Which query lists branches with more than one staff member?",
+        "options": [
+          "SELECT branchNo FROM Staff WHERE COUNT(*) > 1 GROUP BY branchNo",
+          "SELECT branchNo FROM Staff GROUP BY branchNo HAVING COUNT(*) > 1",
+          "SELECT branchNo FROM Staff HAVING branchNo > 1",
+          "SELECT branchNo, COUNT(*) FROM Staff WHERE branchNo > 1"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "In ORDER BY type, rent DESC, how are the rows sorted?",
+        "options": [
+          "By type descending, then by rent descending",
+          "By rent descending, then by type",
+          "Only by rent",
+          "By type ascending, then by rent descending within each type"
+        ],
+        "answer": 3,
+        "explain": "DESC applies only to rent; ASC is the default for type."
+      }
+    ],
+    "09-sql-subqueries": [
+      {
+        "q": "When is a subquery alone enough, rather than a join?",
+        "options": [
+          "When all the result columns come from one table",
+          "When the result needs columns from several tables",
+          "When there is no WHERE clause",
+          "Only when aggregates are used"
+        ],
+        "answer": 0,
+        "explain": "If the output needs columns from more than one table, you need a join."
+      },
+      {
+        "q": "Why can't you write WHERE salary > AVG(salary)?",
+        "options": [
+          "AVG works only on integers",
+          "salary must be in GROUP BY",
+          "AVG returns several rows",
+          "Aggregates aren't allowed in WHERE"
+        ],
+        "answer": 3,
+        "explain": "Use WHERE salary > (SELECT AVG(salary) FROM Staff)."
+      },
+      {
+        "q": "When must you use IN rather than = with a subquery?",
+        "options": [
+          "When the subquery contains an aggregate",
+          "When the subquery can return more than one value",
+          "When the subquery is in FROM",
+          "When the column is numeric"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Branch B003 salaries are 12000, 18000 and 24000. What does salary > ALL (those salaries) mean?",
+        "options": [
+          "Salary greater than 12000",
+          "Salary greater than 18000",
+          "Salary greater than 24000",
+          "Salary greater than 54000"
+        ],
+        "answer": 2,
+        "explain": "> ALL means greater than the maximum."
+      },
+      {
+        "q": "With the same salaries, what does salary > ANY mean?",
+        "options": [
+          "Salary greater than 24000",
+          "Salary greater than the average",
+          "Salary equal to one of them",
+          "Salary greater than 12000"
+        ],
+        "answer": 3,
+        "explain": "> ANY means greater than the minimum."
+      },
+      {
+        "q": "If the subquery returns no rows, what do ALL and ANY evaluate to?",
+        "options": [
+          "ALL is true and ANY is false",
+          "ALL is false and ANY is true",
+          "Both are true",
+          "Both are false"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which keyword is a synonym for ANY?",
+        "options": [
+          "SOME",
+          "EACH",
+          "EVERY",
+          "EXISTS"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Where can a subselect appear?",
+        "options": [
+          "Only in WHERE",
+          "In SELECT, FROM, WHERE and HAVING, and in INSERT, UPDATE and DELETE",
+          "Only in FROM and WHERE",
+          "Only in SELECT statements"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which clause can't be used inside a subquery in this course's rules?",
+        "options": [
+          "WHERE",
+          "ORDER BY",
+          "FROM",
+          "GROUP BY"
+        ],
+        "answer": 1,
+        "explain": "Sorting an intermediate result is pointless; ORDER BY belongs in the outermost SELECT."
+      }
+    ],
+    "10-sql-joins-and-updates": [
+      {
+        "q": "Client JOIN Viewing ON c.clientNo = v.clientNo differs from Client NATURAL JOIN Viewing how?",
+        "options": [
+          "The ON form gives one clientNo column; NATURAL JOIN gives two",
+          "NATURAL JOIN also keeps unmatched rows",
+          "The ON form gives two clientNo columns; NATURAL JOIN gives one",
+          "There is no difference"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Branch has Glasgow, Bristol, London. Property has Aberdeen, London, Glasgow. How many rows does Branch LEFT JOIN Property on city return?",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "9"
+        ],
+        "answer": 2,
+        "explain": "Two matches plus Bristol padded with NULLs."
+      },
+      {
+        "q": "For the same tables, how many rows does a FULL JOIN return?",
+        "options": [
+          "4",
+          "3",
+          "2",
+          "6"
+        ],
+        "answer": 0,
+        "explain": "Two matches, plus Bristol and Aberdeen unmatched."
+      },
+      {
+        "q": "Which join keeps unmatched rows from the second table only?",
+        "options": [
+          "LEFT JOIN",
+          "INNER JOIN",
+          "RIGHT JOIN",
+          "FULL JOIN"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "When is EXISTS (subquery) true?",
+        "options": [
+          "When the subquery returns exactly one row",
+          "When the subquery returns no nulls",
+          "When the subquery returns at least one row",
+          "When every row satisfies the condition"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "An EXISTS subquery loses its correlation, leaving SELECT * FROM Branch WHERE city = 'London'. London branches exist. What does the outer query on Staff return?",
+        "options": [
+          "Every staff member",
+          "No one",
+          "Only London staff",
+          "An error"
+        ],
+        "answer": 0,
+        "explain": "The subquery is always non-empty, so EXISTS is true for every row."
+      },
+      {
+        "q": "What must two tables be for UNION, INTERSECT or EXCEPT?",
+        "options": [
+          "The same number of rows",
+          "Union compatible: same number of columns with matching domains",
+          "Linked by a foreign key",
+          "Sorted the same way"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What does EXCEPT return for A EXCEPT B?",
+        "options": [
+          "Rows in B that are not in A",
+          "Rows in A that are not in B",
+          "Rows in both",
+          "Rows in either but not both"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How do you keep duplicate rows in a UNION?",
+        "options": [
+          "UNION DISTINCT",
+          "UNION CORRESPONDING",
+          "UNION DUPLICATES",
+          "UNION ALL"
+        ],
+        "answer": 3,
+        "explain": "Duplicates are removed by default."
+      },
+      {
+        "q": "An INSERT leaves a column out of its column list. When is that allowed?",
+        "options": [
+          "Only when it is the primary key",
+          "When the column allows NULL or has a DEFAULT",
+          "Only when the table is empty",
+          "Never"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What happens if UPDATE Staff SET salary = salary * 1.03 is run without a WHERE?",
+        "options": [
+          "No rows are updated",
+          "Only the first row is updated",
+          "Every row is updated",
+          "It is a syntax error"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which statement copies several rows from other tables into a table?",
+        "options": [
+          "INSERT INTO T SELECT ...",
+          "INSERT INTO T VALUES ...",
+          "UPDATE T FROM ...",
+          "SELECT INTO VALUES T"
+        ],
+        "answer": 0
+      }
+    ],
+    "11-views-materialized-views-and-indexes": [
+      {
+        "q": "What is a view?",
+        "options": [
+          "A virtual relation produced from base relations on request",
+          "A permanent copy of a table",
+          "A sorted index",
+          "A user's login permissions"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What does view resolution do?",
+        "options": [
+          "Merges the user's query with the view's defining query and runs it on the base tables",
+          "Stores the view as a temporary table",
+          "Deletes views that are no longer used",
+          "Checks that a view's rows satisfy its WHERE"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "In view resolution, what happens to the user's WHERE condition?",
+        "options": [
+          "It replaces the defining query's WHERE",
+          "It becomes a HAVING",
+          "It is ANDed with the defining query's WHERE",
+          "It is ignored"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which of these makes a view NOT updatable?",
+        "options": [
+          "It selects from a single table",
+          "It lists plain column names",
+          "It uses GROUP BY",
+          "It has a WHERE clause"
+        ],
+        "answer": 2,
+        "explain": "DISTINCT, joins, expressions, aggregates, GROUP BY and HAVING all rule out updates."
+      },
+      {
+        "q": "Why can't you insert into a view that holds COUNT(*) per staff member?",
+        "options": [
+          "The DBMS can't tell which base rows to create",
+          "COUNT(*) is always zero",
+          "Views never accept inserts",
+          "The count would overflow"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is a migrating row?",
+        "options": [
+          "A row copied between databases",
+          "A row moved to an index",
+          "A row that enters or leaves a view because a change affects its WHERE condition",
+          "A row deleted by CASCADE"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What does WITH CHECK OPTION prevent?",
+        "options": [
+          "Any update to the base table",
+          "Queries by unauthorized users",
+          "Dropping the view",
+          "Inserts or updates through the view that break its WHERE condition"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "Compare LOCAL and CASCADED check options.",
+        "options": [
+          "LOCAL checks only this view; CASCADED also checks the underlying views",
+          "LOCAL checks underlying views; CASCADED checks only this view",
+          "LOCAL is for base tables only",
+          "They are identical"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the main drawback of a materialized view?",
+        "options": [
+          "Keeping it current as the base tables change",
+          "It is slower to query",
+          "It can't include joins",
+          "It takes no storage"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A materialized view lists DISTINCT staffNo with branch B003 and rent > 400. A new B003 property with rent 400 is added. What changes in the view?",
+        "options": [
+          "That staff member is added",
+          "The view must be dropped",
+          "Every row is recomputed and one is removed",
+          "Nothing"
+        ],
+        "answer": 3,
+        "explain": "400 is not greater than 400."
+      },
+      {
+        "q": "What is the cost of adding an index?",
+        "options": [
+          "It makes searches slower",
+          "It prevents inserts",
+          "It may need updating every time the table changes",
+          "It deletes duplicate rows"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "On what can an index be created?",
+        "options": [
+          "Views only",
+          "Base tables and views",
+          "Base tables only",
+          "Any query result"
+        ],
+        "answer": 2
+      }
+    ],
+    "12-access-control-transactions-and-triggers": [
+      {
+        "q": "Which privilege lets a user reference a table's columns in integrity constraints?",
+        "options": [
+          "USAGE",
+          "SELECT",
+          "REFERENCES",
+          "UPDATE"
+        ],
+        "answer": 2,
+        "explain": "USAGE is for using domains."
+      },
+      {
+        "q": "What does WITH GRANT OPTION allow?",
+        "options": [
+          "The receiver becomes the owner",
+          "The privilege never expires",
+          "The receiver can drop the table",
+          "The receiver can pass the privileges on"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does GRANT SELECT ON Branch TO PUBLIC do?",
+        "options": [
+          "Gives SELECT to users logged in now",
+          "Puts Branch on the Internet",
+          "Gives every privilege to all users",
+          "Gives SELECT to all present and future authorized users"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "What does REVOKE GRANT OPTION FOR remove?",
+        "options": [
+          "All the user's privileges",
+          "Only the right to pass the privileges on",
+          "The object itself",
+          "Privileges granted by other users"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "User C was granted SELECT by both A and B. A revokes it. What happens?",
+        "options": [
+          "C keeps SELECT through B's grant",
+          "C loses SELECT entirely",
+          "B also loses SELECT",
+          "The REVOKE fails"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which ACID property is \"all or nothing\"?",
+        "options": [
+          "Consistency",
+          "Atomicity",
+          "Isolation",
+          "Durability"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Committed changes survive a system crash. Which property is this?",
+        "options": [
+          "Atomicity",
+          "Isolation",
+          "Consistency",
+          "Durability"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "T2 reads a value that T1 wrote, then T1 rolls back. What happened?",
+        "options": [
+          "Nonrepeatable read",
+          "Phantom read",
+          "Lost privilege",
+          "Dirty read"
+        ],
+        "answer": 3
+      },
+      {
+        "q": "T1 reruns a query and finds extra rows that a committed T2 inserted. What is this?",
+        "options": [
+          "Dirty read",
+          "Phantom read",
+          "Nonrepeatable read",
+          "Deadlock"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "T1 rereads the same row and its value has changed because T2 committed an update. What is this?",
+        "options": [
+          "Phantom read",
+          "Dirty read",
+          "Nonrepeatable read",
+          "Atomic failure"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which isolation level prevents dirty, nonrepeatable and phantom reads?",
+        "options": [
+          "SERIALIZABLE",
+          "REPEATABLE READ",
+          "READ COMMITTED",
+          "READ UNCOMMITTED"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "When is a deferred constraint checked?",
+        "options": [
+          "When the transaction commits",
+          "After each statement",
+          "Before the transaction starts",
+          "Only when a trigger fires"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What is the default trigger level?",
+        "options": [
+          "FOR EACH ROW",
+          "FOR EACH TABLE",
+          "FOR EACH STATEMENT",
+          "FOR EACH TRANSACTION"
+        ],
+        "answer": 2,
+        "explain": "A statement-level trigger fires once however many rows are affected."
+      },
+      {
+        "q": "Which trigger timing lets you update through a complex join view?",
+        "options": [
+          "BEFORE",
+          "INSTEAD OF",
+          "AFTER",
+          "DEFERRED"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which is true of OLD and NEW rows?",
+        "options": [
+          "INSERT has no new values",
+          "DELETE has no old values",
+          "INSERT has no old values and DELETE has no new values",
+          "UPDATE has neither"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which can NOT appear in a trigger body?",
+        "options": [
+          "INSERT",
+          "COMMIT",
+          "UPDATE",
+          "A condition"
+        ],
+        "answer": 1,
+        "explain": "Transaction and schema statements are not allowed in trigger bodies."
+      }
+    ],
+    "13-relational-algebra": [
+      {
+        "q": "Which are the five fundamental operations?",
+        "options": [
+          "Selection, projection, join, union, intersection",
+          "Selection, projection, division, union, intersection",
+          "Selection, projection, Cartesian product, union, set difference",
+          "Join, division, rename, grouping, union"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Which relational algebra operation matches SQL's WHERE?",
+        "options": [
+          "Projection (Π)",
+          "Rename (ρ)",
+          "Selection (σ)",
+          "Division (÷)"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "How does Π differ from a plain SQL SELECT list?",
+        "options": [
+          "Π keeps duplicates",
+          "Π eliminates duplicates",
+          "Π filters rows",
+          "Π sorts the result"
+        ],
+        "answer": 1,
+        "explain": "It acts like SELECT DISTINCT."
+      },
+      {
+        "q": "R has 5 tuples and S has 4. How many tuples does R × S have?",
+        "options": [
+          "9",
+          "20",
+          "5",
+          "1"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "How can R ∩ S be written with fundamental operations?",
+        "options": [
+          "R − S",
+          "R − (R − S)",
+          "(R ∪ S) − R",
+          "R × S"
+        ],
+        "answer": 1,
+        "explain": "Remove from R everything that isn't in S."
+      },
+      {
+        "q": "A theta join R ⋈F S is equivalent to what?",
+        "options": [
+          "σF(R × S)",
+          "ΠF(R × S)",
+          "R ∪ σF(S)",
+          "σF(R) − S"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How does a natural join differ from an equijoin?",
+        "options": [
+          "It uses all common attributes and keeps one copy of each",
+          "It uses any comparison operator",
+          "It keeps unmatched tuples",
+          "It keeps both copies of each common attribute"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Which operation answers \"clients who have viewed ALL three-room properties\"?",
+        "options": [
+          "Division",
+          "Intersection",
+          "Left outer join",
+          "Projection"
+        ],
+        "answer": 0,
+        "explain": "Division is for \"for all\" queries."
+      },
+      {
+        "q": "V(A, B) = {(a,1), (a,2), (b,1), (c,2)} and W(B) = {1, 2}. What is V ÷ W?",
+        "options": [
+          "{a, b, c}",
+          "{a}",
+          "{b, c}",
+          "{1, 2}"
+        ],
+        "answer": 1,
+        "explain": "Only a is paired with both 1 and 2."
+      },
+      {
+        "q": "Which operation shows every property, including ones never viewed?",
+        "options": [
+          "Property ⟕ Viewing",
+          "Property ⋈ Viewing",
+          "Property ∩ Viewing",
+          "Property ÷ Viewing"
+        ],
+        "answer": 0,
+        "explain": "The left outer join pads unmatched properties with nulls."
+      },
+      {
+        "q": "What does ρ do?",
+        "options": [
+          "Removes duplicates",
+          "Renames a relation or its attributes",
+          "Groups tuples",
+          "Reverses a join"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Which expression gives the number of staff per branch?",
+        "options": [
+          "ℑ COUNT branchNo (Staff)",
+          "branchNo ℑ COUNT staffNo (Staff)",
+          "Π branchNo, COUNT (Staff)",
+          "σ COUNT staffNo (Staff)"
+        ],
+        "answer": 1,
+        "explain": "The grouping attribute goes on the left of ℑ."
+      },
+      {
+        "q": "Which binds tightest with no brackets?",
+        "options": [
+          "⋈ and ×",
+          "∪ and −",
+          "σ and Π",
+          "All bind equally"
+        ],
+        "answer": 2
       }
     ]
   },
