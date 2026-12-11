@@ -1,11 +1,10 @@
 name: Publish Docker image
 
-# Runs when started by hand from the Actions tab, or when this file changes.
+# Runs on every push to main, or by hand from the Actions tab.
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/publish-image.yml]
 
 permissions:
   contents: read

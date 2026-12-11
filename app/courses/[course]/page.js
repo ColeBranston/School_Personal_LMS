@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getCourses, getCourse, getQuizzes, getConcepts, getModuleGroups } from "@/lib/vault";
+import { getCourses, getCourse, getQuizzes, getConcepts, getModuleGroups, getPostMidtermFinal } from "@/lib/vault";
 import { ScoreChip, CourseProgress } from "@/components/ProgressBadge";
 
 export const dynamicParams = false;
@@ -17,7 +17,8 @@ export default async function CoursePage({ params }) {
   const course = getCourse((await params).course);
   if (!course) notFound();
   const quizzes = getQuizzes(course.slug);
-  const ids = [...Object.keys(quizzes.modules), ...(quizzes.final.length ? ["final"] : [])];
+  const post = getPostMidtermFinal(course.slug);
+  const ids = [...Object.keys(quizzes.modules), ...(quizzes.final.length ? ["final"] : []), ...(post ? ["final-post"] : [])];
   const concepts = getConcepts(course.slug);
 
   return (
@@ -58,6 +59,15 @@ export default async function CoursePage({ params }) {
             <ScoreChip course={course.slug} id="final" hasQuiz={quizzes.final.length > 0} />
           </Link>
         </li>
+        {post && (
+          <li>
+            <Link href={`/courses/${course.slug}/final-post`} className="module-row final-row">
+              <span className="module-num">★</span>
+              <span className="module-title">Final exam: after-midterm content · {post.size} questions</span>
+              <ScoreChip course={course.slug} id="final-post" hasQuiz />
+            </Link>
+          </li>
+        )}
       </ol>
 
       {concepts.length > 0 && (

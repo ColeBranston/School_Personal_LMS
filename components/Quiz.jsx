@@ -13,25 +13,32 @@ function shuffle(arr) {
 
 // Each question: { q, options: string[], answer: index, explain? }
 // mode "practice": feedback right after each pick. mode "exam": feedback after submitting.
-function prepare(questions, randomize) {
-  const qs = questions.map((q, i) => ({
+// perModule: draw this many questions from each module (q.mod) per attempt.
+function draw(questions, randomize, perModule) {
+  if (!perModule) return questions.map((q, i) => ({ ...q, key: i }));
+  const byMod = {};
+  questions.forEach((q, i) => (byMod[q.mod] ??= []).push({ ...q, key: i }));
+  return Object.values(byMod).flatMap((qs) => (randomize ? shuffle(qs) : qs).slice(0, perModule));
+}
+
+function prepare(questions, randomize, perModule) {
+  const qs = draw(questions, randomize, perModule).map((q) => ({
     ...q,
-    key: i,
     order: randomize && !q.fixedOrder ? shuffle(q.options.map((_, k) => k)) : q.options.map((_, k) => k),
   }));
   return randomize ? shuffle(qs) : qs;
 }
 
-export default function Quiz({ course, id, title, questions, mode = "practice", passMark = 0.7 }) {
+export default function Quiz({ course, id, title, questions, mode = "practice", passMark = 0.7, perModule = 0 }) {
   const [round, setRound] = useState(0);
-  const [items, setItems] = useState(() => prepare(questions, false));
+  const [items, setItems] = useState(() => prepare(questions, false, perModule));
   const [picks, setPicks] = useState({});
   const [submitted, setSubmitted] = useState(false);
 
   // Shuffle only on the client so server and client HTML match.
   useEffect(() => {
-    setItems(prepare(questions, true));
-  }, [questions, round]);
+    setItems(prepare(questions, true, perModule));
+  }, [questions, round, perModule]);
 
   const answered = Object.keys(picks).length;
   const score = useMemo(
